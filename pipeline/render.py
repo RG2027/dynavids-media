@@ -1,0 +1,204 @@
+#!/usr/bin/env python3
+"""Render one campaign day: days/dayNN/spec.json -> 9:16 (Instagram + YouTube) and 1:1 (LinkedIn) MP4s + covers.
+
+usage: python3 pipeline/render.py days/day01 [--models DIR] [--preview]
+Narration: Kokoro (offline). Visuals: pipeline/engine.html rendered frame by frame in Chromium.
+"""
+import json, math, os, re, subprocess, sys, wave
+from pathlib import Path
+import numpy as np
+
+ROOT = Path(__file__).resolve().parent
+SR = 24000
+FPS = 30
+FORMATS = {"v": (1080, 1920), "s": (1080, 1080)}
+
+
+def tts(spec, out: Path, models: Path):
+    from kokoro_onnx import Kokoro
+    k = Kokoro(str(models / "kokoro-v1.0.onnx"), str(models / "voices-v1.0.bin"))
+    voice, speed = spec.get("voice", "af_heart"), spec.get("speed", 1.0)
+    lead, pad = 0.35, spec.get("pad", 0.45)
+    t, chunks, caps = 0.0, [], []
+    for i, sc in enumerate(spec["scenes"]):
+        say = sc.get("say", "").strip()
+        spoken = sc.get("speak", say)  # phonetic override for TTS only
+        if spoken:
+            a, sr = k.create(spoken, voice=voice, speed=speed, lang="en-us")
+            a = trim(np.asarray(a, dtype=np.float32), sr)
+        else:
+            a = np.zeros(int(SR * 1.0), np.float32)
+        start = t + (lead if i == 0 else 0.1)
+        dur = max(sc.get("min", 0), (start - t) + len(a) / SR + pad)
+        sc["t0"], sc["t1"] = round(t, 3), round(t + dur, 3)
+        chunks.append((start, a))
+        if say:
+            caps += captions(say, start, len(a) / SR)
+        t += dur
+    spec["duration"] = round(t, 3)
+    spec["captions"] = caps
+    buf = np.zeros(int(SR * (t + 0.5)), np.float32)
+    for st, a in chunks:
+        i = int(st * SR)
+        buf[i:i + len(a)] += a
+    write_wav(out, buf[: int(SR * t)])
+    return spec
+
+
+def trim(a, sr, th=0.01):
+    idx = np.where(np.abs(a) > th)[0]
+    return a[max(0, idx[0] - int(.03 * sr)): idx[-1] + int(.08 * sr)] if len(idx) else a
+
+
+def captions(text, t0, dur, max_chars=22):
+    """Phrase chunks; word timings proportional to letters plus pauses at punctuation."""
+    words = text.split()
+    wt = [len(re.sub(r"[^\w]", "", w)) + 2 + (4 if re.search(r"[.,:;!?]$", w) else 0) for w in words]
+    scale = dur / sum(wt)
+    out, cur, c, t = [], [], 0, t0
+    for w, x in zip(words, wt):
+        d = x * scale
+        if cur and (c + len(w) > max_chars or re.search(r"[.!?:]$", cur[-1]["w"])):
+            out.append(cur); cur, c = [], 0
+        cur.append({"w": w, "t0": round(t, 3), "t1": round(t + d, 3)})
+        c += len(w) + 1; t += d
+    if cur: out.append(cur)
+    return [{"t0": ch[0]["t0"], "t1": ch[-1]["t1"] + 0.05, "words": ch} for ch in out]
+
+
+def write_wav(p, a, sr=SR):
+    a = np.clip(a, -1, 1)
+    with wave.open(str(p), "wb") as w:
+        w.setnchannels(1 if a.ndim == 1 else 2); w.setsampwidth(2); w.setframerate(sr)
+        w.writeframes((a * 32767).astype(np.int16).tobytes())
+
+
+def music(spec, out: Path, sr=44100):
+    """Soft original bed: Am-F-C-G pad + plucked arpeggio + whooshes at scene cuts."""
+    T = spec["duration"]; n = int(sr * T); t = np.arange(n) / sr
+    bpm = 96; beat = 60 / bpm
+    prog = [[57, 60, 64], [53, 57, 60], [48, 52, 55], [55, 59, 62]]
+    f = lambda m: 440 * 2 ** ((m - 69) / 12)
+    pad = np.zeros(n); arp = np.zeros(n)
+    bar = beat * 4
+    for bi in range(int(T / bar) + 1):
+        ch = prog[bi % 4]; s0 = int(bi * bar * sr); s1 = min(n, int((bi + 1) * bar * sr))
+        if s0 >= n: break
+        tt = t[s0:s1] - bi * bar
+        env = np.minimum(1, tt / 0.6) * np.minimum(1, (bar - tt) / 0.4 + .2)
+        for m in ch:
+            pad[s0:s1] += env * (np.sin(2 * np.pi * f(m) * tt) + .3 * np.sin(2 * np.pi * f(m) * 2.003 * tt)) / 3
+        for k in range(8):  # eighth-note arpeggio
+            a0 = s0 + int(k * beat / 2 * sr)
+            if a0 >= n: break
+            m = ch[[0, 1, 2, 1][k % 4]] + 12
+            L = min(n - a0, int(.5 * sr)); u = np.arange(L) / sr
+            arp[a0:a0 + L] += np.sin(2 * np.pi * f(m) * u) * np.exp(-u * 7) * .35
+    bed = .55 * lowpass(pad, sr, 900) + .45 * lowpass(arp, sr, 2500)
+    rng = np.random.default_rng(7)
+    for sc in spec["scenes"][1:]:
+        a0 = int(max(0, sc["t0"] - .25) * sr); L = min(n - a0, int(.55 * sr))
+        u = np.arange(L) / L
+        w = rng.standard_normal(L) * np.sin(np.pi * u) ** 2
+        bed[a0:a0 + L] += .6 * lowpass(w, sr, 600 + 4000 * u.mean()) * .5
+    fade = np.minimum(1, t / 1.0) * np.minimum(1, (T - t) / 1.5)
+    bed *= fade
+    bed /= np.max(np.abs(bed)) + 1e-9
+    write_wav(out, bed * .5, sr)
+
+
+def lowpass(x, sr, fc):
+    a = math.exp(-2 * math.pi * fc / sr); y = np.zeros_like(x); p = 0.0
+    # vectorised one-pole via lfilter-like loop on chunks
+    from scipy.signal import lfilter
+    return lfilter([1 - a], [1, -a], x)
+
+
+def mix(voice: Path, bed: Path, out: Path):
+    # music ducks under the narration; final loudness for social (-14 LUFS)
+    run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(voice), "-i", str(bed), "-filter_complex",
+         "[0:a]aresample=44100,aformat=channel_layouts=stereo,asplit=2[v][sc];"
+         "[1:a]aformat=channel_layouts=stereo,volume=0.32[m];"
+         "[m][sc]sidechaincompress=threshold=0.03:ratio=6:attack=20:release=400[md];"
+         "[v][md]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11[a]",
+         "-map", "[a]", "-ar", "44100", "-c:a", "aac", "-b:a", "192k", str(out)])
+
+
+def frames(spec, day: Path, preview=False):
+    from playwright.sync_api import sync_playwright
+    outs = {}
+    with sync_playwright() as p:
+        b = p.chromium.launch()
+        for fmt, (w, h) in FORMATS.items():
+            pg = b.new_page(viewport={"width": w, "height": h})
+            pg.goto((ROOT / "engine.html").as_uri()); pg.wait_for_timeout(300)
+            pg.evaluate("([s,f])=>{setup(s,f)}", [spec, fmt])
+            pg.evaluate("document.fonts.ready")
+            if preview:
+                for i, sc in enumerate(spec["scenes"]):
+                    tt = sc["t0"] + (sc["t1"] - sc["t0"]) * .8
+                    pg.evaluate(f"seek({tt})"); pg.screenshot(path=str(day / f"preview_{fmt}_{i:02d}.jpg"), type="jpeg", quality=80)
+                continue
+            parts = []
+            for i, sc in enumerate(spec["scenes"]):
+                f0, f1 = round(sc["t0"] * FPS), round(sc["t1"] * FPS)
+                tmp = day / f"_seg_{fmt}_{i:02d}.part.mp4"; fin = day / f"_seg_{fmt}_{i:02d}.mp4"
+                ff = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "image2pipe", "-framerate", str(FPS),
+                                       "-c:v", "mjpeg", "-i", "-", "-c:v", "libx264", "-preset", "veryfast", "-crf", "18",
+                                       "-pix_fmt", "yuv420p", "-r", str(FPS), "-f", "mp4", str(tmp)], stdin=subprocess.PIPE)
+                for fr in range(f0, f1):
+                    pg.evaluate(f"seek({fr / FPS})")
+                    ff.stdin.write(pg.screenshot(type="jpeg", quality=92))
+                ff.stdin.close()
+                if ff.wait() != 0: sys.exit(f"segment {fmt}{i} failed")
+                tmp.rename(fin); parts.append(fin)
+            # cover: a designed still from the hook (Instagram/YouTube use thumbnailOffset; LinkedIn too)
+            pg.evaluate(f"seek({spec.get('cover', 2.6)})")
+            pg.screenshot(path=str(day / f"cover_{fmt}.jpg"), type="jpeg", quality=92)
+            outs[fmt] = parts
+            pg.close()
+        b.close()
+    return outs
+
+
+def run(cmd):
+    r = subprocess.run(cmd)
+    if r.returncode: sys.exit(f"failed: {' '.join(cmd[:6])}")
+
+
+def probe(p):
+    j = json.loads(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "stream=codec_type,width,height:format=duration", "-of", "json", str(p)]))
+    v = [s for s in j["streams"] if s["codec_type"] == "video"][0]
+    return {"w": v["width"], "h": v["height"], "dur": float(j["format"]["duration"]), "audio": any(s["codec_type"] == "audio" for s in j["streams"])}
+
+
+def main():
+    day = Path(sys.argv[1]).resolve()
+    models = Path(sys.argv[sys.argv.index("--models") + 1]) if "--models" in sys.argv else Path.home() / "models"
+    preview = "--preview" in sys.argv
+    spec = json.loads((day / "spec.json").read_text())
+    spec = tts(spec, day / "_voice.wav", models)
+    (day / "timeline.json").write_text(json.dumps(spec, indent=1))
+    if preview:
+        frames(spec, day, preview=True); print("previews written", spec["duration"]); return
+    music(spec, day / "_music.wav")
+    mix(day / "_voice.wav", day / "_music.wav", day / "_audio.m4a")
+    parts = frames(spec, day)
+    names = {"v": "vertical_9x16.mp4", "s": "square_1x1.mp4"}
+    report = {}
+    for fmt, segs in parts.items():
+        lst = day / f"_concat_{fmt}.txt"
+        lst.write_text("".join(f"file '{s.name}'\n" for s in segs))
+        silent = day / f"_silent_{fmt}.mp4"
+        run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(lst), "-c", "copy", str(silent)])
+        out = day / names[fmt]
+        run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(silent), "-i", str(day / "_audio.m4a"), "-map", "0:v", "-map", "1:a",
+             "-c:v", "copy", "-c:a", "copy", "-shortest", "-movflags", "+faststart", str(out)])
+        report[names[fmt]] = probe(out)
+    for f in day.glob("_*"): f.unlink()
+    (day / "render_report.json").write_text(json.dumps(report, indent=1))
+    print(json.dumps(report))
+
+
+if __name__ == "__main__":
+    main()

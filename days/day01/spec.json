@@ -1,0 +1,23 @@
+{
+ "day": 1, "date": "2026-12-08", "series": "AI, decoded · Day 01", "voice": "af_heart", "speed": 1.06, "cover": 3.3,
+ "topic": "What happens inside an AI video generator (one sentence -> finished video)",
+ "scenes": [
+  {"type": "prompt", "head": "One sentence in. *A finished video out.*", "prompt": "How does Google Maps find the fastest route?", "label": "finished video · 0:57",
+   "say": "One sentence in. A finished video out. So what actually happens in between?", "min": 4.6},
+  {"type": "steps", "head": "What happens in *four steps*", "items": ["Research", "Script", "Voice & visuals", "Render"],
+   "say": "An AI video generator like Dynavids runs it through four steps.", "speak": "An AI video generator like Dinah vids runs it through four steps."},
+  {"type": "research", "kick": "Step 01 · Research", "head": "Find the *facts* first", "sources": ["WEB", "PDF", "GITHUB"],
+   "facts": ["Roads become a graph", "Traffic sets the edge weights", "Shortest path wins"],
+   "say": "Step one: research. It reads websites, PDFs, or GitHub repos, and pulls out the facts the video will stand on."},
+  {"type": "script", "kick": "Step 02 · Script", "head": "A hook first, then *structure*", "target": "0:57",
+   "lines": [["0:00", "Hook: the 3-second question"], ["0:04", "Roads become a graph"], ["0:20", "Traffic sets the weights"], ["0:40", "The fastest path wins"]],
+   "say": "Step two: the script. A hook in the first seconds, then a clear structure, timed to the length you asked for."},
+  {"type": "voice", "kick": "Step 03 · Voice & visuals", "head": "Visuals that follow *every word*", "words": ["roads", "become", "a", "graph"],
+   "say": "Step three: voice and visuals. An AI narrator reads the script, and every scene is designed to follow the narration, word by word."},
+  {"type": "formats", "kick": "Step 04 · Render", "head": "One video, *every format*", "items": ["Captions", "Brand kit", "17 languages"],
+   "say": "Step four: render. Captions, your brand kit, and the right shape for YouTube, Reels, and LinkedIn."},
+  {"type": "outro", "head": "Try it with *your* topic", "url": "dynavids.com", "cta": "Follow for a new AI breakdown every day",
+   "say": "That's Dynavids. Try it free at dynavids dot com, and follow for a new AI breakdown every day.",
+   "speak": "That's Dinah vids. Try it free at Dinah vids dot com, and follow for a new AI breakdown every day.", "min": 6}
+ ]
+}

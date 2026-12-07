@@ -1,0 +1,4 @@
+*.mp4
+preview_*
+_*
+__pycache__/

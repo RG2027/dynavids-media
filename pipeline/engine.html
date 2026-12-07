@@ -1,0 +1,187 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Bric;src:url(fonts/bricolage-grotesque-latin-wght-normal.woff2) format('woff2');font-weight:200 800}
+@font-face{font-family:Geist;src:url(fonts/geist-latin-wght-normal.woff2) format('woff2');font-weight:100 900}
+@font-face{font-family:GMono;src:url(fonts/geist-mono-latin-wght-normal.woff2) format('woff2');font-weight:100 900}
+:root{--paper:#0a0e0c;--card:#141b18;--ink:#edf2ee;--soft:#aab6af;--faint:#7f8c85;--line:#2f3b36;--lime:#c8f25a}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:100%;height:100%;overflow:hidden;background:var(--paper);color:var(--ink);font-family:Geist,sans-serif}
+#root{position:relative;width:100vw;height:100vh;overflow:hidden}
+#bg{position:absolute;inset:0}
+#prog{position:absolute;left:0;top:0;height:8px;background:var(--lime)}
+#brand{position:absolute;display:flex;align-items:center;gap:14px;font-family:Bric;font-weight:700;letter-spacing:-.03em}
+#brand i{display:inline-block;border-radius:50%;background:var(--lime)}
+#series{position:absolute;font-family:GMono;letter-spacing:.12em;color:var(--soft);text-transform:uppercase}
+#kick{position:absolute;font-family:GMono;font-weight:600;letter-spacing:.14em;color:var(--lime);text-transform:uppercase}
+#head{position:absolute;font-family:Bric;font-weight:760;letter-spacing:-.035em;line-height:1.02;text-wrap:balance}
+#head b{color:var(--lime);font-weight:inherit}
+#stage{position:absolute}
+#cap{position:absolute;text-align:center;font-family:Geist;font-weight:800;line-height:1.15;letter-spacing:-.01em}
+#cap span{display:inline-block;margin:0 .14em;color:#fff;text-shadow:0 4px 18px rgba(0,0,0,.85)}
+#cap span.on{color:var(--lime)}
+svg text{font-family:Geist}
+</style></head>
+<body><div id="root"><svg id="bg"></svg><div id="prog"></div>
+<div id="brand"><i></i><span>Dynavids</span></div><div id="series"></div>
+<div id="kick"></div><div id="head"></div><svg id="stage" viewBox="0 0 900 800"></svg><div id="cap"></div></div>
+<script>
+// Deterministic renderer: everything on screen is a pure function of time t.
+let S=null, F='v', W=1080, H=1920;
+const C={lime:'#c8f25a',ink:'#edf2ee',soft:'#aab6af',faint:'#7f8c85',line:'#2f3b36',card:'#141b18',card2:'#18211e',paper:'#0a0e0c'};
+const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x));
+const eo=x=>1-Math.pow(1-cl(x),3);           // ease out
+const eio=x=>{x=cl(x);return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2};
+const ap=(lt,s,d=.45)=>eo((lt-s)/d);          // appear 0..1
+const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+const nz=(i,t)=>.5+.5*Math.sin(i*12.9898+t*7.3)*Math.cos(i*4.1414-t*5.1); // smooth pseudo noise
+const L={ // layouts: recomposed per aspect ratio, never cropped
+ v:{brand:[72,96,40],series:[72,152,22],kick:[72,250,30],head:[72,300,936,84],stage:[60,550,960,853],cap:[60,1420,960,64]},
+ s:{brand:[56,52,32],series:[700,62,18],kick:[56,124,22],head:[56,158,968,54],stage:[236,286,608,540],cap:[40,880,1000,46]}
+};
+function setup(spec,fmt){
+ S=spec;F=fmt;W=fmt==='v'?1080:1080;H=fmt==='v'?1920:1080;
+ const l=L[F],$=id=>document.getElementById(id);
+ Object.assign($('brand').style,{left:l.brand[0]+'px',top:l.brand[1]+'px',fontSize:l.brand[2]+'px'});
+ Object.assign($('brand').querySelector('i').style,{width:l.brand[2]*.45+'px',height:l.brand[2]*.45+'px'});
+ Object.assign($('series').style,{left:l.series[0]+'px',top:l.series[1]+'px',fontSize:l.series[2]+'px'});
+ $('series').textContent=S.series||'';
+ Object.assign($('kick').style,{left:l.kick[0]+'px',top:l.kick[1]+'px',fontSize:l.kick[2]+'px'});
+ Object.assign($('head').style,{left:l.head[0]+'px',top:l.head[1]+'px',width:l.head[2]+'px',fontSize:l.head[3]+'px'});
+ Object.assign($('stage').style,{left:l.stage[0]+'px',top:l.stage[1]+'px',width:l.stage[2]+'px',height:l.stage[3]+'px'});
+ Object.assign($('cap').style,{left:l.cap[0]+'px',top:l.cap[1]+'px',width:l.cap[2]+'px',fontSize:l.cap[3]+'px'});
+ $('bg').setAttribute('viewBox',`0 0 ${W} ${H}`);
+}
+function bg(t){
+ const gx=W*(.75+.12*Math.sin(t*.23)), gy=H*(.32+.08*Math.cos(t*.19)), off=(t*14)%60;
+ let g=`<defs><radialGradient id="gl" cx="${gx}" cy="${gy}" r="${W*.75}" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#c8f25a" stop-opacity=".13"/><stop offset="1" stop-color="#c8f25a" stop-opacity="0"/></radialGradient>
+ <pattern id="gr" width="60" height="60" patternUnits="userSpaceOnUse" patternTransform="translate(0 ${off})"><path d="M60 0H0V60" fill="none" stroke="#1a2420" stroke-width="1.2"/></pattern>
+ <radialGradient id="vg" cx="50%" cy="45%" r="75%"><stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".6"/></radialGradient></defs>
+ <rect width="${W}" height="${H}" fill="#0a0e0c"/><rect width="${W}" height="${H}" fill="url(#gr)" opacity=".7"/><rect width="${W}" height="${H}" fill="url(#gl)"/><rect width="${W}" height="${H}" fill="url(#vg)"/>`;
+ document.getElementById('bg').innerHTML=g;
+}
+// ---------- scene templates (stage is 900x800 user units) ----------
+const T={};
+const box=(x,y,w,h,r=18,f=C.card,s=C.line,sw=2,o=1)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}" fill="${f}" stroke="${s}" stroke-width="${sw}" opacity="${o}"/>`;
+const tx=(x,y,s,size=30,fill=C.ink,w=600,anchor='start',fam='Geist',o=1)=>`<text x="${x}" y="${y}" font-size="${size}" fill="${fill}" font-weight="${w}" text-anchor="${anchor}" font-family="${fam}" opacity="${o}">${esc(s)}</text>`;
+const mv=(a,dy=40)=>`transform="translate(0 ${(1-a)*dy})" opacity="${a}"`;
+T.prompt=(lt,d,sc)=>{
+ const p=sc.prompt||'', n=Math.floor(cl((lt-.2)/1.3)*p.length), a1=ap(lt,0);
+ const cur=(Math.floor(lt*2.2)%2===0&&lt<2.4)?'▍':'';
+ let s=`<g ${mv(a1)}>${box(30,60,840,140,26,C.card,C.lime,3)}${tx(70,118,'PROMPT',20,C.lime,600,'start','GMono')}${tx(70,168,p.slice(0,n)+cur,p.length>34?32:38,C.ink,600)}</g>`;
+ const a2=ap(lt,1.6,.4); s+=`<g opacity="${a2}"><path d="M450 230 V ${230+110*a2}" stroke="${C.lime}" stroke-width="5" stroke-dasharray="10 10" stroke-dashoffset="${-lt*40}"/><path d="M430 ${320} L450 345 L470 320" fill="none" stroke="${C.lime}" stroke-width="5" opacity="${ap(lt,1.9)}"/></g>`;
+ const a3=ap(lt,2.0,.55), k=.85+.15*a3;
+ s+=`<g opacity="${a3}" transform="translate(450 570) scale(${k}) translate(-450 -570)">${box(150,380,600,390,26,'#0f1513',C.line,3)}`;
+ for(let i=0;i<7;i++){const h=40+150*nz(i,lt*.6);s+=`<rect x="${210+i*70}" y="${640-h}" width="44" height="${h}" rx="8" fill="${i%3===0?C.lime:'#2b3a33'}"/>`}
+ s+=`<circle cx="450" cy="470" r="44" fill="${C.lime}" opacity=".95"/><path d="M436 448 L470 470 L436 492Z" fill="${C.paper}"/>`;
+ s+=`<rect x="190" y="720" width="520" height="10" rx="5" fill="#25312c"/><rect x="190" y="720" width="${520*cl((lt-2.2)/(d-2.4))}" height="10" rx="5" fill="${C.lime}"/>${tx(450,705,sc.label||'finished video',22,C.soft,500,'middle','GMono')}</g>`;
+ return s;
+};
+T.steps=(lt,d,sc)=>{
+ const it=sc.items||[], gap=Math.min(190,760/it.length); let s='';
+ s+=`<path d="M110 ${70} V ${70+gap*(it.length-1)*ap(lt,.2,it.length*.45)}" stroke="${C.line}" stroke-width="4"/>`;
+ it.forEach((x,i)=>{const a=ap(lt,.25+i*.45),y=70+i*gap,hot=lt>.25+i*.45&&lt<.25+(i+1)*.45+.2;
+  s+=`<g ${mv(a,30)}><circle cx="110" cy="${y}" r="${hot?52:46}" fill="${C.lime}"/>${tx(110,y+13,String(i+1).padStart(2,'0'),34,C.paper,800,'middle','GMono')}
+  ${tx(195,y+16,x,54,C.ink,700,'start','Bric')}</g>`});
+ return s;
+};
+T.research=(lt,d,sc)=>{
+ const src=sc.sources||['WEB','PDF','GITHUB'], facts=sc.facts||[]; let s='';
+ src.forEach((x,i)=>{const a=ap(lt,.1+i*.3),y=90+i*230;
+  s+=`<g ${mv(a,0)} transform="translate(${-80*(1-a)} 0)">${box(30,y,250,170,22)}<rect x="60" y="${y+30}" width="70" height="90" rx="10" fill="#22302a" stroke="${C.lime}" stroke-width="2"/>
+  ${tx(95,y+86,['◎','▤','⌥','✳'][i%4],34,C.lime,700,'middle')}${tx(150,y+70,x,28,C.ink,700,'start','GMono')}${tx(150,y+110,'source',22,C.faint,500)}</g>`;
+  const fl=ap(lt,.9+i*.2,.6);
+  for(let k=0;k<3;k++){const ph=((lt*0.7+k/3+i*.17)%1);
+   s+=`<circle cx="${290+ph*(420-290)}" cy="${y+85+(400-(y+85))*ph}" r="7" fill="${C.lime}" opacity="${fl*(1-Math.abs(ph-.5)*1.4)}"/>`}
+ });
+ const ap2=ap(lt,.8,.5);
+ s+=`<g opacity="${ap2}">${box(430,90,450,640,26,'#0f1513',C.lime,3)}${tx(465,150,'FACTS',24,C.lime,600,'start','GMono')}`;
+ facts.forEach((f,i)=>{const a=ap(lt,1.5+i*.75,.4),y=220+i*150;
+  s+=`<g ${mv(a,20)}><circle cx="485" cy="${y}" r="22" fill="${C.lime}"/><path d="M474 ${y} l8 9 l15 -18" fill="none" stroke="${C.paper}" stroke-width="5"/>`;
+  wrap(f,16).forEach((ln,j)=>s+=tx(525,y+10+j*40,ln,32,C.ink,600));s+='</g>'});
+ return s+'</g>';
+};
+T.script=(lt,d,sc)=>{
+ const ln=sc.lines||[]; let s=`<g opacity="${ap(lt,0)}">${box(40,40,820,560,26,'#0f1513',C.line,3)}${tx(80,100,'script.md',22,C.faint,500,'start','GMono')}`;
+ ln.forEach((x,i)=>{const st=.4+i*.7,n=Math.floor(cl((lt-st)/.55)*x[1].length),y=170+i*100,a=ap(lt,st,.3);
+  s+=`<g opacity="${a}">${tx(80,y,x[0],24,C.lime,600,'start','GMono')}${tx(220,y,x[1].slice(0,n),32,C.ink,600)}</g>`});
+ s+='</g>';
+ const tl=ap(lt,.6,d-1.2), tot=sc.target||'0:45';
+ s+=`<g opacity="${ap(lt,.3)}">${tx(40,680,'LENGTH',22,C.faint,600,'start','GMono')}${tx(860,680,'target '+tot,22,C.lime,600,'end','GMono')}<rect x="40" y="700" width="820" height="40" rx="12" fill="#1c2622"/>`;
+ const segs=[.12,.3,.3,.18,.1]; let x=40;segs.forEach((w,i)=>{const ww=820*w*cl(tl*segs.length-i);s+=`<rect x="${x+3}" y="703" width="${Math.max(0,ww-6)}" height="34" rx="9" fill="${i===0?C.lime:i%2?'#3d5a2c':'#557a33'}"/>`;x+=820*w});
+ return s+'</g>';
+};
+T.voice=(lt,d,sc)=>{
+ let s=`<g opacity="${ap(lt,0)}">`;const n=34;
+ for(let i=0;i<n;i++){const h=20+170*nz(i,lt*1.4)*(.35+.65*Math.abs(Math.sin(lt*3+i*.3)));s+=`<rect x="${70+i*22.5}" y="${190-h/2}" width="13" height="${h}" rx="6.5" fill="${C.lime}" opacity="${.45+.55*(i%5===0)}"/>`}
+ s+=tx(450,345,'NARRATION',22,C.faint,600,'middle','GMono')+'</g>';
+ const w=sc.words||[],k=Math.floor(cl((lt-.6)/(d-1.4))*w.length);
+ let row='';w.forEach((x,i)=>{row+=`<tspan fill="${i===k?C.lime:i<k?C.ink:'#3c4a44'}">${esc(x)} </tspan>`});
+ s+=`<text x="450" y="440" font-size="46" font-weight="800" text-anchor="middle" font-family="Bric">${row}</text>`;
+ const nodes=[[180,590],[450,530],[720,610],[450,700]],lit=k%4;
+ s+=`<g opacity="${ap(lt,.5)}"><path d="M180 590 L450 530 L720 610 L450 700 Z M450 530 V700" fill="none" stroke="${C.line}" stroke-width="4"/>`;
+ nodes.forEach((p,i)=>{const on=i===lit;s+=`<circle cx="${p[0]}" cy="${p[1]}" r="${on?40:30}" fill="${on?C.lime:C.card}" stroke="${C.lime}" stroke-width="3"/>`});
+ return s+tx(450,795,'scenes follow the words',22,C.faint,600,'middle','GMono')+'</g>';
+};
+T.formats=(lt,d,sc)=>{
+ const f=[['16:9',340,191,'YouTube'],['9:16',180,320,'Shorts · Reels'],['1:1',240,240,'LinkedIn']];let s='',x=30;
+ f.forEach((q,i)=>{const a=ap(lt,.2+i*.5,.5),cx=x+q[1]/2,cy=330,k=.6+.4*eo((lt-.2-i*.5)/.5);
+  s+=`<g opacity="${a}" transform="translate(${cx} ${cy}) scale(${k}) translate(${-cx} ${-cy})">${box(x,cy-q[2]/2,q[1],q[2],16,'#0f1513',C.lime,3)}
+  <rect x="${x+q[1]*.14}" y="${cy-q[2]*.18}" width="${q[1]*.72}" height="${q[2]*.1}" rx="6" fill="${C.ink}"/><rect x="${x+q[1]*.14}" y="${cy}" width="${q[1]*.45}" height="${q[2]*.08}" rx="6" fill="${C.lime}"/>
+  ${tx(cx,cy+q[2]/2+50,q[0],34,C.lime,700,'middle','GMono')}${tx(cx,cy+q[2]/2+92,q[3],26,C.soft,600,'middle')}</g>`;x+=q[1]+40});
+ const items=sc.items||['Captions','Brand kit','Every platform'];
+ items.forEach((it,i)=>{const a=ap(lt,1.8+i*.35);s+=`<g ${mv(a,20)}>${box(40+i*280,650,260,90,45,C.card,C.line,2)}${tx(170+i*280,707,'✓ '+it,28,C.ink,600,'middle')}</g>`});
+ return s;
+};
+T.kinetic=(lt,d,sc)=>{
+ const ls=sc.lines||[];let s='';const g=Math.min(170,700/ls.length);
+ ls.forEach((x,i)=>{const a=ap(lt,.15+i*(sc.gap||.5),.4);const hot=i===ls.length-1;
+  s+=`<g ${mv(a,50)}>${tx(450,120+i*g+g*.5,x,hot?(sc.big||96):(sc.size||80),hot?C.lime:C.ink,800,'middle','Bric')}</g>`});
+ return s;
+};
+T.code=(lt,d,sc)=>{
+ const ls=sc.code||[];let s=`<g opacity="${ap(lt,0)}">${box(20,30,860,740,24,'#0d1210',C.line,3)}<circle cx="64" cy="72" r="10" fill="#ff6b5b"/><circle cx="96" cy="72" r="10" fill="#f2c94c"/><circle cx="128" cy="72" r="10" fill="${C.lime}"/>${tx(860,80,sc.file||'main.py',22,C.faint,500,'end','GMono')}`;
+ let total=ls.join('').length,typed=Math.floor(cl((lt-.3)/(d*.75-.3))*total),c=0;
+ ls.forEach((x,i)=>{const n=cl(typed-c,0,x.length);c+=x.length;const kw=/^\s*(def|class|import|from|async|await|return|for|if)\b/.test(x);
+  s+=tx(60,140+i*46,x.slice(0,n)+(n>0&&n<x.length?'▍':''),28,x.trim().startsWith('#')?C.faint:kw?C.lime:C.ink,500,'start','GMono')});
+ return s+'</g>';
+};
+T.flow=(lt,d,sc)=>{
+ const nd=sc.nodes||[],ed=sc.edges||[];let s='';
+ ed.forEach((e,i)=>{const a=nd[e[0]],b=nd[e[1]],al=ap(lt,.4+i*.35,.5);
+  s+=`<path d="M${a.x} ${a.y} L${a.x+(b.x-a.x)*al} ${a.y+(b.y-a.y)*al}" stroke="${C.line}" stroke-width="5"/>`;
+  if(al>=1){const ph=(lt*.8+i*.3)%1;s+=`<circle cx="${a.x+(b.x-a.x)*ph}" cy="${a.y+(b.y-a.y)*ph}" r="10" fill="${C.lime}"/>`}});
+ nd.forEach((n,i)=>{const a=ap(lt,.1+i*.3),w=n.w||230;s+=`<g ${mv(a,20)}>${box(n.x-w/2,n.y-50,w,100,20,n.hot?C.lime:C.card,n.hot?C.lime:C.line,3)}${tx(n.x,n.y+11,n.t,30,n.hot?C.paper:C.ink,700,'middle')}</g>`});
+ return s;
+};
+T.bars=(lt,d,sc)=>{
+ const it=sc.items||[],mx=Math.max(...it.map(x=>x[1]));let s='';const g=Math.min(150,700/it.length);
+ it.forEach((x,i)=>{const a=ap(lt,.3+i*.35,.8),y=80+i*g,w=600*x[1]/mx*a;
+  s+=`${tx(40,y+30,x[0],30,C.ink,600)}<rect x="40" y="${y+48}" width="${w}" height="${g*.38}" rx="10" fill="${i===it.length-1?C.lime:'#3d5a2c'}"/>${tx(60+w,y+48+g*.3,x[2]||x[1],28,C.lime,700,'start','GMono',a)}`});
+ return s;
+};
+T.outro=(lt,d,sc)=>{
+ const a=ap(lt,0,.6),k=.9+.1*a;let s=`<g opacity="${a}" transform="translate(450 260) scale(${k}) translate(-450 -260)"><circle cx="150" cy="244" r="30" fill="${C.lime}"/>${tx(470,280,'Dynavids',118,C.ink,780,'middle','Bric')}</g>`;
+ s+=`<g ${mv(ap(lt,.5),20)}>${tx(450,380,sc.tag||'AI video studio for explainers, stories and reels',30,C.soft,500,'middle')}</g>`;
+ s+=`<g ${mv(ap(lt,1),20)}>${box(220,450,460,96,48,C.lime,C.lime)}${tx(450,512,sc.url||'dynavids.com',40,C.paper,800,'middle','GMono')}</g>`;
+ s+=`<g ${mv(ap(lt,1.5),20)}>${tx(450,650,sc.cta||'Follow for a new AI breakdown every day',32,C.ink,700,'middle','Bric')}</g>`;
+ return s;
+};
+function wrap(s,n){const w=s.split(' '),o=[];let c='';w.forEach(x=>{if((c+' '+x).trim().length>n&&c){o.push(c);c=x}else c=(c+' '+x).trim()});if(c)o.push(c);return o}
+// ---------- frame ----------
+function seek(t){
+ bg(t);
+ const sc=S.scenes.find(x=>t>=x.t0&&t<x.t1)||S.scenes[S.scenes.length-1],lt=t-sc.t0,d=sc.t1-sc.t0;
+ document.getElementById('prog').style.width=(100*t/S.duration)+'%';
+ const ha=ap(lt,0,.45),hd=document.getElementById('head'),kk=document.getElementById('kick');
+ kk.textContent=sc.kick||'';kk.style.opacity=ap(lt,.05,.4);
+ hd.innerHTML=(sc.head||'').replace(/\*(.+?)\*/g,'<b>$1</b>');hd.style.opacity=ha;hd.style.transform=`translateY(${(1-ha)*30}px)`;
+ const st=document.getElementById('stage');st.innerHTML=(T[sc.type]||T.kinetic)(lt,d,sc);
+ const out=cl((sc.t1-t)/.25);st.style.opacity=sc===S.scenes[S.scenes.length-1]?1:out;
+ // captions: phrase chunks with the spoken word highlighted
+ const cap=document.getElementById('cap');const ch=(S.captions||[]).find(c=>t>=c.t0&&t<c.t1);
+ cap.innerHTML=ch?ch.words.map(w=>`<span class="${t>=w.t0&&t<w.t1?'on':''}">${esc(w.w)}</span>`).join(''):'';
+ const ca=ch?ap(t-ch.t0,0,.12):0;cap.style.opacity=ca;cap.style.transform=`scale(${.94+.06*ca})`;
+ return true;
+}
+</script></body></html>

@@ -1,0 +1,34 @@
+# Daily runbook — Dynavids 30-day campaign
+
+Source of truth for every scheduled run. The campaign brief is `CAMPAIGN.md` (Rahul's own words); this file is how it is carried out.
+
+## Fixed facts
+- Campaign: Day 1 = 2026-12-08, Day 30 = 2027-01-06. Day N date = 2026-12-07 + N days. Publishing time **11:00 IST** (`+05:30`).
+- Scheduled run starts ~09:20 IST, because rendering takes minutes; posts are created in Buffer with `mode: customScheduled`, `dueAt: <date>T11:00:00+05:30`. A post whose 11:00 has already passed is **not** published late without saying so in the report.
+- Buffer org `6b16fac6baa41fcf238db3f3` ("My organization", free plan: max 10 scheduled posts, 3 channels).
+  - Instagram `6b16fb235ead0a865d491f77` (@dynavidsapp, business) — `metadata.instagram = {type: "reel", shouldShareToFeed: true, isAiGenerated: true}`
+  - YouTube `6b16fb4c5ead0a865d49251b` (@Dynavids-App) — `metadata.youtube = {type: "short", title, categoryId: "28", privacy: "public", madeForKids: false, isAiGenerated: true}`
+  - LinkedIn `6b16fb705ead0a865d492a7e` (Dynavids page) — square video
+  - Always `schedulingType: "automatic"`; video asset `thumbnailOffset` = cover time in ms.
+- Media host: GitHub release `day-NN` on `RG2027/dynavids-media` (public). Asset URL: `https://github.com/RG2027/dynavids-media/releases/download/day-NN/<file>`.
+- Product facts come **only** from `RG2027/dynavids` `src/content.js` (and the app repos for new shipped features). Never claim a feature that is not there. Free Trial = 150 one-time credits, 480p, up to 60 s, watermark.
+- Brand: dark `#0a0e0c`, lime `#c8f25a`, Bricolage Grotesque + Geist (already in `pipeline/`).
+
+## Each run
+1. **Setup**: attach `RG2027/dynavids-media` (push) and `RG2027/dynavids`, `RG2027/app-dynavids`, `RG2027/web-app-dynavids` (read) with add_repo; shallow-clone. `pip install --break-system-packages kokoro-onnx soundfile`; download Kokoro to `~/models`:
+   `https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.onnx` and `.../voices-v1.0.bin`.
+2. **Yesterday**: `mcp__Buffer__list_posts` (status sent/error, includeMetrics true) for the previous days; record status, public URLs and metrics in `campaign/log.json`. A post is "published" only if Buffer reports it sent **and** it has a public URL. Errors go in the report.
+3. **Learn**: compare against earlier days (views, engagement rate, watch signals where available). Every 7th day (Days 7, 14, 21, 28) write `reports/week-K.md` and adjust `campaign/plan.md`.
+4. **Research** (web + repos): new commits in the Dynavids repos since the last run; current AI news and trending GitHub repos; what hooks/formats work in AI/tech Shorts. Cite sources in the daily report. Pick today's topic from `campaign/plan.md`, swapping it if research gives a better, non-repeated one.
+5. **Write** `days/dayNN/spec.json` (see day01 for the shape). 35–55 s, 6–8 scenes, hook in the first 2 s, one idea per scene, every claim checkable. Use `say` for captions and `speak` for TTS spelling (write Dynavids as "Dinah vids" in `speak`). Templates in `pipeline/engine.html`: prompt, steps, research, script, voice, formats, kinetic, code, flow, bars, outro. Add a new template when a topic needs one — keep the brand look, never stock footage or copied material.
+6. **Render**: `python3 pipeline/render.py days/dayNN --preview`, look at the contact sheet of both formats (nothing cut off, overlapping or unreadable; 9:16 content clear of the bottom 300 px and right 120 px), fix, then full render. Check `render_report.json`: 1080×1920 and 1080×1080, audio present, length matches.
+7. **Upload**: `gh release create day-NN --repo RG2027/dynavids-media days/dayNN/vertical_9x16.mp4 days/dayNN/square_1x1.mp4 days/dayNN/cover_v.jpg days/dayNN/cover_s.jpg --title "Day NN — <topic>"`. Commit spec, timeline, report and pipeline changes to `main`.
+8. **Schedule** in Buffer for 11:00 IST: Instagram (9:16, hook caption, 8–12 hashtags, CTA), YouTube (9:16, SEO title ≤ 70 chars, description with keywords + hashtags + dynavids.com), LinkedIn (1:1, professional caption with technical context, 3–5 hashtags). Check `list_posts` first so nothing is doubled. If Buffer rejects the asset, fix and retry once; otherwise report the failure.
+9. **Report**: `reports/dayNN.md` + `campaign/log.json` entry (fields below). Commit and push. Final message: day, topic, scheduled/published status per platform, problems, one improvement for tomorrow.
+10. **Never**: buy or fake engagement, publish a defective video, report scheduled as published, reuse a past topic unchanged, make misleading titles or thumbnails.
+
+## Day 31 run (2027-01-07)
+Collect final analytics for all 90 posts, write `reports/final.md` (totals per platform vs the 1M-view goal, best/worst videos, lessons), then disable this scheduled task (`update_trigger enabled:false`); if that tool is missing, say the task must be turned off by hand. Do not post anything.
+
+## log.json entry
+`{day, date, topic, pillar, duration_s, hook, voice, template_list, release, posts:{instagram|youtube|linkedin:{buffer_id, status, url, metrics:{views, likes, comments, shares, saves, reach, ...}, checked_at}}, errors:[], lessons:[], next:[]}`
