@@ -24,7 +24,7 @@ def tts(spec, out: Path, models: Path):
         say = sc.get("say", "").strip()
         spoken = sc.get("speak", say)  # phonetic override for TTS only
         if spoken:
-            a, sr = k.create(spoken, voice=voice, speed=speed, lang="en-us")
+            a, sr = k.create(spoken, voice=voice, speed=speed, lang=spec.get("lang", "en-us"))
             a = trim(np.asarray(a, dtype=np.float32), sr)
         else:
             a = np.zeros(int(SR * 1.0), np.float32)

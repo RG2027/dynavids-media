@@ -1,1 +1,11 @@
-[]
+[
+ {"day": 1, "date": "2026-12-08", "topic": "What happens inside an AI video generator", "pillar": "Ecosystem", "lang": "en", "duration_s": 45.8,
+  "hook": "One sentence in. A finished video out.", "voice": "af_heart", "templates": ["prompt","steps","research","script","voice","formats","outro"],
+  "media": "media/day01/",
+  "posts": {
+   "instagram": {"buffer_id": "6b17054b9c330c6ae01b861a", "status": "scheduled", "due": "2026-12-08T11:00:00+05:30", "url": null, "metrics": null},
+   "youtube": {"buffer_id": "6b17054c35962ff45d511644", "status": "scheduled", "due": "2026-12-08T11:00:00+05:30", "url": null, "metrics": null},
+   "linkedin": {"buffer_id": "6b17054d824c41499175bbf8", "status": "scheduled", "due": "2026-12-08T11:00:00+05:30", "url": null, "metrics": null}},
+  "errors": ["GitHub releases API blocked for sessions; media hosted in repo via raw.githubusercontent.com"],
+  "lessons": [], "next": ["Verify all three went live and record URLs", "Day 2: tighter 35-40 s cut; test a bolder cover"]}
+]

@@ -3,10 +3,13 @@
 <style>
 @font-face{font-family:Bric;src:url(fonts/bricolage-grotesque-latin-wght-normal.woff2) format('woff2');font-weight:200 800}
 @font-face{font-family:Geist;src:url(fonts/geist-latin-wght-normal.woff2) format('woff2');font-weight:100 900}
+@font-face{font-family:Deva;src:url(fonts/noto-sans-devanagari-devanagari-400-normal.woff2) format('woff2');font-weight:400}
+@font-face{font-family:Deva;src:url(fonts/noto-sans-devanagari-devanagari-700-normal.woff2) format('woff2');font-weight:700}
+@font-face{font-family:Deva;src:url(fonts/noto-sans-devanagari-devanagari-800-normal.woff2) format('woff2');font-weight:800}
 @font-face{font-family:GMono;src:url(fonts/geist-mono-latin-wght-normal.woff2) format('woff2');font-weight:100 900}
 :root{--paper:#0a0e0c;--card:#141b18;--ink:#edf2ee;--soft:#aab6af;--faint:#7f8c85;--line:#2f3b36;--lime:#c8f25a}
 *{margin:0;padding:0;box-sizing:border-box}
-html,body{width:100%;height:100%;overflow:hidden;background:var(--paper);color:var(--ink);font-family:Geist,sans-serif}
+html,body{width:100%;height:100%;overflow:hidden;background:var(--paper);color:var(--ink);font-family:Geist,Deva,sans-serif}
 #root{position:relative;width:100vw;height:100vh;overflow:hidden}
 #bg{position:absolute;inset:0}
 #prog{position:absolute;left:0;top:0;height:8px;background:var(--lime)}
@@ -14,13 +17,13 @@ html,body{width:100%;height:100%;overflow:hidden;background:var(--paper);color:v
 #brand i{display:inline-block;border-radius:50%;background:var(--lime)}
 #series{position:absolute;font-family:GMono;letter-spacing:.12em;color:var(--soft);text-transform:uppercase}
 #kick{position:absolute;font-family:GMono;font-weight:600;letter-spacing:.14em;color:var(--lime);text-transform:uppercase}
-#head{position:absolute;font-family:Bric;font-weight:760;letter-spacing:-.035em;line-height:1.02;text-wrap:balance}
+#head{position:absolute;font-family:Bric,Deva;font-weight:760;letter-spacing:-.035em;line-height:1.02;text-wrap:balance}
 #head b{color:var(--lime);font-weight:inherit}
 #stage{position:absolute}
-#cap{position:absolute;text-align:center;font-family:Geist;font-weight:800;line-height:1.15;letter-spacing:-.01em}
+#cap{position:absolute;text-align:center;font-family:Geist,Deva;font-weight:800;line-height:1.15;letter-spacing:-.01em}
 #cap span{display:inline-block;margin:0 .14em;color:#fff;text-shadow:0 4px 18px rgba(0,0,0,.85)}
 #cap span.on{color:var(--lime)}
-svg text{font-family:Geist}
+svg text{font-family:Geist,Deva}
 </style></head>
 <body><div id="root"><svg id="bg"></svg><div id="prog"></div>
 <div id="brand"><i></i><span>Dynavids</span></div><div id="series"></div>
@@ -63,7 +66,7 @@ function bg(t){
 // ---------- scene templates (stage is 900x800 user units) ----------
 const T={};
 const box=(x,y,w,h,r=18,f=C.card,s=C.line,sw=2,o=1)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}" fill="${f}" stroke="${s}" stroke-width="${sw}" opacity="${o}"/>`;
-const tx=(x,y,s,size=30,fill=C.ink,w=600,anchor='start',fam='Geist',o=1)=>`<text x="${x}" y="${y}" font-size="${size}" fill="${fill}" font-weight="${w}" text-anchor="${anchor}" font-family="${fam}" opacity="${o}">${esc(s)}</text>`;
+const tx=(x,y,s,size=30,fill=C.ink,w=600,anchor='start',fam='Geist',o=1)=>`<text x="${x}" y="${y}" font-size="${size}" fill="${fill}" font-weight="${w}" text-anchor="${anchor}" font-family="${fam},Deva" opacity="${o}">${esc(s)}</text>`;
 const mv=(a,dy=40)=>`transform="translate(0 ${(1-a)*dy})" opacity="${a}"`;
 T.prompt=(lt,d,sc)=>{
  const p=sc.prompt||'', n=Math.floor(cl((lt-.2)/1.3)*p.length), a1=ap(lt,0);
