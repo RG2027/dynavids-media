@@ -15,6 +15,7 @@ Source of truth for every scheduled run. The campaign brief is `CAMPAIGN.md` (Ra
 - Brand: dark `#0a0e0c`, lime `#c8f25a`, Bricolage Grotesque + Geist (already in `pipeline/`).
 
 ## Each run
+0. **Already done?** If `campaign/log.json` already has today's day with posts scheduled or sent in Buffer, do not make new ones: only verify status, collect analytics and update the log/report.
 1. **Setup**: attach `RG2027/dynavids-media` (push) and `RG2027/dynavids`, `RG2027/app-dynavids`, `RG2027/web-app-dynavids` (read) with add_repo; shallow-clone. `pip install --break-system-packages kokoro-onnx soundfile`; download Kokoro to `~/models`:
    `https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.onnx` and `.../voices-v1.0.bin`.
 2. **Yesterday**: `mcp__Buffer__list_posts` (status sent/error, includeMetrics true) for the previous days; record status, public URLs and metrics in `campaign/log.json`. A post is "published" only if Buffer reports it sent **and** it has a public URL. Errors go in the report.
