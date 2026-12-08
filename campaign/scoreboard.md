@@ -1,11 +1,11 @@
 # Scoreboard (updated every run)
-Last update: 2026-12-08 09:25 IST (Day 1 AM run). 1 slot scheduled (Day 1 AM, 11:00 IST), 0 published so far: no campaign views yet. 59 slots remain after Day 1 AM.
+Last update: 2026-12-08 11:20 IST. Day 1 AM published on YouTube and LinkedIn; Instagram failed (Buffer channel disconnected). No metrics yet; first 24 h checkpoint on the Day 2 AM run.
 
 | Platform | Posts | Views | Goal | Still needed | Needed per remaining slot | Followers/subs gained |
 |---|---|---|---|---|---|---|
-| Instagram | 0 | 0 | 1,000,000 | 1,000,000 | — | — |
-| YouTube | 0 | 0 | 1,000,000 | 1,000,000 | — | — |
-| LinkedIn | 0 | 0 | 1,000,000 | 1,000,000 | — | — |
+| Instagram | 0 (1 failed) | 0 | 1,000,000 | 1,000,000 | — | — |
+| YouTube | 1 | 0 (pending) | 1,000,000 | 1,000,000 | — | — |
+| LinkedIn | 1 | 0 (pending) | 1,000,000 | 1,000,000 | — | — |
 
 ## Tactics
 | Tactic | Status | Evidence |

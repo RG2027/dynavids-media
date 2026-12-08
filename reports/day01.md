@@ -17,3 +17,8 @@
 ## Next
 - Confirm all three went live after 11:00 IST and record the URLs.
 - PM slot (19:00): give IG and YT their own files and spoken CTAs (Send/Save vs Subscribe); aim for 20–35 s, not 46 s.
+
+## Publish check — 11:20 IST
+- **YouTube: published** 11:00 IST — https://www.youtube.com/shorts/gtNI3ut4DTk (title as sent: "What Happens Inside an AI Video Generator? (4 Steps) #shorts")
+- **LinkedIn: published** 11:00 IST — https://www.linkedin.com/feed/update/urn:li:ugcPost:7535938834073739264
+- **Instagram: failed.** Buffer error: "It looks like Buffer has lost the authorization to post to Facebook." The Instagram channel (@dynavidsapp) shows `isDisconnected: true`. Rahul has to reconnect it in Buffer; afterwards the failed post can be re-sent with Share now. Until then every Instagram post will fail.

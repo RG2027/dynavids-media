@@ -22,36 +22,41 @@
   "posts": {
    "instagram": {
     "buffer_id": "6b17054b9c330c6ae01b861a",
-    "status": "scheduled",
+    "status": "failed",
     "due": "2026-12-08T11:00:00+05:30",
     "url": null,
-    "metrics": null
+    "metrics": null,
+    "error": "Buffer: \"It looks like Buffer has lost the authorization to post to Facebook.\" Channel isDisconnected=true at 11:20 IST"
    },
    "youtube": {
     "buffer_id": "6b17054c35962ff45d511644",
-    "status": "scheduled",
+    "status": "published",
     "due": "2026-12-08T11:00:00+05:30",
-    "url": null,
-    "metrics": null
+    "url": "https://www.youtube.com/shorts/gtNI3ut4DTk",
+    "metrics": null,
+    "sent_at": "2026-12-08T11:00:15+05:30"
    },
    "linkedin": {
     "buffer_id": "6b17054d824c41499175bbf8",
-    "status": "scheduled",
+    "status": "published",
     "due": "2026-12-08T11:00:00+05:30",
-    "url": null,
-    "metrics": null
+    "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7535938834073739264",
+    "metrics": null,
+    "sent_at": "2026-12-08T11:00:29+05:30"
    }
   },
   "errors": [
-   "GitHub releases API blocked for sessions; media hosted in repo via raw.githubusercontent.com"
+   "GitHub releases API blocked for sessions; media hosted in repo via raw.githubusercontent.com",
+   "Instagram post failed at 11:00 IST: Buffer channel @dynavidsapp disconnected (lost Facebook authorization). Needs Rahul to reconnect in Buffer."
   ],
   "lessons": [
    "Day 1 media was rendered before the frame-0 hook fix: frame 0 shows only the logo, headline is fully visible from ~0.2 s. All later slots must render with hook_frame0 on.",
    "IG and YT share one vertical file (vertical_9x16.mp4) with the same spoken CTA; from the PM slot on, render ig_9x16 / yt_9x16 separately with platform-specific CTAs."
   ],
   "next": [
-   "Confirm all three went live after 11:00 IST; record public URLs",
-   "Record 24h metrics on the Day 2 AM run",
+   "If the Instagram channel is reconnected, re-send this failed Reel (Buffer post 6b17054b9c330c6ae01b861a, Share now) before or alongside the PM slot, and say so in the report",
+   "Check get_channel isDisconnected for Instagram before scheduling every slot; if still disconnected, schedule YT + LI and report IG as blocked",
+   "Record 24h metrics for YT and LI on the Day 2 AM run",
    "Day 1 PM: 20-35 s, different template set and look from AM"
   ],
   "experiment": {
