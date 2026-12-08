@@ -176,10 +176,10 @@ function seek(t){
  bg(t);
  const sc=S.scenes.find(x=>t>=x.t0&&t<x.t1)||S.scenes[S.scenes.length-1],lt=t-sc.t0,d=sc.t1-sc.t0;
  document.getElementById('prog').style.width=(100*t/S.duration)+'%';
- const ha=ap(lt,0,.45),hd=document.getElementById('head'),kk=document.getElementById('kick');
+ const first=sc===S.scenes[0],ha=first&&S.hook_frame0!==false?1:ap(lt,0,.45),hd=document.getElementById('head'),kk=document.getElementById('kick'); // frame 0 already shows the hook
  kk.textContent=sc.kick||'';kk.style.opacity=ap(lt,.05,.4);
  hd.innerHTML=(sc.head||'').replace(/\*(.+?)\*/g,'<b>$1</b>');hd.style.opacity=ha;hd.style.transform=`translateY(${(1-ha)*30}px)`;
- const st=document.getElementById('stage');st.innerHTML=(T[sc.type]||T.kinetic)(lt,d,sc);
+ const st=document.getElementById('stage');st.innerHTML=(T[sc.type]||T.kinetic)(first&&S.hook_frame0!==false?lt+(sc.lead||.6):lt,d,sc);
  const out=cl((sc.t1-t)/.25);st.style.opacity=sc===S.scenes[S.scenes.length-1]?1:out;
  // captions: phrase chunks with the spoken word highlighted
  const cap=document.getElementById('cap');const ch=(S.captions||[]).find(c=>t>=c.t0&&t<c.t1);

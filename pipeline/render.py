@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Render one campaign day: days/dayNN/spec.json -> 9:16 (Instagram + YouTube) and 1:1 (LinkedIn) MP4s + covers.
+"""Render one slot: days/<slot>/spec.json -> ig_9x16.mp4, yt_9x16.mp4, li_1x1.mp4 (+ cover_ig/yt/li.jpg).
+Per-platform cuts come from spec["platforms"] = {"ig"|"yt"|"li": {top-level overrides, "scenes": {index: {...}}}}.
 
 usage: python3 pipeline/render.py days/day01 [--models DIR] [--preview]
 Narration: Kokoro (offline). Visuals: pipeline/engine.html rendered frame by frame in Chromium.
@@ -124,25 +125,30 @@ def mix(voice: Path, bed: Path, out: Path):
          "-map", "[a]", "-ar", "44100", "-c:a", "aac", "-b:a", "192k", str(out)])
 
 
-def frames(spec, day: Path, preview=False):
+def frames(spec, day: Path, fmt: str, tag: str, preview=False):
+    """Render one platform cut. Scenes identical to an already-rendered cut are reused from day/_cache."""
+    import hashlib
     from playwright.sync_api import sync_playwright
-    outs = {}
+    w, h = FORMATS[fmt]; cache = day / "_cache"; cache.mkdir(exist_ok=True)
+    parts = []
     with sync_playwright() as p:
         b = p.chromium.launch()
-        for fmt, (w, h) in FORMATS.items():
-            pg = b.new_page(viewport={"width": w, "height": h})
-            pg.goto((ROOT / "engine.html").as_uri()); pg.wait_for_timeout(300)
-            pg.evaluate("([s,f])=>{setup(s,f)}", [spec, fmt])
-            pg.evaluate("document.fonts.ready")
-            if preview:
-                for i, sc in enumerate(spec["scenes"]):
-                    tt = sc["t0"] + (sc["t1"] - sc["t0"]) * .8
-                    pg.evaluate(f"seek({tt})"); pg.screenshot(path=str(day / f"preview_{fmt}_{i:02d}.jpg"), type="jpeg", quality=80)
-                continue
-            parts = []
+        pg = b.new_page(viewport={"width": w, "height": h})
+        pg.goto((ROOT / "engine.html").as_uri()); pg.wait_for_timeout(300)
+        pg.evaluate("([s,f])=>{setup(s,f)}", [spec, fmt])
+        pg.evaluate("document.fonts.ready")
+        if preview:
             for i, sc in enumerate(spec["scenes"]):
+                pg.evaluate(f"seek({sc['t0'] + (sc['t1'] - sc['t0']) * .8})")
+                pg.screenshot(path=str(day / f"preview_{tag}_{i:02d}.jpg"), type="jpeg", quality=80)
+            b.close(); return []
+        for i, sc in enumerate(spec["scenes"]):
+            caps = [c for c in spec["captions"] if c["t1"] > sc["t0"] and c["t0"] < sc["t1"]]
+            key = hashlib.sha1(json.dumps([fmt, sc, caps, spec["duration"], spec.get("series")], sort_keys=True).encode()).hexdigest()[:16]
+            fin = cache / f"{key}.mp4"
+            if not fin.exists():
                 f0, f1 = round(sc["t0"] * FPS), round(sc["t1"] * FPS)
-                tmp = day / f"_seg_{fmt}_{i:02d}.part.mp4"; fin = day / f"_seg_{fmt}_{i:02d}.mp4"
+                tmp = cache / f"{key}.part.mp4"
                 ff = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "image2pipe", "-framerate", str(FPS),
                                        "-c:v", "mjpeg", "-i", "-", "-c:v", "libx264", "-preset", "veryfast", "-crf", "18",
                                        "-pix_fmt", "yuv420p", "-r", str(FPS), "-f", "mp4", str(tmp)], stdin=subprocess.PIPE)
@@ -150,15 +156,23 @@ def frames(spec, day: Path, preview=False):
                     pg.evaluate(f"seek({fr / FPS})")
                     ff.stdin.write(pg.screenshot(type="jpeg", quality=92))
                 ff.stdin.close()
-                if ff.wait() != 0: sys.exit(f"segment {fmt}{i} failed")
-                tmp.rename(fin); parts.append(fin)
-            # cover: a designed still from the hook (Instagram/YouTube use thumbnailOffset; LinkedIn too)
-            pg.evaluate(f"seek({spec.get('cover', 2.6)})")
-            pg.screenshot(path=str(day / f"cover_{fmt}.jpg"), type="jpeg", quality=92)
-            outs[fmt] = parts
-            pg.close()
+                if ff.wait() != 0: sys.exit(f"segment {tag}{i} failed")
+                tmp.rename(fin)
+            parts.append(fin)
+        pg.evaluate(f"seek({spec.get('cover', 2.6)})")
+        pg.screenshot(path=str(day / f"cover_{tag}.jpg"), type="jpeg", quality=92)
         b.close()
-    return outs
+    return parts
+
+
+def merged(base, ov):
+    """Platform cut = base spec + overrides. ov may hold top-level fields and scenes: {index: {field: value}}."""
+    import copy
+    sp = copy.deepcopy(base); ov = copy.deepcopy(ov or {})
+    for k, v in ov.pop("scenes", {}).items():
+        sp["scenes"][int(k)].update(v)
+    sp.update(ov); sp.pop("platforms", None)
+    return sp
 
 
 def run(cmd):
@@ -172,30 +186,38 @@ def probe(p):
     return {"w": v["width"], "h": v["height"], "dur": float(j["format"]["duration"]), "audio": any(s["codec_type"] == "audio" for s in j["streams"])}
 
 
+CUTS = {"ig": ("v", "ig_9x16.mp4"), "yt": ("v", "yt_9x16.mp4"), "li": ("s", "li_1x1.mp4")}
+
+
 def main():
     day = Path(sys.argv[1]).resolve()
     models = Path(sys.argv[sys.argv.index("--models") + 1]) if "--models" in sys.argv else Path.home() / "models"
     preview = "--preview" in sys.argv
-    spec = json.loads((day / "spec.json").read_text())
-    spec = tts(spec, day / "_voice.wav", models)
-    (day / "timeline.json").write_text(json.dumps(spec, indent=1))
-    if preview:
-        frames(spec, day, preview=True); print("previews written", spec["duration"]); return
-    music(spec, day / "_music.wav")
-    mix(day / "_voice.wav", day / "_music.wav", day / "_audio.m4a")
-    parts = frames(spec, day)
-    names = {"v": "vertical_9x16.mp4", "s": "square_1x1.mp4"}
-    report = {}
-    for fmt, segs in parts.items():
-        lst = day / f"_concat_{fmt}.txt"
-        lst.write_text("".join(f"file '{s.name}'\n" for s in segs))
-        silent = day / f"_silent_{fmt}.mp4"
+    base = json.loads((day / "spec.json").read_text())
+    report, timelines = {}, {}
+    for tag, (fmt, name) in CUTS.items():
+        sp = merged(base, base.get("platforms", {}).get(tag))
+        sp = tts(sp, day / f"_voice_{tag}.wav", models)
+        timelines[tag] = sp
+        if preview:
+            frames(sp, day, fmt, tag, preview=True); continue
+        music(sp, day / f"_music_{tag}.wav")
+        mix(day / f"_voice_{tag}.wav", day / f"_music_{tag}.wav", day / f"_audio_{tag}.m4a")
+        segs = frames(sp, day, fmt, tag)
+        lst = day / f"_concat_{tag}.txt"
+        lst.write_text("".join(f"file '{s.resolve()}'\n" for s in segs))
+        silent = day / f"_silent_{tag}.mp4"
         run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(lst), "-c", "copy", str(silent)])
-        out = day / names[fmt]
-        run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(silent), "-i", str(day / "_audio.m4a"), "-map", "0:v", "-map", "1:a",
+        out = day / name
+        run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(silent), "-i", str(day / f"_audio_{tag}.m4a"), "-map", "0:v", "-map", "1:a",
              "-c:v", "copy", "-c:a", "copy", "-shortest", "-movflags", "+faststart", str(out)])
-        report[names[fmt]] = probe(out)
-    for f in day.glob("_*"): f.unlink()
+        report[name] = probe(out)
+    (day / "timeline.json").write_text(json.dumps(timelines, indent=1))
+    import shutil
+    for f in day.glob("_*"):
+        shutil.rmtree(f) if f.is_dir() else f.unlink()
+    if preview:
+        print("previews written", {k: v["duration"] for k, v in timelines.items()}); return
     (day / "render_report.json").write_text(json.dumps(report, indent=1))
     print(json.dumps(report))
 
