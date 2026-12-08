@@ -1,4 +1,5 @@
 # Scoreboard (updated every run)
+Last update: 2026-12-08 09:25 IST (Day 1 AM run). 1 slot scheduled (Day 1 AM, 11:00 IST), 0 published so far: no campaign views yet. 59 slots remain after Day 1 AM.
 
 | Platform | Posts | Views | Goal | Still needed | Needed per remaining slot | Followers/subs gained |
 |---|---|---|---|---|---|---|
@@ -9,7 +10,7 @@
 ## Tactics
 | Tactic | Status | Evidence |
 |---|---|---|
-| Hook on frame 0 | testing | — |
+| Hook on frame 0 | testing | Day 1 AM predates it (headline fades in by 0.2 s); first true test is Day 1 PM |
 | 20–35 s length | testing | Day 1 AM is 46 s (baseline) |
 | Send/save CTA (IG) | testing | — |
 | Hindi / Hinglish cuts | testing | — |
