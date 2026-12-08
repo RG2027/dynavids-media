@@ -21,12 +21,13 @@
   "media": "media/day01/",
   "posts": {
    "instagram": {
-    "buffer_id": "6b17054b9c330c6ae01b861a",
-    "status": "failed",
-    "due": "2026-12-08T11:00:00+05:30",
-    "url": null,
-    "metrics": null,
-    "error": "Buffer: \"It looks like Buffer has lost the authorization to post to Facebook.\" Channel isDisconnected=true at 11:20 IST"
+    "buffer_id": "6b179e3deec48920d0ee0abb",
+    "failed_buffer_id": "6b17054b9c330c6ae01b861a",
+    "status": "published",
+    "sent_at": "2026-12-08T11:36:47+05:30",
+    "url": "https://www.instagram.com/reel/DgrUgfVgSA9/",
+    "note": "Published 36 min late (11:36 IST, not 11:00) after Rahul reconnected Instagram; new channel ID 6b179e195ead0a865d53d1f7",
+    "metrics": null
    },
    "youtube": {
     "buffer_id": "6b17054c35962ff45d511644",
@@ -51,10 +52,10 @@
   ],
   "lessons": [
    "Day 1 media was rendered before the frame-0 hook fix: frame 0 shows only the logo, headline is fully visible from ~0.2 s. All later slots must render with hook_frame0 on.",
-   "IG and YT share one vertical file (vertical_9x16.mp4) with the same spoken CTA; from the PM slot on, render ig_9x16 / yt_9x16 separately with platform-specific CTAs."
+   "IG and YT share one vertical file (vertical_9x16.mp4) with the same spoken CTA; from the PM slot on, render ig_9x16 / yt_9x16 separately with platform-specific CTAs.",
+   "Reconnecting Instagram in Buffer creates a new channel ID; check list_channels before scheduling instead of trusting the stored ID."
   ],
   "next": [
-   "If the Instagram channel is reconnected, re-send this failed Reel (Buffer post 6b17054b9c330c6ae01b861a, Share now) before or alongside the PM slot, and say so in the report",
    "Check get_channel isDisconnected for Instagram before scheduling every slot; if still disconnected, schedule YT + LI and report IG as blocked",
    "Record 24h metrics for YT and LI on the Day 2 AM run",
    "Day 1 PM: 20-35 s, different template set and look from AM"

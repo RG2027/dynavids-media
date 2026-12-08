@@ -7,7 +7,7 @@ Source of truth for every scheduled run. The campaign brief is `CAMPAIGN.md`, th
 - Scheduled runs start ~09:20 IST (AM slot) and ~17:20 IST (PM slot), because rendering takes minutes. A run started before 14:00 IST handles the AM slot, otherwise the PM slot. Posts are created in Buffer with `mode: customScheduled`, `dueAt: <date>T11:00:00+05:30` (AM) or `<date>T19:00:00+05:30` (PM). A post whose slot time has already passed is **not** published late without saying so in the report.
 - Folders: AM = `dayNN`, PM = `dayNN-pm` (in `days/`, `media/` and `reports/`). The two slots of a day must have different topics, pillars and looks; never repeat a topic from any earlier slot.
 - Buffer org `6b16fac6baa41fcf238db3f3` ("My organization", free plan: max 10 scheduled posts, 3 channels).
-  - Instagram `6b16fb235ead0a865d491f77` (@dynavidsapp, business) — `metadata.instagram = {type: "reel", shouldShareToFeed: true, isAiGenerated: true}`
+  - Instagram `6b179e195ead0a865d53d1f7` (@dynavidsapp, business; reconnected 2026-12-08, old ID 6b16fb235ead0a865d491f77 is gone) — `metadata.instagram = {type: "reel", shouldShareToFeed: true, isAiGenerated: true}`
   - YouTube `6b16fb4c5ead0a865d49251b` (@Dynavids-App) — `metadata.youtube = {type: "short", title, categoryId: "28", privacy: "public", madeForKids: false, isAiGenerated: true}`
   - LinkedIn `6b16fb705ead0a865d492a7e` (Dynavids page) — square video
   - Always `schedulingType: "automatic"`; video asset `thumbnailOffset` = cover time in ms.

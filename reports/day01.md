@@ -22,3 +22,8 @@
 - **YouTube: published** 11:00 IST — https://www.youtube.com/shorts/gtNI3ut4DTk (title as sent: "What Happens Inside an AI Video Generator? (4 Steps) #shorts")
 - **LinkedIn: published** 11:00 IST — https://www.linkedin.com/feed/update/urn:li:ugcPost:7535938834073739264
 - **Instagram: failed.** Buffer error: "It looks like Buffer has lost the authorization to post to Facebook." The Instagram channel (@dynavidsapp) shows `isDisconnected: true`. Rahul has to reconnect it in Buffer; afterwards the failed post can be re-sent with Share now. Until then every Instagram post will fail.
+
+## Instagram re-post — 11:36 IST
+- Rahul reconnected Instagram in Buffer. It came back as a **new channel** `6b179e195ead0a865d53d1f7` (the old ID no longer exists); RUNBOOK.md updated.
+- **Instagram: published** 11:36 IST (36 min after the 11:00 slot) — https://www.instagram.com/reel/DgrUgfVgSA9/ · Buffer post `6b179e3deec48920d0ee0abb`, same video, caption and cover as planned.
+- Day 1 AM is now live on all three platforms. Instagram's 24 h checkpoint is measured from 11:36 IST.

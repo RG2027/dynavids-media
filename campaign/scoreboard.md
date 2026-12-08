@@ -1,9 +1,9 @@
 # Scoreboard (updated every run)
-Last update: 2026-12-08 11:20 IST. Day 1 AM published on YouTube and LinkedIn; Instagram failed (Buffer channel disconnected). No metrics yet; first 24 h checkpoint on the Day 2 AM run.
+Last update: 2026-12-08 11:37 IST. Day 1 AM live on all three: YouTube and LinkedIn at 11:00, Instagram at 11:36 (re-posted after channel reconnect). No metrics yet; first 24 h checkpoint on the Day 2 AM run.
 
 | Platform | Posts | Views | Goal | Still needed | Needed per remaining slot | Followers/subs gained |
 |---|---|---|---|---|---|---|
-| Instagram | 0 (1 failed) | 0 | 1,000,000 | 1,000,000 | — | — |
+| Instagram | 1 | 0 (pending) | 1,000,000 | 1,000,000 | — | — |
 | YouTube | 1 | 0 (pending) | 1,000,000 | 1,000,000 | — | — |
 | LinkedIn | 1 | 0 (pending) | 1,000,000 | 1,000,000 | — | — |
 
