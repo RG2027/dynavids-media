@@ -1,18 +1,20 @@
 # Scoreboard (updated every run)
-Last update: 2026-12-08 11:37 IST. Day 1 AM live on all three: YouTube and LinkedIn at 11:00, Instagram at 11:36 (re-posted after channel reconnect). No metrics yet; first 24 h checkpoint on the Day 2 AM run.
+Last update: 2026-12-08 17:45 IST. Day 1 AM live on all three (YT/LI 11:00, IG 11:36). Day 1 PM scheduled for 19:00 IST on all three. Buffer metrics not refreshed yet and the AM video is not in YouTube Analytics yet; first 24 h checkpoint on the Day 2 AM run.
 
 | Platform | Posts | Views | Goal | Still needed | Needed per remaining slot | Followers/subs gained |
 |---|---|---|---|---|---|---|
-| Instagram | 1 | 0 (pending) | 1,000,000 | 1,000,000 | — | — |
-| YouTube | 1 | 0 (pending) | 1,000,000 | 1,000,000 | — | — |
-| LinkedIn | 1 | 0 (pending) | 1,000,000 | 1,000,000 | — | — |
+| Instagram | 1 live + 1 scheduled | 0 (pending) | 1,000,000 | 1,000,000 | — | — |
+| YouTube | 1 live + 1 scheduled | 0 (pending) | 1,000,000 | 1,000,000 | — | — |
+| LinkedIn | 1 live + 1 scheduled | 0 (pending) | 1,000,000 | 1,000,000 | — | — |
 
 ## Tactics
 | Tactic | Status | Evidence |
 |---|---|---|
-| Hook on frame 0 | testing | Day 1 AM predates it (headline fades in by 0.2 s); first true test is Day 1 PM |
-| 20–35 s length | testing | Day 1 AM is 46 s (baseline) |
-| Send/save CTA (IG) | testing | — |
+| Hook on frame 0 | testing | Day 1 AM predates it; Day 1 PM is the first frame-0 render |
+| 20–35 s length | testing | Day 1 AM 46 s (baseline) vs Day 1 PM 35 s |
+| Before/after chat template | testing | Day 1 PM |
+| Male voice (am_michael) | testing | Day 1 PM (AM used af_heart) |
+| Send/save CTA (IG) | testing | Day 1 PM spoken 'Save this' |
 | Hindi / Hinglish cuts | testing | — |
 
 ## Baseline before the campaign (Nov 8 – Dec 8 2026, 21 posts per platform; pulled Dec 8 09:00 IST)

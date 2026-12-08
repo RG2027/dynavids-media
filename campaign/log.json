@@ -80,5 +80,71 @@
    "by": "Day 1 AM run",
    "buffer": "all 3 posts status=scheduled, dueAt 2026-12-08T11:00:00+05:30, no errors; media URLs return HTTP 200; files 1080x1920 / 1080x1080, 45.8 s, audio present"
   }
+ },
+ {
+  "day": 1,
+  "slot": "pm",
+  "date": "2026-12-08",
+  "lang": "en",
+  "topic": "Prompting: 3 tricks for better AI answers",
+  "pillar": "AI skills (prompting)",
+  "duration_s": {
+   "ig": 34.4,
+   "yt": 35.4,
+   "li": 35.1
+  },
+  "hook": "Same AI. Better answer. (on frame 0, before/after chat card already visible)",
+  "voice": "am_michael",
+  "template_list": [
+   "chat",
+   "chat",
+   "chat",
+   "chat",
+   "kinetic",
+   "outro"
+  ],
+  "release": "media/day01-pm/ (raw.githubusercontent.com)",
+  "experiment": {
+   "variable": "format",
+   "variant": "~35 s before/after chat template, frame-0 hook, male voice am_michael, loop ending, platform-specific spoken CTAs (IG save, YT subscribe, LI comment)",
+   "hypothesis": "A short before/after with the payoff on frame 0 holds viewers longer than the 46 s AM baseline (IG avg watch 3.6 s pre-campaign)"
+  },
+  "posts": {
+   "instagram": {
+    "buffer_id": "6b17f2014c812eeceb36b51e",
+    "status": "scheduled",
+    "due": "2026-12-08T19:00:00+05:30",
+    "url": null,
+    "metrics": null
+   },
+   "youtube": {
+    "buffer_id": "6b17f202618e37cab46b2aad",
+    "status": "scheduled",
+    "due": "2026-12-08T19:00:00+05:30",
+    "url": null,
+    "title": "Prompt Tricks: 3 Ways to Get Better AI Answers",
+    "metrics": null
+   },
+   "linkedin": {
+    "buffer_id": "6b17f20233f1c4451dc79d1f",
+    "status": "scheduled",
+    "due": "2026-12-08T19:00:00+05:30",
+    "url": null,
+    "metrics": null
+   }
+  },
+  "errors": [
+   "Web fetch of the Anthropic prompt-engineering docs (docs.claude.com) was refused in this run (permission not answered); the three tips are standard prompting practice but no source quote was captured."
+  ],
+  "lessons": [
+   "New 'chat' before/after template added to engine.html (vague prompt vs better prompt + result).",
+   "Square cut makes chat-card text small (~20 px); for chat-heavy videos give the li cut a larger stage or fewer output lines.",
+   "SVG collapses repeated spaces: don't fake table columns with spaces, use separators."
+  ],
+  "next": [
+   "Day 2 AM: record 24h metrics for Day 1 AM (YT/LI from 11:00, IG from 11:36) and 24h-pending status for Day 1 PM",
+   "Check Day 1 PM went live after 19:00 and record URLs",
+   "Compare Day 1 PM vs AM avg view duration / engaged-view share at 48 h"
+  ]
  }
 ]
