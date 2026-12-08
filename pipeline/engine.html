@@ -163,6 +163,22 @@ T.bars=(lt,d,sc)=>{
   s+=`${tx(40,y+30,x[0],30,C.ink,600)}<rect x="40" y="${y+48}" width="${w}" height="${g*.38}" rx="10" fill="${i===it.length-1?C.lime:'#3d5a2c'}"/>${tx(60+w,y+48+g*.3,x[2]||x[1],28,C.lime,700,'start','GMono',a)}`});
  return s;
 };
+T.chat=(lt,d,sc)=>{ // before/after prompt: vague prompt + weak reply, then the better prompt + useful reply
+ const R='#ff6b5b',sw=sc.swap||Math.min(1.6,d*.35);let s='';
+ const a1=ap(lt,0,.35),dim=lt>sw?.45:1;
+ s+=`<g opacity="${a1*dim}">${box(20,10,860,300,24,'#0f1513','#3a2522',3)}${tx(56,62,'✕  '+(sc.badTag||'VAGUE PROMPT'),22,R,700,'start','GMono')}
+ ${box(330,86,520,74,37,'#22302a',C.line,2)}${tx(820,134,sc.bad||'',30,C.soft,600,'end')}`;
+ wrap(sc.badOut||'',40).slice(0,3).forEach((ln,i)=>s+=tx(56,214+i*40,ln,26,C.faint,500));
+ s+='</g>';
+ const a2=ap(lt,sw,.45);if(a2<=0)return s;
+ const g=wrap(sc.good||'',30).slice(0,3),tn=Math.floor(cl((lt-sw-.2)/.9)*(sc.good||'').length);let used=0;
+ s+=`<g ${mv(a2,40)}>${box(20,340,860,450,24,'#0f1513',C.lime,3)}${tx(56,394,'✓  '+(sc.goodTag||'BETTER PROMPT'),22,C.lime,700,'start','GMono')}
+ ${box(150,418,700,40+g.length*44,30,C.lime,C.lime,2)}`;
+ g.forEach((ln,i)=>{const n=cl(tn-used,0,ln.length);used+=ln.length+1;s+=tx(180,468+i*44,ln.slice(0,n),31,C.paper,700)});
+ const oy=490+g.length*44;(sc.goodOut||[]).slice(0,4).forEach((ln,i)=>{const a=ap(lt,sw+1.2+i*.35,.3);
+  s+=`<g opacity="${a}"><rect x="56" y="${oy+i*58-22}" width="10" height="30" rx="5" fill="${C.lime}"/>${tx(84,oy+i*58,ln,29,C.ink,600)}</g>`});
+ return s+'</g>';
+};
 T.outro=(lt,d,sc)=>{
  const a=ap(lt,0,.6),k=.9+.1*a;let s=`<g opacity="${a}" transform="translate(450 260) scale(${k}) translate(-450 -260)"><circle cx="150" cy="244" r="30" fill="${C.lime}"/>${tx(470,280,'Dynavids',118,C.ink,780,'middle','Bric')}</g>`;
  s+=`<g ${mv(ap(lt,.5),20)}>${tx(450,380,sc.tag||'AI video studio for explainers, stories and reels',30,C.soft,500,'middle')}</g>`;

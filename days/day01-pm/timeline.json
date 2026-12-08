@@ -1,0 +1,2266 @@
+{
+ "ig": {
+  "day": 1,
+  "slot": "pm",
+  "date": "2026-12-08",
+  "series": "AI, decoded \u00b7 Day 01 PM",
+  "lang": "en-us",
+  "voice": "am_michael",
+  "speed": 1.1,
+  "cover": 0.4,
+  "pad": 0.3,
+  "topic": "Prompting: 3 tricks for better AI answers",
+  "pillar": "AI skills (prompting)",
+  "experiment": {
+   "variable": "format",
+   "variant": "~25 s, before/after chat template, frame-0 hook, male voice am_michael, loop ending",
+   "hypothesis": "A short before/after with the payoff on frame 0 holds viewers longer than the 46 s AM baseline (IG avg watch 3.6 s pre-campaign)"
+  },
+  "scenes": [
+   {
+    "type": "chat",
+    "head": "Same AI. *Better answer.*",
+    "kick": "3 prompt tricks",
+    "lead": 2.2,
+    "swap": 0.9,
+    "bad": "Write a caption",
+    "badOut": "Here is a caption about your product. It is great and you will love it...",
+    "good": "Caption for a coffee shop reel, for students, under 12 words",
+    "goodOut": [
+     "Cheap coffee. Fast wifi.",
+     "Your exam-week HQ."
+    ],
+    "say": "Same AI. Way better answer. The difference is the prompt. Three tricks.",
+    "min": 3.6,
+    "t0": 0.0,
+    "t1": 4.935
+   },
+   {
+    "type": "chat",
+    "kick": "Trick 01",
+    "head": "Say *who it's for*",
+    "swap": 1.4,
+    "bad": "Explain RAG",
+    "badOut": "Retrieval-augmented generation is a framework that combines dense retrieval...",
+    "good": "Explain RAG to a beginner in 3 lines",
+    "goodOut": [
+     "1. The AI looks things up first",
+     "2. Then answers from what it found",
+     "3. So it makes less up"
+    ],
+    "say": "One: say who it's for. Explain RAG gets a textbook. Explain it to a beginner in three lines gets an answer you can use.",
+    "t0": 4.935,
+    "t1": 13.476
+   },
+   {
+    "type": "chat",
+    "kick": "Trick 02",
+    "head": "Show *one example*",
+    "swap": 1.2,
+    "badTag": "NO EXAMPLE",
+    "goodTag": "WITH AN EXAMPLE",
+    "bad": "Give me video titles",
+    "badOut": "1. Amazing Video  2. Must Watch  3. You Won't Believe This...",
+    "good": "Titles like: 'Why AI runs on GPUs' \u2014 give 3",
+    "goodOut": [
+     "Why AI needs so much data",
+     "Why chatbots make things up",
+     "Why AI is priced per token"
+    ],
+    "say": "Two: show one example. The AI copies the pattern, the tone, and the length.",
+    "t0": 13.476,
+    "t1": 18.428
+   },
+   {
+    "type": "chat",
+    "kick": "Trick 03",
+    "head": "Name the *format*",
+    "swap": 1.2,
+    "badTag": "NO FORMAT",
+    "goodTag": "FORMAT SET",
+    "bad": "Compare 3 laptops",
+    "badOut": "Well, each laptop has its strengths. The first one offers a good balance of...",
+    "good": "Compare 3 laptops as a table: price, battery, weight",
+    "goodOut": [
+     "Price \u00b7 Battery \u00b7 Weight",
+     "A: $699 \u00b7 14 h \u00b7 1.2 kg",
+     "B: $899 \u00b7 18 h \u00b7 1.4 kg"
+    ],
+    "say": "Three: name the format. A table, five bullets, or JSON. Now you can actually use it.",
+    "t0": 18.428,
+    "t1": 24.523
+   },
+   {
+    "type": "kinetic",
+    "kick": "Recap",
+    "head": "Your next prompt:",
+    "lines": [
+     "Who it's for",
+     "One example",
+     "The format"
+    ],
+    "gap": 0.4,
+    "say": "Who it's for, one example, the format. Save this for your next prompt, and watch the same AI give you a better answer.",
+    "t0": 24.523,
+    "t1": 32.176
+   },
+   {
+    "type": "outro",
+    "head": "",
+    "url": "dynavids.com",
+    "cta": "One prompt \u2192 a finished explainer",
+    "tag": "AI video studio for explainers, stories and reels",
+    "say": "",
+    "min": 2.2,
+    "t0": 32.176,
+    "t1": 34.376
+   }
+  ],
+  "duration": 34.376,
+  "captions": [
+   {
+    "t0": 0.35,
+    "t1": 1.025,
+    "words": [
+     {
+      "w": "Same",
+      "t0": 0.35,
+      "t1": 0.618
+     },
+     {
+      "w": "AI.",
+      "t0": 0.618,
+      "t1": 0.975
+     }
+    ]
+   },
+   {
+    "t0": 0.975,
+    "t1": 2.141,
+    "words": [
+     {
+      "w": "Way",
+      "t0": 0.975,
+      "t1": 1.198
+     },
+     {
+      "w": "better",
+      "t0": 1.198,
+      "t1": 1.555
+     },
+     {
+      "w": "answer.",
+      "t0": 1.555,
+      "t1": 2.091
+     }
+    ]
+   },
+   {
+    "t0": 2.091,
+    "t1": 3.3009999999999997,
+    "words": [
+     {
+      "w": "The",
+      "t0": 2.091,
+      "t1": 2.314
+     },
+     {
+      "w": "difference",
+      "t0": 2.314,
+      "t1": 2.85
+     },
+     {
+      "w": "is",
+      "t0": 2.85,
+      "t1": 3.028
+     },
+     {
+      "w": "the",
+      "t0": 3.028,
+      "t1": 3.251
+     }
+    ]
+   },
+   {
+    "t0": 3.251,
+    "t1": 3.8369999999999997,
+    "words": [
+     {
+      "w": "prompt.",
+      "t0": 3.251,
+      "t1": 3.787
+     }
+    ]
+   },
+   {
+    "t0": 3.787,
+    "t1": 4.685,
+    "words": [
+     {
+      "w": "Three",
+      "t0": 3.787,
+      "t1": 4.099
+     },
+     {
+      "w": "tricks.",
+      "t0": 4.099,
+      "t1": 4.635
+     }
+    ]
+   },
+   {
+    "t0": 5.035,
+    "t1": 5.558,
+    "words": [
+     {
+      "w": "One:",
+      "t0": 5.035,
+      "t1": 5.508
+     }
+    ]
+   },
+   {
+    "t0": 5.508,
+    "t1": 6.818,
+    "words": [
+     {
+      "w": "say",
+      "t0": 5.508,
+      "t1": 5.77
+     },
+     {
+      "w": "who",
+      "t0": 5.77,
+      "t1": 6.033
+     },
+     {
+      "w": "it's",
+      "t0": 6.033,
+      "t1": 6.296
+     },
+     {
+      "w": "for.",
+      "t0": 6.296,
+      "t1": 6.768
+     }
+    ]
+   },
+   {
+    "t0": 6.768,
+    "t1": 8.026,
+    "words": [
+     {
+      "w": "Explain",
+      "t0": 6.768,
+      "t1": 7.241
+     },
+     {
+      "w": "RAG",
+      "t0": 7.241,
+      "t1": 7.503
+     },
+     {
+      "w": "gets",
+      "t0": 7.503,
+      "t1": 7.819
+     },
+     {
+      "w": "a",
+      "t0": 7.819,
+      "t1": 7.976
+     }
+    ]
+   },
+   {
+    "t0": 7.976,
+    "t1": 8.761000000000001,
+    "words": [
+     {
+      "w": "textbook.",
+      "t0": 7.976,
+      "t1": 8.711
+     }
+    ]
+   },
+   {
+    "t0": 8.711,
+    "t1": 9.812000000000001,
+    "words": [
+     {
+      "w": "Explain",
+      "t0": 8.711,
+      "t1": 9.184
+     },
+     {
+      "w": "it",
+      "t0": 9.184,
+      "t1": 9.394
+     },
+     {
+      "w": "to",
+      "t0": 9.394,
+      "t1": 9.604
+     },
+     {
+      "w": "a",
+      "t0": 9.604,
+      "t1": 9.762
+     }
+    ]
+   },
+   {
+    "t0": 9.762,
+    "t1": 10.915000000000001,
+    "words": [
+     {
+      "w": "beginner",
+      "t0": 9.762,
+      "t1": 10.287
+     },
+     {
+      "w": "in",
+      "t0": 10.287,
+      "t1": 10.497
+     },
+     {
+      "w": "three",
+      "t0": 10.497,
+      "t1": 10.865
+     }
+    ]
+   },
+   {
+    "t0": 10.865,
+    "t1": 12.228000000000002,
+    "words": [
+     {
+      "w": "lines",
+      "t0": 10.865,
+      "t1": 11.232
+     },
+     {
+      "w": "gets",
+      "t0": 11.232,
+      "t1": 11.547
+     },
+     {
+      "w": "an",
+      "t0": 11.547,
+      "t1": 11.757
+     },
+     {
+      "w": "answer",
+      "t0": 11.757,
+      "t1": 12.178
+     }
+    ]
+   },
+   {
+    "t0": 12.178,
+    "t1": 13.225000000000001,
+    "words": [
+     {
+      "w": "you",
+      "t0": 12.178,
+      "t1": 12.44
+     },
+     {
+      "w": "can",
+      "t0": 12.44,
+      "t1": 12.703
+     },
+     {
+      "w": "use.",
+      "t0": 12.703,
+      "t1": 13.175
+     }
+    ]
+   },
+   {
+    "t0": 13.575,
+    "t1": 14.016,
+    "words": [
+     {
+      "w": "Two:",
+      "t0": 13.575,
+      "t1": 13.966
+     }
+    ]
+   },
+   {
+    "t0": 13.966,
+    "t1": 15.056000000000001,
+    "words": [
+     {
+      "w": "show",
+      "t0": 13.966,
+      "t1": 14.226
+     },
+     {
+      "w": "one",
+      "t0": 14.226,
+      "t1": 14.443
+     },
+     {
+      "w": "example.",
+      "t0": 14.443,
+      "t1": 15.006
+     }
+    ]
+   },
+   {
+    "t0": 15.006,
+    "t1": 16.01,
+    "words": [
+     {
+      "w": "The",
+      "t0": 15.006,
+      "t1": 15.223
+     },
+     {
+      "w": "AI",
+      "t0": 15.223,
+      "t1": 15.397
+     },
+     {
+      "w": "copies",
+      "t0": 15.397,
+      "t1": 15.744
+     },
+     {
+      "w": "the",
+      "t0": 15.744,
+      "t1": 15.96
+     }
+    ]
+   },
+   {
+    "t0": 15.96,
+    "t1": 17.441,
+    "words": [
+     {
+      "w": "pattern,",
+      "t0": 15.96,
+      "t1": 16.524
+     },
+     {
+      "w": "the",
+      "t0": 16.524,
+      "t1": 16.741
+     },
+     {
+      "w": "tone,",
+      "t0": 16.741,
+      "t1": 17.174
+     },
+     {
+      "w": "and",
+      "t0": 17.174,
+      "t1": 17.391
+     }
+    ]
+   },
+   {
+    "t0": 17.391,
+    "t1": 18.178,
+    "words": [
+     {
+      "w": "the",
+      "t0": 17.391,
+      "t1": 17.608
+     },
+     {
+      "w": "length.",
+      "t0": 17.608,
+      "t1": 18.128
+     }
+    ]
+   },
+   {
+    "t0": 18.528,
+    "t1": 19.105,
+    "words": [
+     {
+      "w": "Three:",
+      "t0": 18.528,
+      "t1": 19.055
+     }
+    ]
+   },
+   {
+    "t0": 19.055,
+    "t1": 20.205000000000002,
+    "words": [
+     {
+      "w": "name",
+      "t0": 19.055,
+      "t1": 19.342
+     },
+     {
+      "w": "the",
+      "t0": 19.342,
+      "t1": 19.581
+     },
+     {
+      "w": "format.",
+      "t0": 19.581,
+      "t1": 20.155
+     }
+    ]
+   },
+   {
+    "t0": 20.155,
+    "t1": 21.785,
+    "words": [
+     {
+      "w": "A",
+      "t0": 20.155,
+      "t1": 20.299
+     },
+     {
+      "w": "table,",
+      "t0": 20.299,
+      "t1": 20.825
+     },
+     {
+      "w": "five",
+      "t0": 20.825,
+      "t1": 21.113
+     },
+     {
+      "w": "bullets,",
+      "t0": 21.113,
+      "t1": 21.735
+     }
+    ]
+   },
+   {
+    "t0": 21.735,
+    "t1": 22.455000000000002,
+    "words": [
+     {
+      "w": "or",
+      "t0": 21.735,
+      "t1": 21.926
+     },
+     {
+      "w": "JSON.",
+      "t0": 21.926,
+      "t1": 22.405
+     }
+    ]
+   },
+   {
+    "t0": 22.405,
+    "t1": 23.651,
+    "words": [
+     {
+      "w": "Now",
+      "t0": 22.405,
+      "t1": 22.644
+     },
+     {
+      "w": "you",
+      "t0": 22.644,
+      "t1": 22.883
+     },
+     {
+      "w": "can",
+      "t0": 22.883,
+      "t1": 23.122
+     },
+     {
+      "w": "actually",
+      "t0": 23.122,
+      "t1": 23.601
+     }
+    ]
+   },
+   {
+    "t0": 23.601,
+    "t1": 24.273,
+    "words": [
+     {
+      "w": "use",
+      "t0": 23.601,
+      "t1": 23.84
+     },
+     {
+      "w": "it.",
+      "t0": 23.84,
+      "t1": 24.223
+     }
+    ]
+   },
+   {
+    "t0": 24.623,
+    "t1": 25.789,
+    "words": [
+     {
+      "w": "Who",
+      "t0": 24.623,
+      "t1": 24.856
+     },
+     {
+      "w": "it's",
+      "t0": 24.856,
+      "t1": 25.088
+     },
+     {
+      "w": "for,",
+      "t0": 25.088,
+      "t1": 25.507
+     },
+     {
+      "w": "one",
+      "t0": 25.507,
+      "t1": 25.739
+     }
+    ]
+   },
+   {
+    "t0": 25.739,
+    "t1": 27.184,
+    "words": [
+     {
+      "w": "example,",
+      "t0": 25.739,
+      "t1": 26.343
+     },
+     {
+      "w": "the",
+      "t0": 26.343,
+      "t1": 26.576
+     },
+     {
+      "w": "format.",
+      "t0": 26.576,
+      "t1": 27.134
+     }
+    ]
+   },
+   {
+    "t0": 27.134,
+    "t1": 28.253,
+    "words": [
+     {
+      "w": "Save",
+      "t0": 27.134,
+      "t1": 27.413
+     },
+     {
+      "w": "this",
+      "t0": 27.413,
+      "t1": 27.692
+     },
+     {
+      "w": "for",
+      "t0": 27.692,
+      "t1": 27.924
+     },
+     {
+      "w": "your",
+      "t0": 27.924,
+      "t1": 28.203
+     }
+    ]
+   },
+   {
+    "t0": 28.203,
+    "t1": 29.648,
+    "words": [
+     {
+      "w": "next",
+      "t0": 28.203,
+      "t1": 28.482
+     },
+     {
+      "w": "prompt,",
+      "t0": 28.482,
+      "t1": 29.04
+     },
+     {
+      "w": "and",
+      "t0": 29.04,
+      "t1": 29.273
+     },
+     {
+      "w": "watch",
+      "t0": 29.273,
+      "t1": 29.598
+     }
+    ]
+   },
+   {
+    "t0": 29.598,
+    "t1": 30.996000000000002,
+    "words": [
+     {
+      "w": "the",
+      "t0": 29.598,
+      "t1": 29.831
+     },
+     {
+      "w": "same",
+      "t0": 29.831,
+      "t1": 30.11
+     },
+     {
+      "w": "AI",
+      "t0": 30.11,
+      "t1": 30.296
+     },
+     {
+      "w": "give",
+      "t0": 30.296,
+      "t1": 30.575
+     },
+     {
+      "w": "you",
+      "t0": 30.575,
+      "t1": 30.807
+     },
+     {
+      "w": "a",
+      "t0": 30.807,
+      "t1": 30.946
+     }
+    ]
+   },
+   {
+    "t0": 30.946,
+    "t1": 31.926000000000002,
+    "words": [
+     {
+      "w": "better",
+      "t0": 30.946,
+      "t1": 31.318
+     },
+     {
+      "w": "answer.",
+      "t0": 31.318,
+      "t1": 31.876
+     }
+    ]
+   }
+  ]
+ },
+ "yt": {
+  "day": 1,
+  "slot": "pm",
+  "date": "2026-12-08",
+  "series": "AI, decoded \u00b7 Day 01 PM",
+  "lang": "en-us",
+  "voice": "am_michael",
+  "speed": 1.1,
+  "cover": 0.4,
+  "pad": 0.3,
+  "topic": "Prompting: 3 tricks for better AI answers",
+  "pillar": "AI skills (prompting)",
+  "experiment": {
+   "variable": "format",
+   "variant": "~25 s, before/after chat template, frame-0 hook, male voice am_michael, loop ending",
+   "hypothesis": "A short before/after with the payoff on frame 0 holds viewers longer than the 46 s AM baseline (IG avg watch 3.6 s pre-campaign)"
+  },
+  "scenes": [
+   {
+    "type": "chat",
+    "head": "Same AI. *Better answer.*",
+    "kick": "3 prompt tricks",
+    "lead": 2.2,
+    "swap": 0.9,
+    "bad": "Write a caption",
+    "badOut": "Here is a caption about your product. It is great and you will love it...",
+    "good": "Caption for a coffee shop reel, for students, under 12 words",
+    "goodOut": [
+     "Cheap coffee. Fast wifi.",
+     "Your exam-week HQ."
+    ],
+    "say": "Same AI. Way better answer. The difference is the prompt. Three tricks.",
+    "min": 3.6,
+    "t0": 0.0,
+    "t1": 4.935
+   },
+   {
+    "type": "chat",
+    "kick": "Trick 01",
+    "head": "Say *who it's for*",
+    "swap": 1.4,
+    "bad": "Explain RAG",
+    "badOut": "Retrieval-augmented generation is a framework that combines dense retrieval...",
+    "good": "Explain RAG to a beginner in 3 lines",
+    "goodOut": [
+     "1. The AI looks things up first",
+     "2. Then answers from what it found",
+     "3. So it makes less up"
+    ],
+    "say": "One: say who it's for. Explain RAG gets a textbook. Explain it to a beginner in three lines gets an answer you can use.",
+    "t0": 4.935,
+    "t1": 13.476
+   },
+   {
+    "type": "chat",
+    "kick": "Trick 02",
+    "head": "Show *one example*",
+    "swap": 1.2,
+    "badTag": "NO EXAMPLE",
+    "goodTag": "WITH AN EXAMPLE",
+    "bad": "Give me video titles",
+    "badOut": "1. Amazing Video  2. Must Watch  3. You Won't Believe This...",
+    "good": "Titles like: 'Why AI runs on GPUs' \u2014 give 3",
+    "goodOut": [
+     "Why AI needs so much data",
+     "Why chatbots make things up",
+     "Why AI is priced per token"
+    ],
+    "say": "Two: show one example. The AI copies the pattern, the tone, and the length.",
+    "t0": 13.476,
+    "t1": 18.428
+   },
+   {
+    "type": "chat",
+    "kick": "Trick 03",
+    "head": "Name the *format*",
+    "swap": 1.2,
+    "badTag": "NO FORMAT",
+    "goodTag": "FORMAT SET",
+    "bad": "Compare 3 laptops",
+    "badOut": "Well, each laptop has its strengths. The first one offers a good balance of...",
+    "good": "Compare 3 laptops as a table: price, battery, weight",
+    "goodOut": [
+     "Price \u00b7 Battery \u00b7 Weight",
+     "A: $699 \u00b7 14 h \u00b7 1.2 kg",
+     "B: $899 \u00b7 18 h \u00b7 1.4 kg"
+    ],
+    "say": "Three: name the format. A table, five bullets, or JSON. Now you can actually use it.",
+    "t0": 18.428,
+    "t1": 24.523
+   },
+   {
+    "type": "kinetic",
+    "kick": "Recap",
+    "head": "Your next prompt:",
+    "lines": [
+     "Who it's for",
+     "One example",
+     "The format"
+    ],
+    "gap": 0.4,
+    "say": "Who it's for, one example, the format. Subscribe for a new AI trick every day, and watch the same AI give you a better answer.",
+    "t0": 24.523,
+    "t1": 33.226
+   },
+   {
+    "type": "outro",
+    "head": "",
+    "url": "dynavids.com",
+    "cta": "One prompt \u2192 a finished explainer",
+    "tag": "AI video studio for explainers, stories and reels",
+    "say": "",
+    "min": 2.2,
+    "t0": 33.226,
+    "t1": 35.426
+   }
+  ],
+  "duration": 35.426,
+  "captions": [
+   {
+    "t0": 0.35,
+    "t1": 1.025,
+    "words": [
+     {
+      "w": "Same",
+      "t0": 0.35,
+      "t1": 0.618
+     },
+     {
+      "w": "AI.",
+      "t0": 0.618,
+      "t1": 0.975
+     }
+    ]
+   },
+   {
+    "t0": 0.975,
+    "t1": 2.141,
+    "words": [
+     {
+      "w": "Way",
+      "t0": 0.975,
+      "t1": 1.198
+     },
+     {
+      "w": "better",
+      "t0": 1.198,
+      "t1": 1.555
+     },
+     {
+      "w": "answer.",
+      "t0": 1.555,
+      "t1": 2.091
+     }
+    ]
+   },
+   {
+    "t0": 2.091,
+    "t1": 3.3009999999999997,
+    "words": [
+     {
+      "w": "The",
+      "t0": 2.091,
+      "t1": 2.314
+     },
+     {
+      "w": "difference",
+      "t0": 2.314,
+      "t1": 2.85
+     },
+     {
+      "w": "is",
+      "t0": 2.85,
+      "t1": 3.028
+     },
+     {
+      "w": "the",
+      "t0": 3.028,
+      "t1": 3.251
+     }
+    ]
+   },
+   {
+    "t0": 3.251,
+    "t1": 3.8369999999999997,
+    "words": [
+     {
+      "w": "prompt.",
+      "t0": 3.251,
+      "t1": 3.787
+     }
+    ]
+   },
+   {
+    "t0": 3.787,
+    "t1": 4.685,
+    "words": [
+     {
+      "w": "Three",
+      "t0": 3.787,
+      "t1": 4.099
+     },
+     {
+      "w": "tricks.",
+      "t0": 4.099,
+      "t1": 4.635
+     }
+    ]
+   },
+   {
+    "t0": 5.035,
+    "t1": 5.558,
+    "words": [
+     {
+      "w": "One:",
+      "t0": 5.035,
+      "t1": 5.508
+     }
+    ]
+   },
+   {
+    "t0": 5.508,
+    "t1": 6.818,
+    "words": [
+     {
+      "w": "say",
+      "t0": 5.508,
+      "t1": 5.77
+     },
+     {
+      "w": "who",
+      "t0": 5.77,
+      "t1": 6.033
+     },
+     {
+      "w": "it's",
+      "t0": 6.033,
+      "t1": 6.296
+     },
+     {
+      "w": "for.",
+      "t0": 6.296,
+      "t1": 6.768
+     }
+    ]
+   },
+   {
+    "t0": 6.768,
+    "t1": 8.026,
+    "words": [
+     {
+      "w": "Explain",
+      "t0": 6.768,
+      "t1": 7.241
+     },
+     {
+      "w": "RAG",
+      "t0": 7.241,
+      "t1": 7.503
+     },
+     {
+      "w": "gets",
+      "t0": 7.503,
+      "t1": 7.819
+     },
+     {
+      "w": "a",
+      "t0": 7.819,
+      "t1": 7.976
+     }
+    ]
+   },
+   {
+    "t0": 7.976,
+    "t1": 8.761000000000001,
+    "words": [
+     {
+      "w": "textbook.",
+      "t0": 7.976,
+      "t1": 8.711
+     }
+    ]
+   },
+   {
+    "t0": 8.711,
+    "t1": 9.812000000000001,
+    "words": [
+     {
+      "w": "Explain",
+      "t0": 8.711,
+      "t1": 9.184
+     },
+     {
+      "w": "it",
+      "t0": 9.184,
+      "t1": 9.394
+     },
+     {
+      "w": "to",
+      "t0": 9.394,
+      "t1": 9.604
+     },
+     {
+      "w": "a",
+      "t0": 9.604,
+      "t1": 9.762
+     }
+    ]
+   },
+   {
+    "t0": 9.762,
+    "t1": 10.915000000000001,
+    "words": [
+     {
+      "w": "beginner",
+      "t0": 9.762,
+      "t1": 10.287
+     },
+     {
+      "w": "in",
+      "t0": 10.287,
+      "t1": 10.497
+     },
+     {
+      "w": "three",
+      "t0": 10.497,
+      "t1": 10.865
+     }
+    ]
+   },
+   {
+    "t0": 10.865,
+    "t1": 12.228000000000002,
+    "words": [
+     {
+      "w": "lines",
+      "t0": 10.865,
+      "t1": 11.232
+     },
+     {
+      "w": "gets",
+      "t0": 11.232,
+      "t1": 11.547
+     },
+     {
+      "w": "an",
+      "t0": 11.547,
+      "t1": 11.757
+     },
+     {
+      "w": "answer",
+      "t0": 11.757,
+      "t1": 12.178
+     }
+    ]
+   },
+   {
+    "t0": 12.178,
+    "t1": 13.225000000000001,
+    "words": [
+     {
+      "w": "you",
+      "t0": 12.178,
+      "t1": 12.44
+     },
+     {
+      "w": "can",
+      "t0": 12.44,
+      "t1": 12.703
+     },
+     {
+      "w": "use.",
+      "t0": 12.703,
+      "t1": 13.175
+     }
+    ]
+   },
+   {
+    "t0": 13.575,
+    "t1": 14.016,
+    "words": [
+     {
+      "w": "Two:",
+      "t0": 13.575,
+      "t1": 13.966
+     }
+    ]
+   },
+   {
+    "t0": 13.966,
+    "t1": 15.056000000000001,
+    "words": [
+     {
+      "w": "show",
+      "t0": 13.966,
+      "t1": 14.226
+     },
+     {
+      "w": "one",
+      "t0": 14.226,
+      "t1": 14.443
+     },
+     {
+      "w": "example.",
+      "t0": 14.443,
+      "t1": 15.006
+     }
+    ]
+   },
+   {
+    "t0": 15.006,
+    "t1": 16.01,
+    "words": [
+     {
+      "w": "The",
+      "t0": 15.006,
+      "t1": 15.223
+     },
+     {
+      "w": "AI",
+      "t0": 15.223,
+      "t1": 15.397
+     },
+     {
+      "w": "copies",
+      "t0": 15.397,
+      "t1": 15.744
+     },
+     {
+      "w": "the",
+      "t0": 15.744,
+      "t1": 15.96
+     }
+    ]
+   },
+   {
+    "t0": 15.96,
+    "t1": 17.441,
+    "words": [
+     {
+      "w": "pattern,",
+      "t0": 15.96,
+      "t1": 16.524
+     },
+     {
+      "w": "the",
+      "t0": 16.524,
+      "t1": 16.741
+     },
+     {
+      "w": "tone,",
+      "t0": 16.741,
+      "t1": 17.174
+     },
+     {
+      "w": "and",
+      "t0": 17.174,
+      "t1": 17.391
+     }
+    ]
+   },
+   {
+    "t0": 17.391,
+    "t1": 18.178,
+    "words": [
+     {
+      "w": "the",
+      "t0": 17.391,
+      "t1": 17.608
+     },
+     {
+      "w": "length.",
+      "t0": 17.608,
+      "t1": 18.128
+     }
+    ]
+   },
+   {
+    "t0": 18.528,
+    "t1": 19.105,
+    "words": [
+     {
+      "w": "Three:",
+      "t0": 18.528,
+      "t1": 19.055
+     }
+    ]
+   },
+   {
+    "t0": 19.055,
+    "t1": 20.205000000000002,
+    "words": [
+     {
+      "w": "name",
+      "t0": 19.055,
+      "t1": 19.342
+     },
+     {
+      "w": "the",
+      "t0": 19.342,
+      "t1": 19.581
+     },
+     {
+      "w": "format.",
+      "t0": 19.581,
+      "t1": 20.155
+     }
+    ]
+   },
+   {
+    "t0": 20.155,
+    "t1": 21.785,
+    "words": [
+     {
+      "w": "A",
+      "t0": 20.155,
+      "t1": 20.299
+     },
+     {
+      "w": "table,",
+      "t0": 20.299,
+      "t1": 20.825
+     },
+     {
+      "w": "five",
+      "t0": 20.825,
+      "t1": 21.113
+     },
+     {
+      "w": "bullets,",
+      "t0": 21.113,
+      "t1": 21.735
+     }
+    ]
+   },
+   {
+    "t0": 21.735,
+    "t1": 22.455000000000002,
+    "words": [
+     {
+      "w": "or",
+      "t0": 21.735,
+      "t1": 21.926
+     },
+     {
+      "w": "JSON.",
+      "t0": 21.926,
+      "t1": 22.405
+     }
+    ]
+   },
+   {
+    "t0": 22.405,
+    "t1": 23.651,
+    "words": [
+     {
+      "w": "Now",
+      "t0": 22.405,
+      "t1": 22.644
+     },
+     {
+      "w": "you",
+      "t0": 22.644,
+      "t1": 22.883
+     },
+     {
+      "w": "can",
+      "t0": 22.883,
+      "t1": 23.122
+     },
+     {
+      "w": "actually",
+      "t0": 23.122,
+      "t1": 23.601
+     }
+    ]
+   },
+   {
+    "t0": 23.601,
+    "t1": 24.273,
+    "words": [
+     {
+      "w": "use",
+      "t0": 23.601,
+      "t1": 23.84
+     },
+     {
+      "w": "it.",
+      "t0": 23.84,
+      "t1": 24.223
+     }
+    ]
+   },
+   {
+    "t0": 24.623,
+    "t1": 25.874000000000002,
+    "words": [
+     {
+      "w": "Who",
+      "t0": 24.623,
+      "t1": 24.873
+     },
+     {
+      "w": "it's",
+      "t0": 24.873,
+      "t1": 25.123
+     },
+     {
+      "w": "for,",
+      "t0": 25.123,
+      "t1": 25.573
+     },
+     {
+      "w": "one",
+      "t0": 25.573,
+      "t1": 25.824
+     }
+    ]
+   },
+   {
+    "t0": 25.824,
+    "t1": 27.374000000000002,
+    "words": [
+     {
+      "w": "example,",
+      "t0": 25.824,
+      "t1": 26.474
+     },
+     {
+      "w": "the",
+      "t0": 26.474,
+      "t1": 26.724
+     },
+     {
+      "w": "format.",
+      "t0": 26.724,
+      "t1": 27.324
+     }
+    ]
+   },
+   {
+    "t0": 27.324,
+    "t1": 28.775000000000002,
+    "words": [
+     {
+      "w": "Subscribe",
+      "t0": 27.324,
+      "t1": 27.874
+     },
+     {
+      "w": "for",
+      "t0": 27.874,
+      "t1": 28.124
+     },
+     {
+      "w": "a",
+      "t0": 28.124,
+      "t1": 28.275
+     },
+     {
+      "w": "new",
+      "t0": 28.275,
+      "t1": 28.525
+     },
+     {
+      "w": "AI",
+      "t0": 28.525,
+      "t1": 28.725
+     }
+    ]
+   },
+   {
+    "t0": 28.725,
+    "t1": 30.175,
+    "words": [
+     {
+      "w": "trick",
+      "t0": 28.725,
+      "t1": 29.075
+     },
+     {
+      "w": "every",
+      "t0": 29.075,
+      "t1": 29.425
+     },
+     {
+      "w": "day,",
+      "t0": 29.425,
+      "t1": 29.875
+     },
+     {
+      "w": "and",
+      "t0": 29.875,
+      "t1": 30.125
+     }
+    ]
+   },
+   {
+    "t0": 30.125,
+    "t1": 31.576,
+    "words": [
+     {
+      "w": "watch",
+      "t0": 30.125,
+      "t1": 30.475
+     },
+     {
+      "w": "the",
+      "t0": 30.475,
+      "t1": 30.725
+     },
+     {
+      "w": "same",
+      "t0": 30.725,
+      "t1": 31.026
+     },
+     {
+      "w": "AI",
+      "t0": 31.026,
+      "t1": 31.226
+     },
+     {
+      "w": "give",
+      "t0": 31.226,
+      "t1": 31.526
+     }
+    ]
+   },
+   {
+    "t0": 31.526,
+    "t1": 32.976,
+    "words": [
+     {
+      "w": "you",
+      "t0": 31.526,
+      "t1": 31.776
+     },
+     {
+      "w": "a",
+      "t0": 31.776,
+      "t1": 31.926
+     },
+     {
+      "w": "better",
+      "t0": 31.926,
+      "t1": 32.326
+     },
+     {
+      "w": "answer.",
+      "t0": 32.326,
+      "t1": 32.926
+     }
+    ]
+   }
+  ]
+ },
+ "li": {
+  "day": 1,
+  "slot": "pm",
+  "date": "2026-12-08",
+  "series": "AI, decoded \u00b7 Day 01 PM",
+  "lang": "en-us",
+  "voice": "am_michael",
+  "speed": 1.1,
+  "cover": 0.4,
+  "pad": 0.3,
+  "topic": "Prompting: 3 tricks for better AI answers",
+  "pillar": "AI skills (prompting)",
+  "experiment": {
+   "variable": "format",
+   "variant": "~25 s, before/after chat template, frame-0 hook, male voice am_michael, loop ending",
+   "hypothesis": "A short before/after with the payoff on frame 0 holds viewers longer than the 46 s AM baseline (IG avg watch 3.6 s pre-campaign)"
+  },
+  "scenes": [
+   {
+    "type": "chat",
+    "head": "Same AI. *Better answer.*",
+    "kick": "3 prompt tricks",
+    "lead": 2.2,
+    "swap": 0.9,
+    "bad": "Write a caption",
+    "badOut": "Here is a caption about your product. It is great and you will love it...",
+    "good": "Caption for a coffee shop reel, for students, under 12 words",
+    "goodOut": [
+     "Cheap coffee. Fast wifi.",
+     "Your exam-week HQ."
+    ],
+    "say": "Same AI. Way better answer. The difference is the prompt. Three tricks.",
+    "min": 3.6,
+    "t0": 0.0,
+    "t1": 4.935
+   },
+   {
+    "type": "chat",
+    "kick": "Trick 01",
+    "head": "Say *who it's for*",
+    "swap": 1.4,
+    "bad": "Explain RAG",
+    "badOut": "Retrieval-augmented generation is a framework that combines dense retrieval...",
+    "good": "Explain RAG to a beginner in 3 lines",
+    "goodOut": [
+     "1. The AI looks things up first",
+     "2. Then answers from what it found",
+     "3. So it makes less up"
+    ],
+    "say": "One: say who it's for. Explain RAG gets a textbook. Explain it to a beginner in three lines gets an answer you can use.",
+    "t0": 4.935,
+    "t1": 13.476
+   },
+   {
+    "type": "chat",
+    "kick": "Trick 02",
+    "head": "Show *one example*",
+    "swap": 1.2,
+    "badTag": "NO EXAMPLE",
+    "goodTag": "WITH AN EXAMPLE",
+    "bad": "Give me video titles",
+    "badOut": "1. Amazing Video  2. Must Watch  3. You Won't Believe This...",
+    "good": "Titles like: 'Why AI runs on GPUs' \u2014 give 3",
+    "goodOut": [
+     "Why AI needs so much data",
+     "Why chatbots make things up",
+     "Why AI is priced per token"
+    ],
+    "say": "Two: show one example. The AI copies the pattern, the tone, and the length.",
+    "t0": 13.476,
+    "t1": 18.428
+   },
+   {
+    "type": "chat",
+    "kick": "Trick 03",
+    "head": "Name the *format*",
+    "swap": 1.2,
+    "badTag": "NO FORMAT",
+    "goodTag": "FORMAT SET",
+    "bad": "Compare 3 laptops",
+    "badOut": "Well, each laptop has its strengths. The first one offers a good balance of...",
+    "good": "Compare 3 laptops as a table: price, battery, weight",
+    "goodOut": [
+     "Price \u00b7 Battery \u00b7 Weight",
+     "A: $699 \u00b7 14 h \u00b7 1.2 kg",
+     "B: $899 \u00b7 18 h \u00b7 1.4 kg"
+    ],
+    "say": "Three: name the format. A table, five bullets, or JSON. Now you can actually use it.",
+    "t0": 18.428,
+    "t1": 24.523
+   },
+   {
+    "type": "kinetic",
+    "kick": "Recap",
+    "head": "Your next prompt:",
+    "lines": [
+     "Who it's for",
+     "One example",
+     "The format"
+    ],
+    "gap": 0.4,
+    "say": "Who it's for, one example, the format. Which one do you skip most? Comment below, and watch the same AI give you a better answer.",
+    "t0": 24.523,
+    "t1": 32.921
+   },
+   {
+    "type": "outro",
+    "head": "",
+    "url": "dynavids.com",
+    "cta": "One prompt \u2192 a finished explainer",
+    "tag": "AI video studio for explainers, stories and reels",
+    "say": "",
+    "min": 2.2,
+    "t0": 32.921,
+    "t1": 35.121
+   }
+  ],
+  "duration": 35.121,
+  "captions": [
+   {
+    "t0": 0.35,
+    "t1": 1.025,
+    "words": [
+     {
+      "w": "Same",
+      "t0": 0.35,
+      "t1": 0.618
+     },
+     {
+      "w": "AI.",
+      "t0": 0.618,
+      "t1": 0.975
+     }
+    ]
+   },
+   {
+    "t0": 0.975,
+    "t1": 2.141,
+    "words": [
+     {
+      "w": "Way",
+      "t0": 0.975,
+      "t1": 1.198
+     },
+     {
+      "w": "better",
+      "t0": 1.198,
+      "t1": 1.555
+     },
+     {
+      "w": "answer.",
+      "t0": 1.555,
+      "t1": 2.091
+     }
+    ]
+   },
+   {
+    "t0": 2.091,
+    "t1": 3.3009999999999997,
+    "words": [
+     {
+      "w": "The",
+      "t0": 2.091,
+      "t1": 2.314
+     },
+     {
+      "w": "difference",
+      "t0": 2.314,
+      "t1": 2.85
+     },
+     {
+      "w": "is",
+      "t0": 2.85,
+      "t1": 3.028
+     },
+     {
+      "w": "the",
+      "t0": 3.028,
+      "t1": 3.251
+     }
+    ]
+   },
+   {
+    "t0": 3.251,
+    "t1": 3.8369999999999997,
+    "words": [
+     {
+      "w": "prompt.",
+      "t0": 3.251,
+      "t1": 3.787
+     }
+    ]
+   },
+   {
+    "t0": 3.787,
+    "t1": 4.685,
+    "words": [
+     {
+      "w": "Three",
+      "t0": 3.787,
+      "t1": 4.099
+     },
+     {
+      "w": "tricks.",
+      "t0": 4.099,
+      "t1": 4.635
+     }
+    ]
+   },
+   {
+    "t0": 5.035,
+    "t1": 5.558,
+    "words": [
+     {
+      "w": "One:",
+      "t0": 5.035,
+      "t1": 5.508
+     }
+    ]
+   },
+   {
+    "t0": 5.508,
+    "t1": 6.818,
+    "words": [
+     {
+      "w": "say",
+      "t0": 5.508,
+      "t1": 5.77
+     },
+     {
+      "w": "who",
+      "t0": 5.77,
+      "t1": 6.033
+     },
+     {
+      "w": "it's",
+      "t0": 6.033,
+      "t1": 6.296
+     },
+     {
+      "w": "for.",
+      "t0": 6.296,
+      "t1": 6.768
+     }
+    ]
+   },
+   {
+    "t0": 6.768,
+    "t1": 8.026,
+    "words": [
+     {
+      "w": "Explain",
+      "t0": 6.768,
+      "t1": 7.241
+     },
+     {
+      "w": "RAG",
+      "t0": 7.241,
+      "t1": 7.503
+     },
+     {
+      "w": "gets",
+      "t0": 7.503,
+      "t1": 7.819
+     },
+     {
+      "w": "a",
+      "t0": 7.819,
+      "t1": 7.976
+     }
+    ]
+   },
+   {
+    "t0": 7.976,
+    "t1": 8.761000000000001,
+    "words": [
+     {
+      "w": "textbook.",
+      "t0": 7.976,
+      "t1": 8.711
+     }
+    ]
+   },
+   {
+    "t0": 8.711,
+    "t1": 9.812000000000001,
+    "words": [
+     {
+      "w": "Explain",
+      "t0": 8.711,
+      "t1": 9.184
+     },
+     {
+      "w": "it",
+      "t0": 9.184,
+      "t1": 9.394
+     },
+     {
+      "w": "to",
+      "t0": 9.394,
+      "t1": 9.604
+     },
+     {
+      "w": "a",
+      "t0": 9.604,
+      "t1": 9.762
+     }
+    ]
+   },
+   {
+    "t0": 9.762,
+    "t1": 10.915000000000001,
+    "words": [
+     {
+      "w": "beginner",
+      "t0": 9.762,
+      "t1": 10.287
+     },
+     {
+      "w": "in",
+      "t0": 10.287,
+      "t1": 10.497
+     },
+     {
+      "w": "three",
+      "t0": 10.497,
+      "t1": 10.865
+     }
+    ]
+   },
+   {
+    "t0": 10.865,
+    "t1": 12.228000000000002,
+    "words": [
+     {
+      "w": "lines",
+      "t0": 10.865,
+      "t1": 11.232
+     },
+     {
+      "w": "gets",
+      "t0": 11.232,
+      "t1": 11.547
+     },
+     {
+      "w": "an",
+      "t0": 11.547,
+      "t1": 11.757
+     },
+     {
+      "w": "answer",
+      "t0": 11.757,
+      "t1": 12.178
+     }
+    ]
+   },
+   {
+    "t0": 12.178,
+    "t1": 13.225000000000001,
+    "words": [
+     {
+      "w": "you",
+      "t0": 12.178,
+      "t1": 12.44
+     },
+     {
+      "w": "can",
+      "t0": 12.44,
+      "t1": 12.703
+     },
+     {
+      "w": "use.",
+      "t0": 12.703,
+      "t1": 13.175
+     }
+    ]
+   },
+   {
+    "t0": 13.575,
+    "t1": 14.016,
+    "words": [
+     {
+      "w": "Two:",
+      "t0": 13.575,
+      "t1": 13.966
+     }
+    ]
+   },
+   {
+    "t0": 13.966,
+    "t1": 15.056000000000001,
+    "words": [
+     {
+      "w": "show",
+      "t0": 13.966,
+      "t1": 14.226
+     },
+     {
+      "w": "one",
+      "t0": 14.226,
+      "t1": 14.443
+     },
+     {
+      "w": "example.",
+      "t0": 14.443,
+      "t1": 15.006
+     }
+    ]
+   },
+   {
+    "t0": 15.006,
+    "t1": 16.01,
+    "words": [
+     {
+      "w": "The",
+      "t0": 15.006,
+      "t1": 15.223
+     },
+     {
+      "w": "AI",
+      "t0": 15.223,
+      "t1": 15.397
+     },
+     {
+      "w": "copies",
+      "t0": 15.397,
+      "t1": 15.744
+     },
+     {
+      "w": "the",
+      "t0": 15.744,
+      "t1": 15.96
+     }
+    ]
+   },
+   {
+    "t0": 15.96,
+    "t1": 17.441,
+    "words": [
+     {
+      "w": "pattern,",
+      "t0": 15.96,
+      "t1": 16.524
+     },
+     {
+      "w": "the",
+      "t0": 16.524,
+      "t1": 16.741
+     },
+     {
+      "w": "tone,",
+      "t0": 16.741,
+      "t1": 17.174
+     },
+     {
+      "w": "and",
+      "t0": 17.174,
+      "t1": 17.391
+     }
+    ]
+   },
+   {
+    "t0": 17.391,
+    "t1": 18.178,
+    "words": [
+     {
+      "w": "the",
+      "t0": 17.391,
+      "t1": 17.608
+     },
+     {
+      "w": "length.",
+      "t0": 17.608,
+      "t1": 18.128
+     }
+    ]
+   },
+   {
+    "t0": 18.528,
+    "t1": 19.105,
+    "words": [
+     {
+      "w": "Three:",
+      "t0": 18.528,
+      "t1": 19.055
+     }
+    ]
+   },
+   {
+    "t0": 19.055,
+    "t1": 20.205000000000002,
+    "words": [
+     {
+      "w": "name",
+      "t0": 19.055,
+      "t1": 19.342
+     },
+     {
+      "w": "the",
+      "t0": 19.342,
+      "t1": 19.581
+     },
+     {
+      "w": "format.",
+      "t0": 19.581,
+      "t1": 20.155
+     }
+    ]
+   },
+   {
+    "t0": 20.155,
+    "t1": 21.785,
+    "words": [
+     {
+      "w": "A",
+      "t0": 20.155,
+      "t1": 20.299
+     },
+     {
+      "w": "table,",
+      "t0": 20.299,
+      "t1": 20.825
+     },
+     {
+      "w": "five",
+      "t0": 20.825,
+      "t1": 21.113
+     },
+     {
+      "w": "bullets,",
+      "t0": 21.113,
+      "t1": 21.735
+     }
+    ]
+   },
+   {
+    "t0": 21.735,
+    "t1": 22.455000000000002,
+    "words": [
+     {
+      "w": "or",
+      "t0": 21.735,
+      "t1": 21.926
+     },
+     {
+      "w": "JSON.",
+      "t0": 21.926,
+      "t1": 22.405
+     }
+    ]
+   },
+   {
+    "t0": 22.405,
+    "t1": 23.651,
+    "words": [
+     {
+      "w": "Now",
+      "t0": 22.405,
+      "t1": 22.644
+     },
+     {
+      "w": "you",
+      "t0": 22.644,
+      "t1": 22.883
+     },
+     {
+      "w": "can",
+      "t0": 22.883,
+      "t1": 23.122
+     },
+     {
+      "w": "actually",
+      "t0": 23.122,
+      "t1": 23.601
+     }
+    ]
+   },
+   {
+    "t0": 23.601,
+    "t1": 24.273,
+    "words": [
+     {
+      "w": "use",
+      "t0": 23.601,
+      "t1": 23.84
+     },
+     {
+      "w": "it.",
+      "t0": 23.84,
+      "t1": 24.223
+     }
+    ]
+   },
+   {
+    "t0": 24.623,
+    "t1": 25.789,
+    "words": [
+     {
+      "w": "Who",
+      "t0": 24.623,
+      "t1": 24.856
+     },
+     {
+      "w": "it's",
+      "t0": 24.856,
+      "t1": 25.088
+     },
+     {
+      "w": "for,",
+      "t0": 25.088,
+      "t1": 25.507
+     },
+     {
+      "w": "one",
+      "t0": 25.507,
+      "t1": 25.739
+     }
+    ]
+   },
+   {
+    "t0": 25.739,
+    "t1": 27.184,
+    "words": [
+     {
+      "w": "example,",
+      "t0": 25.739,
+      "t1": 26.344
+     },
+     {
+      "w": "the",
+      "t0": 26.344,
+      "t1": 26.576
+     },
+     {
+      "w": "format.",
+      "t0": 26.576,
+      "t1": 27.134
+     }
+    ]
+   },
+   {
+    "t0": 27.134,
+    "t1": 28.439,
+    "words": [
+     {
+      "w": "Which",
+      "t0": 27.134,
+      "t1": 27.459
+     },
+     {
+      "w": "one",
+      "t0": 27.459,
+      "t1": 27.692
+     },
+     {
+      "w": "do",
+      "t0": 27.692,
+      "t1": 27.878
+     },
+     {
+      "w": "you",
+      "t0": 27.878,
+      "t1": 28.11
+     },
+     {
+      "w": "skip",
+      "t0": 28.11,
+      "t1": 28.389
+     }
+    ]
+   },
+   {
+    "t0": 28.389,
+    "t1": 28.904,
+    "words": [
+     {
+      "w": "most?",
+      "t0": 28.389,
+      "t1": 28.854
+     }
+    ]
+   },
+   {
+    "t0": 28.854,
+    "t1": 30.067,
+    "words": [
+     {
+      "w": "Comment",
+      "t0": 28.854,
+      "t1": 29.273
+     },
+     {
+      "w": "below,",
+      "t0": 29.273,
+      "t1": 29.784
+     },
+     {
+      "w": "and",
+      "t0": 29.784,
+      "t1": 30.017
+     }
+    ]
+   },
+   {
+    "t0": 30.017,
+    "t1": 31.369,
+    "words": [
+     {
+      "w": "watch",
+      "t0": 30.017,
+      "t1": 30.342
+     },
+     {
+      "w": "the",
+      "t0": 30.342,
+      "t1": 30.575
+     },
+     {
+      "w": "same",
+      "t0": 30.575,
+      "t1": 30.854
+     },
+     {
+      "w": "AI",
+      "t0": 30.854,
+      "t1": 31.04
+     },
+     {
+      "w": "give",
+      "t0": 31.04,
+      "t1": 31.319
+     }
+    ]
+   },
+   {
+    "t0": 31.319,
+    "t1": 32.671,
+    "words": [
+     {
+      "w": "you",
+      "t0": 31.319,
+      "t1": 31.551
+     },
+     {
+      "w": "a",
+      "t0": 31.551,
+      "t1": 31.691
+     },
+     {
+      "w": "better",
+      "t0": 31.691,
+      "t1": 32.063
+     },
+     {
+      "w": "answer.",
+      "t0": 32.063,
+      "t1": 32.621
+     }
+    ]
+   }
+  ]
+ }
+}

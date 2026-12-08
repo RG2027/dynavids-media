@@ -1,0 +1,129 @@
+{
+ "day": 1,
+ "slot": "pm",
+ "date": "2026-12-08",
+ "series": "AI, decoded · Day 01 PM",
+ "lang": "en-us",
+ "voice": "am_michael",
+ "speed": 1.1,
+ "cover": 0.4,
+ "pad": 0.3,
+ "topic": "Prompting: 3 tricks for better AI answers",
+ "pillar": "AI skills (prompting)",
+ "experiment": {
+  "variable": "format",
+  "variant": "~25 s, before/after chat template, frame-0 hook, male voice am_michael, loop ending",
+  "hypothesis": "A short before/after with the payoff on frame 0 holds viewers longer than the 46 s AM baseline (IG avg watch 3.6 s pre-campaign)"
+ },
+ "scenes": [
+  {
+   "type": "chat",
+   "head": "Same AI. *Better answer.*",
+   "kick": "3 prompt tricks",
+   "lead": 2.2,
+   "swap": 0.9,
+   "bad": "Write a caption",
+   "badOut": "Here is a caption about your product. It is great and you will love it...",
+   "good": "Caption for a coffee shop reel, for students, under 12 words",
+   "goodOut": [
+    "Cheap coffee. Fast wifi.",
+    "Your exam-week HQ."
+   ],
+   "say": "Same AI. Way better answer. The difference is the prompt. Three tricks.",
+   "min": 3.6
+  },
+  {
+   "type": "chat",
+   "kick": "Trick 01",
+   "head": "Say *who it's for*",
+   "swap": 1.4,
+   "bad": "Explain RAG",
+   "badOut": "Retrieval-augmented generation is a framework that combines dense retrieval...",
+   "good": "Explain RAG to a beginner in 3 lines",
+   "goodOut": [
+    "1. The AI looks things up first",
+    "2. Then answers from what it found",
+    "3. So it makes less up"
+   ],
+   "say": "One: say who it's for. Explain RAG gets a textbook. Explain it to a beginner in three lines gets an answer you can use."
+  },
+  {
+   "type": "chat",
+   "kick": "Trick 02",
+   "head": "Show *one example*",
+   "swap": 1.2,
+   "badTag": "NO EXAMPLE",
+   "goodTag": "WITH AN EXAMPLE",
+   "bad": "Give me video titles",
+   "badOut": "1. Amazing Video  2. Must Watch  3. You Won't Believe This...",
+   "good": "Titles like: 'Why AI runs on GPUs' — give 3",
+   "goodOut": [
+    "Why AI needs so much data",
+    "Why chatbots make things up",
+    "Why AI is priced per token"
+   ],
+   "say": "Two: show one example. The AI copies the pattern, the tone, and the length."
+  },
+  {
+   "type": "chat",
+   "kick": "Trick 03",
+   "head": "Name the *format*",
+   "swap": 1.2,
+   "badTag": "NO FORMAT",
+   "goodTag": "FORMAT SET",
+   "bad": "Compare 3 laptops",
+   "badOut": "Well, each laptop has its strengths. The first one offers a good balance of...",
+   "good": "Compare 3 laptops as a table: price, battery, weight",
+   "goodOut": [
+    "Price · Battery · Weight",
+    "A: $699 · 14 h · 1.2 kg",
+    "B: $899 · 18 h · 1.4 kg"
+   ],
+   "say": "Three: name the format. A table, five bullets, or JSON. Now you can actually use it."
+  },
+  {
+   "type": "kinetic",
+   "kick": "Recap",
+   "head": "Your next prompt:",
+   "lines": [
+    "Who it's for",
+    "One example",
+    "The format"
+   ],
+   "gap": 0.4,
+   "say": "Who it's for, one example, the format. Follow for a new AI trick every day, and watch the same AI give you a better answer."
+  },
+  {
+   "type": "outro",
+   "head": "",
+   "url": "dynavids.com",
+   "cta": "One prompt → a finished explainer",
+   "tag": "AI video studio for explainers, stories and reels",
+   "say": "",
+   "min": 2.2
+  }
+ ],
+ "platforms": {
+  "ig": {
+   "scenes": {
+    "4": {
+     "say": "Who it's for, one example, the format. Save this for your next prompt, and watch the same AI give you a better answer."
+    }
+   }
+  },
+  "yt": {
+   "scenes": {
+    "4": {
+     "say": "Who it's for, one example, the format. Subscribe for a new AI trick every day, and watch the same AI give you a better answer."
+    }
+   }
+  },
+  "li": {
+   "scenes": {
+    "4": {
+     "say": "Who it's for, one example, the format. Which one do you skip most? Comment below, and watch the same AI give you a better answer."
+    }
+   }
+  }
+ }
+}
