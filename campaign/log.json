@@ -1,5 +1,5 @@
 [
- {"day": 1, "date": "2026-12-08", "topic": "What happens inside an AI video generator", "pillar": "Ecosystem", "lang": "en", "duration_s": 45.8,
+ {"day": 1, "slot": "am", "date": "2026-12-08", "topic": "What happens inside an AI video generator", "pillar": "Ecosystem", "lang": "en", "duration_s": 45.8,
   "hook": "One sentence in. A finished video out.", "voice": "af_heart", "templates": ["prompt","steps","research","script","voice","formats","outro"],
   "media": "media/day01/",
   "posts": {
