@@ -1,0 +1,239 @@
+{
+ "day": 2,
+ "slot": "am",
+ "date": "2026-12-09",
+ "series": "AI, decoded · Day 02",
+ "lang": "en-us",
+ "voice": "bf_emma",
+ "speed": 1.1,
+ "cover": 0.6,
+ "pad": 0.3,
+ "topic": "How an LLM picks the next word",
+ "pillar": "AI explainer",
+ "experiment": {
+  "variable": "hook style",
+  "variant": "Participation hook: 'Guess the next word' with a blinking blank and probability bars already moving on frame 0; ~25 s; ends on the same challenge so it loops",
+  "hypothesis": "Asking viewers to play along on frame 0 cuts the Instagram skip rate below Day 1's 82-87% and lifts IG average watch above 3 s"
+ },
+ "scenes": [
+  {
+   "type": "next",
+   "kick": "How ChatGPT writes",
+   "head": "Guess the *next word.*",
+   "lead": 1.1,
+   "pre": "The best way to learn AI is to",
+   "cands": [
+    [
+     "build",
+     41
+    ],
+    [
+     "practice",
+     23
+    ],
+    [
+     "read",
+     14
+    ],
+    [
+     "start",
+     9
+    ]
+   ],
+   "note": "illustrative probabilities",
+   "say": "Guess the next word. At its core, that's all ChatGPT does.",
+   "min": 3.4
+  },
+  {
+   "type": "next",
+   "kick": "Step 1",
+   "head": "It scores *every* token",
+   "pre": "The best way to learn AI is to",
+   "cands": [
+    [
+     "build",
+     41
+    ],
+    [
+     "practice",
+     23
+    ],
+    [
+     "read",
+     14
+    ],
+    [
+     "start",
+     9
+    ]
+   ],
+   "note": "illustrative probabilities",
+   "say": "It splits your text into tokens, then gives every token it knows, tens of thousands, a probability of coming next."
+  },
+  {
+   "type": "next",
+   "kick": "Step 2",
+   "head": "Picks one. *Repeats.*",
+   "pre": "The best way to learn AI is to",
+   "cands": [
+    [
+     "build",
+     41
+    ],
+    [
+     "practice",
+     23
+    ],
+    [
+     "read",
+     14
+    ],
+    [
+     "start",
+     9
+    ]
+   ],
+   "cands2": [
+    [
+     "things",
+     36
+    ],
+    [
+     "projects",
+     31
+    ],
+    [
+     "something",
+     12
+    ],
+    [
+     "apps",
+     8
+    ]
+   ],
+   "pick": 0.6,
+   "note": "illustrative probabilities",
+   "say": "It picks one, adds it to the sentence, and runs again. One token at a time, until the answer is done.",
+   "min": 4.6
+  },
+  {
+   "type": "temp",
+   "kick": "The dial",
+   "head": "*Temperature* = how risky",
+   "cols": [
+    {
+     "label": "Low · 0.2",
+     "sub": "same 4 words",
+     "foot": "Safe, predictable",
+     "items": [
+      [
+       "build",
+       94
+      ],
+      [
+       "practice",
+       5
+      ],
+      [
+       "read",
+       0.4,
+       "<1%"
+      ],
+      [
+       "start",
+       0.05,
+       "<1%"
+      ]
+     ]
+    },
+    {
+     "label": "High · 1.5",
+     "sub": "same 4 words",
+     "foot": "Creative, riskier",
+     "items": [
+      [
+       "build",
+       40
+      ],
+      [
+       "practice",
+       27
+      ],
+      [
+       "read",
+       19
+      ],
+      [
+       "start",
+       14
+      ]
+     ]
+    }
+   ],
+   "say": "Temperature sets how risky that pick is. Low: the safe word almost every time. High: more creative, and more often wrong.",
+   "min": 4.2
+  },
+  {
+   "type": "next",
+   "kick": "Your turn",
+   "head": "So… what's *your* next word?",
+   "pre": "The best way to learn AI is to",
+   "cands": [
+    [
+     "build",
+     41
+    ],
+    [
+     "practice",
+     23
+    ],
+    [
+     "read",
+     14
+    ],
+    [
+     "start",
+     9
+    ]
+   ],
+   "note": "illustrative probabilities",
+   "say": "Follow for a new AI breakdown every day. Now, your turn: guess the next word."
+  },
+  {
+   "type": "outro",
+   "head": "",
+   "url": "dynavids.com",
+   "cta": "One prompt → a finished explainer",
+   "tag": "AI video studio for explainers, stories and reels",
+   "say": "",
+   "min": 2.0
+  }
+ ],
+ "platforms": {
+  "ig": {
+   "scenes": {
+    "4": {
+     "say": "Send this to a friend and make them guess. Now, your turn: what's the next word?"
+    }
+   }
+  },
+  "yt": {
+   "scenes": {
+    "4": {
+     "say": "Subscribe for a new AI breakdown every day. Now, your turn: guess the next word."
+    }
+   }
+  },
+  "li": {
+   "scenes": {
+    "4": {
+     "say": "Comment the word you'd pick. Now, your turn: guess the next word."
+    }
+   }
+  }
+ },
+ "notes": {
+  "temperature_math": "Values are the four illustrative base probabilities (41/23/14/9) renormalised and raised to 1/T: T=0.2 gives 94.3/5.2/0.4/0.05 %, T=1.5 gives 39.5/26.8/19.3/14.4 %.",
+  "facts": "LLMs predict a probability distribution over their whole token vocabulary at each step and sample one token autoregressively; temperature divides the logits before softmax (lower = more deterministic)."
+ }
+}

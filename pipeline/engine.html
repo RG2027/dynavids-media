@@ -179,6 +179,39 @@ T.chat=(lt,d,sc)=>{ // before/after prompt: vague prompt + weak reply, then the 
   s+=`<g opacity="${a}"><rect x="56" y="${oy+i*58-22}" width="10" height="30" rx="5" fill="${C.lime}"/>${tx(84,oy+i*58,ln,29,C.ink,600)}</g>`});
  return s+'</g>';
 };
+// next-token predictor: sentence with a blank + live probability bars; mode 'pick' drops the top word into the blank
+// sc: pre (sentence before blank), cands [[word,pct]], pick (s, time the top word is chosen), cands2 (next blank's candidates), note
+const V2='#8b7cf6';
+T.next=(lt,d,sc)=>{
+ const pk=sc.pick!=null?sc.pick:1e9,pa=ap(lt,pk,.5),moved=ap(lt,pk+.35,.45),nx=sc.cands2&&lt>pk+1.1;
+ const cands=nx?sc.cands2:(sc.cands||[]),top=cands[0]?cands[0][0]:'';
+ let s=`<g opacity="${ap(lt,0,.3)}">${box(10,10,880,210,26,'#0f1513',C.line,3)}`;
+ const words=wrap(sc.pre||'',30);words.forEach((ln,i)=>s+=tx(46,78+i*52,ln,42,C.ink,700,'start','Bric'));
+ const by=78+(words.length-1)*52+22,fill=(sc.cands||[[''] ])[0][0];
+ // blank 1 (filled after the pick)
+ const bw=Math.max(170,fill.length*25+50),blink=.55+.45*Math.sin(lt*7);
+ s+=`<rect x="46" y="${by}" width="${bw}" height="62" rx="14" fill="${moved>0?C.lime:'none'}" fill-opacity="${moved}" stroke="${C.lime}" stroke-width="4" stroke-dasharray="${moved>0?'0':'14 10'}" opacity="${moved>0?1:blink}"/>`;
+ s+=moved>0?tx(46+bw/2,by+44,fill,38,C.paper,800,'middle','Bric',moved):tx(46+bw/2,by+46,'?',42,C.lime,800,'middle','Bric',blink);
+ if(sc.cands2){const a=ap(lt,pk+1.1,.4);s+=`<rect x="${66+bw}" y="${by}" width="170" height="62" rx="14" fill="none" stroke="${V2}" stroke-width="4" stroke-dasharray="14 10" opacity="${a*(.55+.45*Math.sin(lt*7))}"/>`+tx(151+bw,by+46,'?',42,V2,800,'middle','Bric',a)}
+ s+='</g>';
+ const t0=nx?pk+1.2:0,mx=Math.max(...cands.map(x=>x[1]));
+ cands.forEach((x,i)=>{const y=270+i*122,a=ap(lt,t0+.1+i*.18,.7),w=560*x[1]/mx*a,hot=i===0,win=hot&&!nx&&pa>0;
+  const col=hot?C.lime:V2,glow=win?`<rect x="20" y="${y-14}" width="860" height="112" rx="22" fill="${C.lime}" opacity="${.12*pa}"/>`:'';
+  s+=`<g opacity="${cl(a*1.6)}">${glow}${tx(40,y+38,x[0],38,hot?C.ink:C.soft,700,'start','Bric')}<rect x="250" y="${y+6}" width="${Math.max(6,w)}" height="46" rx="12" fill="${col}" opacity="${hot?1:.75}"/>${tx(266+w,y+42,Math.round(x[1]*a)+'%',30,col,700,'start','GMono')}</g>`});
+ if(sc.note)s+=tx(450,785,sc.note,22,C.faint,500,'middle','GMono',ap(lt,.6));
+ return s;
+};
+// temperature: same candidates, low vs high temperature, as two columns of vertical bars
+T.temp=(lt,d,sc)=>{
+ const cols=sc.cols||[];let s='';
+ cols.forEach((c,ci)=>{const x0=ci*460,a0=ap(lt,.1+ci*1.1,.4),hue=ci?V2:C.lime;
+  s+=`<g opacity="${a0}">${box(x0+10,10,420,760,26,'#0f1513',hue,3)}${tx(x0+220,72,c.label,32,hue,800,'middle','Bric')}${tx(x0+220,112,c.sub||'',22,C.faint,500,'middle','GMono')}`;
+  const n=c.items.length,bw=72,gap=(380-n*bw)/(n-1);
+  c.items.forEach((it,i)=>{const g=ap(lt,.3+ci*1.1+i*.12,.7),hh=480*it[1]/100*g,x=x0+30+i*(bw+gap);
+   s+=`<rect x="${x}" y="${640-hh}" width="${bw}" height="${Math.max(4,hh)}" rx="12" fill="${hue}" opacity="${i?.7:1}"/>${tx(x+bw/2,628-hh,it[2]||Math.round(it[1])+'%',24,hue,700,'middle','GMono',g)}${tx(x+bw/2,690,it[0],22,C.soft,600,'middle')}`});
+  s+=tx(x0+220,744,c.foot||'',26,C.ink,700,'middle','Bric')+'</g>'});
+ return s;
+};
 T.outro=(lt,d,sc)=>{
  const a=ap(lt,0,.6),k=.9+.1*a;let s=`<g opacity="${a}" transform="translate(450 260) scale(${k}) translate(-450 -260)"><circle cx="150" cy="244" r="30" fill="${C.lime}"/>${tx(470,280,'Dynavids',118,C.ink,780,'middle','Bric')}</g>`;
  s+=`<g ${mv(ap(lt,.5),20)}>${tx(450,380,sc.tag||'AI video studio for explainers, stories and reels',30,C.soft,500,'middle')}</g>`;

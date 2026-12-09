@@ -1,0 +1,2509 @@
+{
+ "ig": {
+  "day": 2,
+  "slot": "am",
+  "date": "2026-12-09",
+  "series": "AI, decoded \u00b7 Day 02",
+  "lang": "en-us",
+  "voice": "bf_emma",
+  "speed": 1.1,
+  "cover": 0.6,
+  "pad": 0.3,
+  "topic": "How an LLM picks the next word",
+  "pillar": "AI explainer",
+  "experiment": {
+   "variable": "hook style",
+   "variant": "Participation hook: 'Guess the next word' with a blinking blank and probability bars already moving on frame 0; ~25 s; ends on the same challenge so it loops",
+   "hypothesis": "Asking viewers to play along on frame 0 cuts the Instagram skip rate below Day 1's 82-87% and lifts IG average watch above 3 s"
+  },
+  "scenes": [
+   {
+    "type": "next",
+    "kick": "How ChatGPT writes",
+    "head": "Guess the *next word.*",
+    "lead": 1.1,
+    "pre": "The best way to learn AI is to",
+    "cands": [
+     [
+      "build",
+      41
+     ],
+     [
+      "practice",
+      23
+     ],
+     [
+      "read",
+      14
+     ],
+     [
+      "start",
+      9
+     ]
+    ],
+    "note": "illustrative probabilities",
+    "say": "Guess the next word. At its core, that's all ChatGPT does.",
+    "min": 3.4,
+    "t0": 0.0,
+    "t1": 4.137
+   },
+   {
+    "type": "next",
+    "kick": "Step 1",
+    "head": "It scores *every* token",
+    "pre": "The best way to learn AI is to",
+    "cands": [
+     [
+      "build",
+      41
+     ],
+     [
+      "practice",
+      23
+     ],
+     [
+      "read",
+      14
+     ],
+     [
+      "start",
+      9
+     ]
+    ],
+    "note": "illustrative probabilities",
+    "say": "It splits your text into tokens, then gives every token it knows, tens of thousands, a probability of coming next.",
+    "t0": 4.137,
+    "t1": 10.676
+   },
+   {
+    "type": "next",
+    "kick": "Step 2",
+    "head": "Picks one. *Repeats.*",
+    "pre": "The best way to learn AI is to",
+    "cands": [
+     [
+      "build",
+      41
+     ],
+     [
+      "practice",
+      23
+     ],
+     [
+      "read",
+      14
+     ],
+     [
+      "start",
+      9
+     ]
+    ],
+    "cands2": [
+     [
+      "things",
+      36
+     ],
+     [
+      "projects",
+      31
+     ],
+     [
+      "something",
+      12
+     ],
+     [
+      "apps",
+      8
+     ]
+    ],
+    "pick": 0.6,
+    "note": "illustrative probabilities",
+    "say": "It picks one, adds it to the sentence, and runs again. One token at a time, until the answer is done.",
+    "min": 4.6,
+    "t0": 10.676,
+    "t1": 16.238
+   },
+   {
+    "type": "temp",
+    "kick": "The dial",
+    "head": "*Temperature* = how risky",
+    "cols": [
+     {
+      "label": "Low \u00b7 0.2",
+      "sub": "same 4 words",
+      "foot": "Safe, predictable",
+      "items": [
+       [
+        "build",
+        94
+       ],
+       [
+        "practice",
+        5
+       ],
+       [
+        "read",
+        0.4,
+        "<1%"
+       ],
+       [
+        "start",
+        0.05,
+        "<1%"
+       ]
+      ]
+     },
+     {
+      "label": "High \u00b7 1.5",
+      "sub": "same 4 words",
+      "foot": "Creative, riskier",
+      "items": [
+       [
+        "build",
+        40
+       ],
+       [
+        "practice",
+        27
+       ],
+       [
+        "read",
+        19
+       ],
+       [
+        "start",
+        14
+       ]
+      ]
+     }
+    ],
+    "say": "Temperature sets how risky that pick is. Low: the safe word almost every time. High: more creative, and more often wrong.",
+    "min": 4.2,
+    "t0": 16.238,
+    "t1": 23.629
+   },
+   {
+    "type": "next",
+    "kick": "Your turn",
+    "head": "So\u2026 what's *your* next word?",
+    "pre": "The best way to learn AI is to",
+    "cands": [
+     [
+      "build",
+      41
+     ],
+     [
+      "practice",
+      23
+     ],
+     [
+      "read",
+      14
+     ],
+     [
+      "start",
+      9
+     ]
+    ],
+    "note": "illustrative probabilities",
+    "say": "Send this to a friend and make them guess. Now, your turn: what's the next word?",
+    "t0": 23.629,
+    "t1": 27.98
+   },
+   {
+    "type": "outro",
+    "head": "",
+    "url": "dynavids.com",
+    "cta": "One prompt \u2192 a finished explainer",
+    "tag": "AI video studio for explainers, stories and reels",
+    "say": "",
+    "min": 2.0,
+    "t0": 27.98,
+    "t1": 29.98
+   }
+  ],
+  "notes": {
+   "temperature_math": "Values are the four illustrative base probabilities (41/23/14/9) renormalised and raised to 1/T: T=0.2 gives 94.3/5.2/0.4/0.05 %, T=1.5 gives 39.5/26.8/19.3/14.4 %.",
+   "facts": "LLMs predict a probability distribution over their whole token vocabulary at each step and sample one token autoregressively; temperature divides the logits before softmax (lower = more deterministic)."
+  },
+  "duration": 29.98,
+  "captions": [
+   {
+    "t0": 0.35,
+    "t1": 1.6520000000000001,
+    "words": [
+     {
+      "w": "Guess",
+      "t0": 0.35,
+      "t1": 0.663
+     },
+     {
+      "w": "the",
+      "t0": 0.663,
+      "t1": 0.886
+     },
+     {
+      "w": "next",
+      "t0": 0.886,
+      "t1": 1.155
+     },
+     {
+      "w": "word.",
+      "t0": 1.155,
+      "t1": 1.602
+     }
+    ]
+   },
+   {
+    "t0": 1.602,
+    "t1": 2.8139999999999996,
+    "words": [
+     {
+      "w": "At",
+      "t0": 1.602,
+      "t1": 1.781
+     },
+     {
+      "w": "its",
+      "t0": 1.781,
+      "t1": 2.004
+     },
+     {
+      "w": "core,",
+      "t0": 2.004,
+      "t1": 2.451
+     },
+     {
+      "w": "that's",
+      "t0": 2.451,
+      "t1": 2.764
+     }
+    ]
+   },
+   {
+    "t0": 2.764,
+    "t1": 3.887,
+    "words": [
+     {
+      "w": "all",
+      "t0": 2.764,
+      "t1": 2.988
+     },
+     {
+      "w": "ChatGPT",
+      "t0": 2.988,
+      "t1": 3.39
+     },
+     {
+      "w": "does.",
+      "t0": 3.39,
+      "t1": 3.837
+     }
+    ]
+   },
+   {
+    "t0": 4.237,
+    "t1": 5.289,
+    "words": [
+     {
+      "w": "It",
+      "t0": 4.237,
+      "t1": 4.404
+     },
+     {
+      "w": "splits",
+      "t0": 4.404,
+      "t1": 4.738
+     },
+     {
+      "w": "your",
+      "t0": 4.738,
+      "t1": 4.989
+     },
+     {
+      "w": "text",
+      "t0": 4.989,
+      "t1": 5.239
+     }
+    ]
+   },
+   {
+    "t0": 5.239,
+    "t1": 6.2909999999999995,
+    "words": [
+     {
+      "w": "into",
+      "t0": 5.239,
+      "t1": 5.49
+     },
+     {
+      "w": "tokens,",
+      "t0": 5.49,
+      "t1": 5.991
+     },
+     {
+      "w": "then",
+      "t0": 5.991,
+      "t1": 6.241
+     }
+    ]
+   },
+   {
+    "t0": 6.241,
+    "t1": 7.335,
+    "words": [
+     {
+      "w": "gives",
+      "t0": 6.241,
+      "t1": 6.534
+     },
+     {
+      "w": "every",
+      "t0": 6.534,
+      "t1": 6.826
+     },
+     {
+      "w": "token",
+      "t0": 6.826,
+      "t1": 7.118
+     },
+     {
+      "w": "it",
+      "t0": 7.118,
+      "t1": 7.285
+     }
+    ]
+   },
+   {
+    "t0": 7.285,
+    "t1": 8.212000000000002,
+    "words": [
+     {
+      "w": "knows,",
+      "t0": 7.285,
+      "t1": 7.745
+     },
+     {
+      "w": "tens",
+      "t0": 7.745,
+      "t1": 7.995
+     },
+     {
+      "w": "of",
+      "t0": 7.995,
+      "t1": 8.162
+     }
+    ]
+   },
+   {
+    "t0": 8.162,
+    "t1": 8.964,
+    "words": [
+     {
+      "w": "thousands,",
+      "t0": 8.162,
+      "t1": 8.789
+     },
+     {
+      "w": "a",
+      "t0": 8.789,
+      "t1": 8.914
+     }
+    ]
+   },
+   {
+    "t0": 8.914,
+    "t1": 10.008000000000001,
+    "words": [
+     {
+      "w": "probability",
+      "t0": 8.914,
+      "t1": 9.457
+     },
+     {
+      "w": "of",
+      "t0": 9.457,
+      "t1": 9.624
+     },
+     {
+      "w": "coming",
+      "t0": 9.624,
+      "t1": 9.958
+     }
+    ]
+   },
+   {
+    "t0": 9.958,
+    "t1": 10.426,
+    "words": [
+     {
+      "w": "next.",
+      "t0": 9.958,
+      "t1": 10.376
+     }
+    ]
+   },
+   {
+    "t0": 10.776,
+    "t1": 11.948,
+    "words": [
+     {
+      "w": "It",
+      "t0": 10.776,
+      "t1": 10.925
+     },
+     {
+      "w": "picks",
+      "t0": 10.925,
+      "t1": 11.187
+     },
+     {
+      "w": "one,",
+      "t0": 11.187,
+      "t1": 11.524
+     },
+     {
+      "w": "adds",
+      "t0": 11.524,
+      "t1": 11.748
+     },
+     {
+      "w": "it",
+      "t0": 11.748,
+      "t1": 11.898
+     }
+    ]
+   },
+   {
+    "t0": 11.898,
+    "t1": 12.996,
+    "words": [
+     {
+      "w": "to",
+      "t0": 11.898,
+      "t1": 12.048
+     },
+     {
+      "w": "the",
+      "t0": 12.048,
+      "t1": 12.235
+     },
+     {
+      "w": "sentence,",
+      "t0": 12.235,
+      "t1": 12.759
+     },
+     {
+      "w": "and",
+      "t0": 12.759,
+      "t1": 12.946
+     }
+    ]
+   },
+   {
+    "t0": 12.946,
+    "t1": 13.632000000000001,
+    "words": [
+     {
+      "w": "runs",
+      "t0": 12.946,
+      "t1": 13.17
+     },
+     {
+      "w": "again.",
+      "t0": 13.17,
+      "t1": 13.582
+     }
+    ]
+   },
+   {
+    "t0": 13.582,
+    "t1": 14.716000000000001,
+    "words": [
+     {
+      "w": "One",
+      "t0": 13.582,
+      "t1": 13.769
+     },
+     {
+      "w": "token",
+      "t0": 13.769,
+      "t1": 14.03
+     },
+     {
+      "w": "at",
+      "t0": 14.03,
+      "t1": 14.18
+     },
+     {
+      "w": "a",
+      "t0": 14.18,
+      "t1": 14.292
+     },
+     {
+      "w": "time,",
+      "t0": 14.292,
+      "t1": 14.666
+     }
+    ]
+   },
+   {
+    "t0": 14.666,
+    "t1": 15.614,
+    "words": [
+     {
+      "w": "until",
+      "t0": 14.666,
+      "t1": 14.928
+     },
+     {
+      "w": "the",
+      "t0": 14.928,
+      "t1": 15.115
+     },
+     {
+      "w": "answer",
+      "t0": 15.115,
+      "t1": 15.415
+     },
+     {
+      "w": "is",
+      "t0": 15.415,
+      "t1": 15.564
+     }
+    ]
+   },
+   {
+    "t0": 15.564,
+    "t1": 15.988000000000001,
+    "words": [
+     {
+      "w": "done.",
+      "t0": 15.564,
+      "t1": 15.938
+     }
+    ]
+   },
+   {
+    "t0": 16.338,
+    "t1": 17.431,
+    "words": [
+     {
+      "w": "Temperature",
+      "t0": 16.338,
+      "t1": 16.903
+     },
+     {
+      "w": "sets",
+      "t0": 16.903,
+      "t1": 17.163
+     },
+     {
+      "w": "how",
+      "t0": 17.163,
+      "t1": 17.381
+     }
+    ]
+   },
+   {
+    "t0": 17.381,
+    "t1": 18.603,
+    "words": [
+     {
+      "w": "risky",
+      "t0": 17.381,
+      "t1": 17.684
+     },
+     {
+      "w": "that",
+      "t0": 17.684,
+      "t1": 17.945
+     },
+     {
+      "w": "pick",
+      "t0": 17.945,
+      "t1": 18.205
+     },
+     {
+      "w": "is.",
+      "t0": 18.205,
+      "t1": 18.553
+     }
+    ]
+   },
+   {
+    "t0": 18.553,
+    "t1": 18.994,
+    "words": [
+     {
+      "w": "Low:",
+      "t0": 18.553,
+      "t1": 18.944
+     }
+    ]
+   },
+   {
+    "t0": 18.944,
+    "t1": 20.079,
+    "words": [
+     {
+      "w": "the",
+      "t0": 18.944,
+      "t1": 19.161
+     },
+     {
+      "w": "safe",
+      "t0": 19.161,
+      "t1": 19.421
+     },
+     {
+      "w": "word",
+      "t0": 19.421,
+      "t1": 19.682
+     },
+     {
+      "w": "almost",
+      "t0": 19.682,
+      "t1": 20.029
+     }
+    ]
+   },
+   {
+    "t0": 20.029,
+    "t1": 20.817,
+    "words": [
+     {
+      "w": "every",
+      "t0": 20.029,
+      "t1": 20.333
+     },
+     {
+      "w": "time.",
+      "t0": 20.333,
+      "t1": 20.767
+     }
+    ]
+   },
+   {
+    "t0": 20.767,
+    "t1": 21.251,
+    "words": [
+     {
+      "w": "High:",
+      "t0": 20.767,
+      "t1": 21.201
+     }
+    ]
+   },
+   {
+    "t0": 21.201,
+    "t1": 22.337,
+    "words": [
+     {
+      "w": "more",
+      "t0": 21.201,
+      "t1": 21.462
+     },
+     {
+      "w": "creative,",
+      "t0": 21.462,
+      "t1": 22.07
+     },
+     {
+      "w": "and",
+      "t0": 22.07,
+      "t1": 22.287
+     }
+    ]
+   },
+   {
+    "t0": 22.287,
+    "t1": 23.379,
+    "words": [
+     {
+      "w": "more",
+      "t0": 22.287,
+      "t1": 22.548
+     },
+     {
+      "w": "often",
+      "t0": 22.548,
+      "t1": 22.851
+     },
+     {
+      "w": "wrong.",
+      "t0": 22.851,
+      "t1": 23.329
+     }
+    ]
+   },
+   {
+    "t0": 23.729,
+    "t1": 24.767,
+    "words": [
+     {
+      "w": "Send",
+      "t0": 23.729,
+      "t1": 23.949
+     },
+     {
+      "w": "this",
+      "t0": 23.949,
+      "t1": 24.168
+     },
+     {
+      "w": "to",
+      "t0": 24.168,
+      "t1": 24.314
+     },
+     {
+      "w": "a",
+      "t0": 24.314,
+      "t1": 24.424
+     },
+     {
+      "w": "friend",
+      "t0": 24.424,
+      "t1": 24.717
+     }
+    ]
+   },
+   {
+    "t0": 24.717,
+    "t1": 25.791,
+    "words": [
+     {
+      "w": "and",
+      "t0": 24.717,
+      "t1": 24.9
+     },
+     {
+      "w": "make",
+      "t0": 24.9,
+      "t1": 25.119
+     },
+     {
+      "w": "them",
+      "t0": 25.119,
+      "t1": 25.339
+     },
+     {
+      "w": "guess.",
+      "t0": 25.339,
+      "t1": 25.741
+     }
+    ]
+   },
+   {
+    "t0": 25.741,
+    "t1": 26.706,
+    "words": [
+     {
+      "w": "Now,",
+      "t0": 25.741,
+      "t1": 26.07
+     },
+     {
+      "w": "your",
+      "t0": 26.07,
+      "t1": 26.29
+     },
+     {
+      "w": "turn:",
+      "t0": 26.29,
+      "t1": 26.656
+     }
+    ]
+   },
+   {
+    "t0": 26.656,
+    "t1": 27.73,
+    "words": [
+     {
+      "w": "what's",
+      "t0": 26.656,
+      "t1": 26.912
+     },
+     {
+      "w": "the",
+      "t0": 26.912,
+      "t1": 27.095
+     },
+     {
+      "w": "next",
+      "t0": 27.095,
+      "t1": 27.314
+     },
+     {
+      "w": "word?",
+      "t0": 27.314,
+      "t1": 27.68
+     }
+    ]
+   }
+  ]
+ },
+ "yt": {
+  "day": 2,
+  "slot": "am",
+  "date": "2026-12-09",
+  "series": "AI, decoded \u00b7 Day 02",
+  "lang": "en-us",
+  "voice": "bf_emma",
+  "speed": 1.1,
+  "cover": 0.6,
+  "pad": 0.3,
+  "topic": "How an LLM picks the next word",
+  "pillar": "AI explainer",
+  "experiment": {
+   "variable": "hook style",
+   "variant": "Participation hook: 'Guess the next word' with a blinking blank and probability bars already moving on frame 0; ~25 s; ends on the same challenge so it loops",
+   "hypothesis": "Asking viewers to play along on frame 0 cuts the Instagram skip rate below Day 1's 82-87% and lifts IG average watch above 3 s"
+  },
+  "scenes": [
+   {
+    "type": "next",
+    "kick": "How ChatGPT writes",
+    "head": "Guess the *next word.*",
+    "lead": 1.1,
+    "pre": "The best way to learn AI is to",
+    "cands": [
+     [
+      "build",
+      41
+     ],
+     [
+      "practice",
+      23
+     ],
+     [
+      "read",
+      14
+     ],
+     [
+      "start",
+      9
+     ]
+    ],
+    "note": "illustrative probabilities",
+    "say": "Guess the next word. At its core, that's all ChatGPT does.",
+    "min": 3.4,
+    "t0": 0.0,
+    "t1": 4.137
+   },
+   {
+    "type": "next",
+    "kick": "Step 1",
+    "head": "It scores *every* token",
+    "pre": "The best way to learn AI is to",
+    "cands": [
+     [
+      "build",
+      41
+     ],
+     [
+      "practice",
+      23
+     ],
+     [
+      "read",
+      14
+     ],
+     [
+      "start",
+      9
+     ]
+    ],
+    "note": "illustrative probabilities",
+    "say": "It splits your text into tokens, then gives every token it knows, tens of thousands, a probability of coming next.",
+    "t0": 4.137,
+    "t1": 10.676
+   },
+   {
+    "type": "next",
+    "kick": "Step 2",
+    "head": "Picks one. *Repeats.*",
+    "pre": "The best way to learn AI is to",
+    "cands": [
+     [
+      "build",
+      41
+     ],
+     [
+      "practice",
+      23
+     ],
+     [
+      "read",
+      14
+     ],
+     [
+      "start",
+      9
+     ]
+    ],
+    "cands2": [
+     [
+      "things",
+      36
+     ],
+     [
+      "projects",
+      31
+     ],
+     [
+      "something",
+      12
+     ],
+     [
+      "apps",
+      8
+     ]
+    ],
+    "pick": 0.6,
+    "note": "illustrative probabilities",
+    "say": "It picks one, adds it to the sentence, and runs again. One token at a time, until the answer is done.",
+    "min": 4.6,
+    "t0": 10.676,
+    "t1": 16.238
+   },
+   {
+    "type": "temp",
+    "kick": "The dial",
+    "head": "*Temperature* = how risky",
+    "cols": [
+     {
+      "label": "Low \u00b7 0.2",
+      "sub": "same 4 words",
+      "foot": "Safe, predictable",
+      "items": [
+       [
+        "build",
+        94
+       ],
+       [
+        "practice",
+        5
+       ],
+       [
+        "read",
+        0.4,
+        "<1%"
+       ],
+       [
+        "start",
+        0.05,
+        "<1%"
+       ]
+      ]
+     },
+     {
+      "label": "High \u00b7 1.5",
+      "sub": "same 4 words",
+      "foot": "Creative, riskier",
+      "items": [
+       [
+        "build",
+        40
+       ],
+       [
+        "practice",
+        27
+       ],
+       [
+        "read",
+        19
+       ],
+       [
+        "start",
+        14
+       ]
+      ]
+     }
+    ],
+    "say": "Temperature sets how risky that pick is. Low: the safe word almost every time. High: more creative, and more often wrong.",
+    "min": 4.2,
+    "t0": 16.238,
+    "t1": 23.629
+   },
+   {
+    "type": "next",
+    "kick": "Your turn",
+    "head": "So\u2026 what's *your* next word?",
+    "pre": "The best way to learn AI is to",
+    "cands": [
+     [
+      "build",
+      41
+     ],
+     [
+      "practice",
+      23
+     ],
+     [
+      "read",
+      14
+     ],
+     [
+      "start",
+      9
+     ]
+    ],
+    "note": "illustrative probabilities",
+    "say": "Subscribe for a new AI breakdown every day. Now, your turn: guess the next word.",
+    "t0": 23.629,
+    "t1": 28.663
+   },
+   {
+    "type": "outro",
+    "head": "",
+    "url": "dynavids.com",
+    "cta": "One prompt \u2192 a finished explainer",
+    "tag": "AI video studio for explainers, stories and reels",
+    "say": "",
+    "min": 2.0,
+    "t0": 28.663,
+    "t1": 30.663
+   }
+  ],
+  "notes": {
+   "temperature_math": "Values are the four illustrative base probabilities (41/23/14/9) renormalised and raised to 1/T: T=0.2 gives 94.3/5.2/0.4/0.05 %, T=1.5 gives 39.5/26.8/19.3/14.4 %.",
+   "facts": "LLMs predict a probability distribution over their whole token vocabulary at each step and sample one token autoregressively; temperature divides the logits before softmax (lower = more deterministic)."
+  },
+  "duration": 30.663,
+  "captions": [
+   {
+    "t0": 0.35,
+    "t1": 1.6520000000000001,
+    "words": [
+     {
+      "w": "Guess",
+      "t0": 0.35,
+      "t1": 0.663
+     },
+     {
+      "w": "the",
+      "t0": 0.663,
+      "t1": 0.886
+     },
+     {
+      "w": "next",
+      "t0": 0.886,
+      "t1": 1.155
+     },
+     {
+      "w": "word.",
+      "t0": 1.155,
+      "t1": 1.602
+     }
+    ]
+   },
+   {
+    "t0": 1.602,
+    "t1": 2.8139999999999996,
+    "words": [
+     {
+      "w": "At",
+      "t0": 1.602,
+      "t1": 1.781
+     },
+     {
+      "w": "its",
+      "t0": 1.781,
+      "t1": 2.004
+     },
+     {
+      "w": "core,",
+      "t0": 2.004,
+      "t1": 2.451
+     },
+     {
+      "w": "that's",
+      "t0": 2.451,
+      "t1": 2.764
+     }
+    ]
+   },
+   {
+    "t0": 2.764,
+    "t1": 3.887,
+    "words": [
+     {
+      "w": "all",
+      "t0": 2.764,
+      "t1": 2.988
+     },
+     {
+      "w": "ChatGPT",
+      "t0": 2.988,
+      "t1": 3.39
+     },
+     {
+      "w": "does.",
+      "t0": 3.39,
+      "t1": 3.837
+     }
+    ]
+   },
+   {
+    "t0": 4.237,
+    "t1": 5.289,
+    "words": [
+     {
+      "w": "It",
+      "t0": 4.237,
+      "t1": 4.404
+     },
+     {
+      "w": "splits",
+      "t0": 4.404,
+      "t1": 4.738
+     },
+     {
+      "w": "your",
+      "t0": 4.738,
+      "t1": 4.989
+     },
+     {
+      "w": "text",
+      "t0": 4.989,
+      "t1": 5.239
+     }
+    ]
+   },
+   {
+    "t0": 5.239,
+    "t1": 6.2909999999999995,
+    "words": [
+     {
+      "w": "into",
+      "t0": 5.239,
+      "t1": 5.49
+     },
+     {
+      "w": "tokens,",
+      "t0": 5.49,
+      "t1": 5.991
+     },
+     {
+      "w": "then",
+      "t0": 5.991,
+      "t1": 6.241
+     }
+    ]
+   },
+   {
+    "t0": 6.241,
+    "t1": 7.335,
+    "words": [
+     {
+      "w": "gives",
+      "t0": 6.241,
+      "t1": 6.534
+     },
+     {
+      "w": "every",
+      "t0": 6.534,
+      "t1": 6.826
+     },
+     {
+      "w": "token",
+      "t0": 6.826,
+      "t1": 7.118
+     },
+     {
+      "w": "it",
+      "t0": 7.118,
+      "t1": 7.285
+     }
+    ]
+   },
+   {
+    "t0": 7.285,
+    "t1": 8.212000000000002,
+    "words": [
+     {
+      "w": "knows,",
+      "t0": 7.285,
+      "t1": 7.745
+     },
+     {
+      "w": "tens",
+      "t0": 7.745,
+      "t1": 7.995
+     },
+     {
+      "w": "of",
+      "t0": 7.995,
+      "t1": 8.162
+     }
+    ]
+   },
+   {
+    "t0": 8.162,
+    "t1": 8.964,
+    "words": [
+     {
+      "w": "thousands,",
+      "t0": 8.162,
+      "t1": 8.789
+     },
+     {
+      "w": "a",
+      "t0": 8.789,
+      "t1": 8.914
+     }
+    ]
+   },
+   {
+    "t0": 8.914,
+    "t1": 10.008000000000001,
+    "words": [
+     {
+      "w": "probability",
+      "t0": 8.914,
+      "t1": 9.457
+     },
+     {
+      "w": "of",
+      "t0": 9.457,
+      "t1": 9.624
+     },
+     {
+      "w": "coming",
+      "t0": 9.624,
+      "t1": 9.958
+     }
+    ]
+   },
+   {
+    "t0": 9.958,
+    "t1": 10.426,
+    "words": [
+     {
+      "w": "next.",
+      "t0": 9.958,
+      "t1": 10.376
+     }
+    ]
+   },
+   {
+    "t0": 10.776,
+    "t1": 11.948,
+    "words": [
+     {
+      "w": "It",
+      "t0": 10.776,
+      "t1": 10.925
+     },
+     {
+      "w": "picks",
+      "t0": 10.925,
+      "t1": 11.187
+     },
+     {
+      "w": "one,",
+      "t0": 11.187,
+      "t1": 11.524
+     },
+     {
+      "w": "adds",
+      "t0": 11.524,
+      "t1": 11.748
+     },
+     {
+      "w": "it",
+      "t0": 11.748,
+      "t1": 11.898
+     }
+    ]
+   },
+   {
+    "t0": 11.898,
+    "t1": 12.996,
+    "words": [
+     {
+      "w": "to",
+      "t0": 11.898,
+      "t1": 12.048
+     },
+     {
+      "w": "the",
+      "t0": 12.048,
+      "t1": 12.235
+     },
+     {
+      "w": "sentence,",
+      "t0": 12.235,
+      "t1": 12.759
+     },
+     {
+      "w": "and",
+      "t0": 12.759,
+      "t1": 12.946
+     }
+    ]
+   },
+   {
+    "t0": 12.946,
+    "t1": 13.632000000000001,
+    "words": [
+     {
+      "w": "runs",
+      "t0": 12.946,
+      "t1": 13.17
+     },
+     {
+      "w": "again.",
+      "t0": 13.17,
+      "t1": 13.582
+     }
+    ]
+   },
+   {
+    "t0": 13.582,
+    "t1": 14.716000000000001,
+    "words": [
+     {
+      "w": "One",
+      "t0": 13.582,
+      "t1": 13.769
+     },
+     {
+      "w": "token",
+      "t0": 13.769,
+      "t1": 14.03
+     },
+     {
+      "w": "at",
+      "t0": 14.03,
+      "t1": 14.18
+     },
+     {
+      "w": "a",
+      "t0": 14.18,
+      "t1": 14.292
+     },
+     {
+      "w": "time,",
+      "t0": 14.292,
+      "t1": 14.666
+     }
+    ]
+   },
+   {
+    "t0": 14.666,
+    "t1": 15.614,
+    "words": [
+     {
+      "w": "until",
+      "t0": 14.666,
+      "t1": 14.928
+     },
+     {
+      "w": "the",
+      "t0": 14.928,
+      "t1": 15.115
+     },
+     {
+      "w": "answer",
+      "t0": 15.115,
+      "t1": 15.415
+     },
+     {
+      "w": "is",
+      "t0": 15.415,
+      "t1": 15.564
+     }
+    ]
+   },
+   {
+    "t0": 15.564,
+    "t1": 15.988000000000001,
+    "words": [
+     {
+      "w": "done.",
+      "t0": 15.564,
+      "t1": 15.938
+     }
+    ]
+   },
+   {
+    "t0": 16.338,
+    "t1": 17.431,
+    "words": [
+     {
+      "w": "Temperature",
+      "t0": 16.338,
+      "t1": 16.903
+     },
+     {
+      "w": "sets",
+      "t0": 16.903,
+      "t1": 17.163
+     },
+     {
+      "w": "how",
+      "t0": 17.163,
+      "t1": 17.381
+     }
+    ]
+   },
+   {
+    "t0": 17.381,
+    "t1": 18.603,
+    "words": [
+     {
+      "w": "risky",
+      "t0": 17.381,
+      "t1": 17.684
+     },
+     {
+      "w": "that",
+      "t0": 17.684,
+      "t1": 17.945
+     },
+     {
+      "w": "pick",
+      "t0": 17.945,
+      "t1": 18.205
+     },
+     {
+      "w": "is.",
+      "t0": 18.205,
+      "t1": 18.553
+     }
+    ]
+   },
+   {
+    "t0": 18.553,
+    "t1": 18.994,
+    "words": [
+     {
+      "w": "Low:",
+      "t0": 18.553,
+      "t1": 18.944
+     }
+    ]
+   },
+   {
+    "t0": 18.944,
+    "t1": 20.079,
+    "words": [
+     {
+      "w": "the",
+      "t0": 18.944,
+      "t1": 19.161
+     },
+     {
+      "w": "safe",
+      "t0": 19.161,
+      "t1": 19.421
+     },
+     {
+      "w": "word",
+      "t0": 19.421,
+      "t1": 19.682
+     },
+     {
+      "w": "almost",
+      "t0": 19.682,
+      "t1": 20.029
+     }
+    ]
+   },
+   {
+    "t0": 20.029,
+    "t1": 20.817,
+    "words": [
+     {
+      "w": "every",
+      "t0": 20.029,
+      "t1": 20.333
+     },
+     {
+      "w": "time.",
+      "t0": 20.333,
+      "t1": 20.767
+     }
+    ]
+   },
+   {
+    "t0": 20.767,
+    "t1": 21.251,
+    "words": [
+     {
+      "w": "High:",
+      "t0": 20.767,
+      "t1": 21.201
+     }
+    ]
+   },
+   {
+    "t0": 21.201,
+    "t1": 22.337,
+    "words": [
+     {
+      "w": "more",
+      "t0": 21.201,
+      "t1": 21.462
+     },
+     {
+      "w": "creative,",
+      "t0": 21.462,
+      "t1": 22.07
+     },
+     {
+      "w": "and",
+      "t0": 22.07,
+      "t1": 22.287
+     }
+    ]
+   },
+   {
+    "t0": 22.287,
+    "t1": 23.379,
+    "words": [
+     {
+      "w": "more",
+      "t0": 22.287,
+      "t1": 22.548
+     },
+     {
+      "w": "often",
+      "t0": 22.548,
+      "t1": 22.851
+     },
+     {
+      "w": "wrong.",
+      "t0": 22.851,
+      "t1": 23.329
+     }
+    ]
+   },
+   {
+    "t0": 23.729,
+    "t1": 24.981,
+    "words": [
+     {
+      "w": "Subscribe",
+      "t0": 23.729,
+      "t1": 24.201
+     },
+     {
+      "w": "for",
+      "t0": 24.201,
+      "t1": 24.416
+     },
+     {
+      "w": "a",
+      "t0": 24.416,
+      "t1": 24.544
+     },
+     {
+      "w": "new",
+      "t0": 24.544,
+      "t1": 24.759
+     },
+     {
+      "w": "AI",
+      "t0": 24.759,
+      "t1": 24.931
+     }
+    ]
+   },
+   {
+    "t0": 24.931,
+    "t1": 26.139,
+    "words": [
+     {
+      "w": "breakdown",
+      "t0": 24.931,
+      "t1": 25.403
+     },
+     {
+      "w": "every",
+      "t0": 25.403,
+      "t1": 25.703
+     },
+     {
+      "w": "day.",
+      "t0": 25.703,
+      "t1": 26.089
+     }
+    ]
+   },
+   {
+    "t0": 26.089,
+    "t1": 27.212,
+    "words": [
+     {
+      "w": "Now,",
+      "t0": 26.089,
+      "t1": 26.475
+     },
+     {
+      "w": "your",
+      "t0": 26.475,
+      "t1": 26.733
+     },
+     {
+      "w": "turn:",
+      "t0": 26.733,
+      "t1": 27.162
+     }
+    ]
+   },
+   {
+    "t0": 27.162,
+    "t1": 28.413,
+    "words": [
+     {
+      "w": "guess",
+      "t0": 27.162,
+      "t1": 27.462
+     },
+     {
+      "w": "the",
+      "t0": 27.462,
+      "t1": 27.677
+     },
+     {
+      "w": "next",
+      "t0": 27.677,
+      "t1": 27.934
+     },
+     {
+      "w": "word.",
+      "t0": 27.934,
+      "t1": 28.363
+     }
+    ]
+   }
+  ]
+ },
+ "li": {
+  "day": 2,
+  "slot": "am",
+  "date": "2026-12-09",
+  "series": "AI, decoded \u00b7 Day 02",
+  "lang": "en-us",
+  "voice": "bf_emma",
+  "speed": 1.1,
+  "cover": 0.6,
+  "pad": 0.3,
+  "topic": "How an LLM picks the next word",
+  "pillar": "AI explainer",
+  "experiment": {
+   "variable": "hook style",
+   "variant": "Participation hook: 'Guess the next word' with a blinking blank and probability bars already moving on frame 0; ~25 s; ends on the same challenge so it loops",
+   "hypothesis": "Asking viewers to play along on frame 0 cuts the Instagram skip rate below Day 1's 82-87% and lifts IG average watch above 3 s"
+  },
+  "scenes": [
+   {
+    "type": "next",
+    "kick": "How ChatGPT writes",
+    "head": "Guess the *next word.*",
+    "lead": 1.1,
+    "pre": "The best way to learn AI is to",
+    "cands": [
+     [
+      "build",
+      41
+     ],
+     [
+      "practice",
+      23
+     ],
+     [
+      "read",
+      14
+     ],
+     [
+      "start",
+      9
+     ]
+    ],
+    "note": "illustrative probabilities",
+    "say": "Guess the next word. At its core, that's all ChatGPT does.",
+    "min": 3.4,
+    "t0": 0.0,
+    "t1": 4.137
+   },
+   {
+    "type": "next",
+    "kick": "Step 1",
+    "head": "It scores *every* token",
+    "pre": "The best way to learn AI is to",
+    "cands": [
+     [
+      "build",
+      41
+     ],
+     [
+      "practice",
+      23
+     ],
+     [
+      "read",
+      14
+     ],
+     [
+      "start",
+      9
+     ]
+    ],
+    "note": "illustrative probabilities",
+    "say": "It splits your text into tokens, then gives every token it knows, tens of thousands, a probability of coming next.",
+    "t0": 4.137,
+    "t1": 10.676
+   },
+   {
+    "type": "next",
+    "kick": "Step 2",
+    "head": "Picks one. *Repeats.*",
+    "pre": "The best way to learn AI is to",
+    "cands": [
+     [
+      "build",
+      41
+     ],
+     [
+      "practice",
+      23
+     ],
+     [
+      "read",
+      14
+     ],
+     [
+      "start",
+      9
+     ]
+    ],
+    "cands2": [
+     [
+      "things",
+      36
+     ],
+     [
+      "projects",
+      31
+     ],
+     [
+      "something",
+      12
+     ],
+     [
+      "apps",
+      8
+     ]
+    ],
+    "pick": 0.6,
+    "note": "illustrative probabilities",
+    "say": "It picks one, adds it to the sentence, and runs again. One token at a time, until the answer is done.",
+    "min": 4.6,
+    "t0": 10.676,
+    "t1": 16.238
+   },
+   {
+    "type": "temp",
+    "kick": "The dial",
+    "head": "*Temperature* = how risky",
+    "cols": [
+     {
+      "label": "Low \u00b7 0.2",
+      "sub": "same 4 words",
+      "foot": "Safe, predictable",
+      "items": [
+       [
+        "build",
+        94
+       ],
+       [
+        "practice",
+        5
+       ],
+       [
+        "read",
+        0.4,
+        "<1%"
+       ],
+       [
+        "start",
+        0.05,
+        "<1%"
+       ]
+      ]
+     },
+     {
+      "label": "High \u00b7 1.5",
+      "sub": "same 4 words",
+      "foot": "Creative, riskier",
+      "items": [
+       [
+        "build",
+        40
+       ],
+       [
+        "practice",
+        27
+       ],
+       [
+        "read",
+        19
+       ],
+       [
+        "start",
+        14
+       ]
+      ]
+     }
+    ],
+    "say": "Temperature sets how risky that pick is. Low: the safe word almost every time. High: more creative, and more often wrong.",
+    "min": 4.2,
+    "t0": 16.238,
+    "t1": 23.629
+   },
+   {
+    "type": "next",
+    "kick": "Your turn",
+    "head": "So\u2026 what's *your* next word?",
+    "pre": "The best way to learn AI is to",
+    "cands": [
+     [
+      "build",
+      41
+     ],
+     [
+      "practice",
+      23
+     ],
+     [
+      "read",
+      14
+     ],
+     [
+      "start",
+      9
+     ]
+    ],
+    "note": "illustrative probabilities",
+    "say": "Comment the word you'd pick. Now, your turn: guess the next word.",
+    "t0": 23.629,
+    "t1": 27.293
+   },
+   {
+    "type": "outro",
+    "head": "",
+    "url": "dynavids.com",
+    "cta": "One prompt \u2192 a finished explainer",
+    "tag": "AI video studio for explainers, stories and reels",
+    "say": "",
+    "min": 2.0,
+    "t0": 27.293,
+    "t1": 29.293
+   }
+  ],
+  "notes": {
+   "temperature_math": "Values are the four illustrative base probabilities (41/23/14/9) renormalised and raised to 1/T: T=0.2 gives 94.3/5.2/0.4/0.05 %, T=1.5 gives 39.5/26.8/19.3/14.4 %.",
+   "facts": "LLMs predict a probability distribution over their whole token vocabulary at each step and sample one token autoregressively; temperature divides the logits before softmax (lower = more deterministic)."
+  },
+  "duration": 29.293,
+  "captions": [
+   {
+    "t0": 0.35,
+    "t1": 1.6520000000000001,
+    "words": [
+     {
+      "w": "Guess",
+      "t0": 0.35,
+      "t1": 0.663
+     },
+     {
+      "w": "the",
+      "t0": 0.663,
+      "t1": 0.886
+     },
+     {
+      "w": "next",
+      "t0": 0.886,
+      "t1": 1.155
+     },
+     {
+      "w": "word.",
+      "t0": 1.155,
+      "t1": 1.602
+     }
+    ]
+   },
+   {
+    "t0": 1.602,
+    "t1": 2.8139999999999996,
+    "words": [
+     {
+      "w": "At",
+      "t0": 1.602,
+      "t1": 1.781
+     },
+     {
+      "w": "its",
+      "t0": 1.781,
+      "t1": 2.004
+     },
+     {
+      "w": "core,",
+      "t0": 2.004,
+      "t1": 2.451
+     },
+     {
+      "w": "that's",
+      "t0": 2.451,
+      "t1": 2.764
+     }
+    ]
+   },
+   {
+    "t0": 2.764,
+    "t1": 3.887,
+    "words": [
+     {
+      "w": "all",
+      "t0": 2.764,
+      "t1": 2.988
+     },
+     {
+      "w": "ChatGPT",
+      "t0": 2.988,
+      "t1": 3.39
+     },
+     {
+      "w": "does.",
+      "t0": 3.39,
+      "t1": 3.837
+     }
+    ]
+   },
+   {
+    "t0": 4.237,
+    "t1": 5.289,
+    "words": [
+     {
+      "w": "It",
+      "t0": 4.237,
+      "t1": 4.404
+     },
+     {
+      "w": "splits",
+      "t0": 4.404,
+      "t1": 4.738
+     },
+     {
+      "w": "your",
+      "t0": 4.738,
+      "t1": 4.989
+     },
+     {
+      "w": "text",
+      "t0": 4.989,
+      "t1": 5.239
+     }
+    ]
+   },
+   {
+    "t0": 5.239,
+    "t1": 6.2909999999999995,
+    "words": [
+     {
+      "w": "into",
+      "t0": 5.239,
+      "t1": 5.49
+     },
+     {
+      "w": "tokens,",
+      "t0": 5.49,
+      "t1": 5.991
+     },
+     {
+      "w": "then",
+      "t0": 5.991,
+      "t1": 6.241
+     }
+    ]
+   },
+   {
+    "t0": 6.241,
+    "t1": 7.335,
+    "words": [
+     {
+      "w": "gives",
+      "t0": 6.241,
+      "t1": 6.534
+     },
+     {
+      "w": "every",
+      "t0": 6.534,
+      "t1": 6.826
+     },
+     {
+      "w": "token",
+      "t0": 6.826,
+      "t1": 7.118
+     },
+     {
+      "w": "it",
+      "t0": 7.118,
+      "t1": 7.285
+     }
+    ]
+   },
+   {
+    "t0": 7.285,
+    "t1": 8.212000000000002,
+    "words": [
+     {
+      "w": "knows,",
+      "t0": 7.285,
+      "t1": 7.745
+     },
+     {
+      "w": "tens",
+      "t0": 7.745,
+      "t1": 7.995
+     },
+     {
+      "w": "of",
+      "t0": 7.995,
+      "t1": 8.162
+     }
+    ]
+   },
+   {
+    "t0": 8.162,
+    "t1": 8.964,
+    "words": [
+     {
+      "w": "thousands,",
+      "t0": 8.162,
+      "t1": 8.789
+     },
+     {
+      "w": "a",
+      "t0": 8.789,
+      "t1": 8.914
+     }
+    ]
+   },
+   {
+    "t0": 8.914,
+    "t1": 10.008000000000001,
+    "words": [
+     {
+      "w": "probability",
+      "t0": 8.914,
+      "t1": 9.457
+     },
+     {
+      "w": "of",
+      "t0": 9.457,
+      "t1": 9.624
+     },
+     {
+      "w": "coming",
+      "t0": 9.624,
+      "t1": 9.958
+     }
+    ]
+   },
+   {
+    "t0": 9.958,
+    "t1": 10.426,
+    "words": [
+     {
+      "w": "next.",
+      "t0": 9.958,
+      "t1": 10.376
+     }
+    ]
+   },
+   {
+    "t0": 10.776,
+    "t1": 11.948,
+    "words": [
+     {
+      "w": "It",
+      "t0": 10.776,
+      "t1": 10.925
+     },
+     {
+      "w": "picks",
+      "t0": 10.925,
+      "t1": 11.187
+     },
+     {
+      "w": "one,",
+      "t0": 11.187,
+      "t1": 11.524
+     },
+     {
+      "w": "adds",
+      "t0": 11.524,
+      "t1": 11.748
+     },
+     {
+      "w": "it",
+      "t0": 11.748,
+      "t1": 11.898
+     }
+    ]
+   },
+   {
+    "t0": 11.898,
+    "t1": 12.996,
+    "words": [
+     {
+      "w": "to",
+      "t0": 11.898,
+      "t1": 12.048
+     },
+     {
+      "w": "the",
+      "t0": 12.048,
+      "t1": 12.235
+     },
+     {
+      "w": "sentence,",
+      "t0": 12.235,
+      "t1": 12.759
+     },
+     {
+      "w": "and",
+      "t0": 12.759,
+      "t1": 12.946
+     }
+    ]
+   },
+   {
+    "t0": 12.946,
+    "t1": 13.632000000000001,
+    "words": [
+     {
+      "w": "runs",
+      "t0": 12.946,
+      "t1": 13.17
+     },
+     {
+      "w": "again.",
+      "t0": 13.17,
+      "t1": 13.582
+     }
+    ]
+   },
+   {
+    "t0": 13.582,
+    "t1": 14.716000000000001,
+    "words": [
+     {
+      "w": "One",
+      "t0": 13.582,
+      "t1": 13.769
+     },
+     {
+      "w": "token",
+      "t0": 13.769,
+      "t1": 14.03
+     },
+     {
+      "w": "at",
+      "t0": 14.03,
+      "t1": 14.18
+     },
+     {
+      "w": "a",
+      "t0": 14.18,
+      "t1": 14.292
+     },
+     {
+      "w": "time,",
+      "t0": 14.292,
+      "t1": 14.666
+     }
+    ]
+   },
+   {
+    "t0": 14.666,
+    "t1": 15.614,
+    "words": [
+     {
+      "w": "until",
+      "t0": 14.666,
+      "t1": 14.928
+     },
+     {
+      "w": "the",
+      "t0": 14.928,
+      "t1": 15.115
+     },
+     {
+      "w": "answer",
+      "t0": 15.115,
+      "t1": 15.415
+     },
+     {
+      "w": "is",
+      "t0": 15.415,
+      "t1": 15.564
+     }
+    ]
+   },
+   {
+    "t0": 15.564,
+    "t1": 15.988000000000001,
+    "words": [
+     {
+      "w": "done.",
+      "t0": 15.564,
+      "t1": 15.938
+     }
+    ]
+   },
+   {
+    "t0": 16.338,
+    "t1": 17.431,
+    "words": [
+     {
+      "w": "Temperature",
+      "t0": 16.338,
+      "t1": 16.903
+     },
+     {
+      "w": "sets",
+      "t0": 16.903,
+      "t1": 17.163
+     },
+     {
+      "w": "how",
+      "t0": 17.163,
+      "t1": 17.381
+     }
+    ]
+   },
+   {
+    "t0": 17.381,
+    "t1": 18.603,
+    "words": [
+     {
+      "w": "risky",
+      "t0": 17.381,
+      "t1": 17.684
+     },
+     {
+      "w": "that",
+      "t0": 17.684,
+      "t1": 17.945
+     },
+     {
+      "w": "pick",
+      "t0": 17.945,
+      "t1": 18.205
+     },
+     {
+      "w": "is.",
+      "t0": 18.205,
+      "t1": 18.553
+     }
+    ]
+   },
+   {
+    "t0": 18.553,
+    "t1": 18.994,
+    "words": [
+     {
+      "w": "Low:",
+      "t0": 18.553,
+      "t1": 18.944
+     }
+    ]
+   },
+   {
+    "t0": 18.944,
+    "t1": 20.079,
+    "words": [
+     {
+      "w": "the",
+      "t0": 18.944,
+      "t1": 19.161
+     },
+     {
+      "w": "safe",
+      "t0": 19.161,
+      "t1": 19.421
+     },
+     {
+      "w": "word",
+      "t0": 19.421,
+      "t1": 19.682
+     },
+     {
+      "w": "almost",
+      "t0": 19.682,
+      "t1": 20.029
+     }
+    ]
+   },
+   {
+    "t0": 20.029,
+    "t1": 20.817,
+    "words": [
+     {
+      "w": "every",
+      "t0": 20.029,
+      "t1": 20.333
+     },
+     {
+      "w": "time.",
+      "t0": 20.333,
+      "t1": 20.767
+     }
+    ]
+   },
+   {
+    "t0": 20.767,
+    "t1": 21.251,
+    "words": [
+     {
+      "w": "High:",
+      "t0": 20.767,
+      "t1": 21.201
+     }
+    ]
+   },
+   {
+    "t0": 21.201,
+    "t1": 22.337,
+    "words": [
+     {
+      "w": "more",
+      "t0": 21.201,
+      "t1": 21.462
+     },
+     {
+      "w": "creative,",
+      "t0": 21.462,
+      "t1": 22.07
+     },
+     {
+      "w": "and",
+      "t0": 22.07,
+      "t1": 22.287
+     }
+    ]
+   },
+   {
+    "t0": 22.287,
+    "t1": 23.379,
+    "words": [
+     {
+      "w": "more",
+      "t0": 22.287,
+      "t1": 22.548
+     },
+     {
+      "w": "often",
+      "t0": 22.548,
+      "t1": 22.851
+     },
+     {
+      "w": "wrong.",
+      "t0": 22.851,
+      "t1": 23.329
+     }
+    ]
+   },
+   {
+    "t0": 23.729,
+    "t1": 24.733,
+    "words": [
+     {
+      "w": "Comment",
+      "t0": 23.729,
+      "t1": 24.059
+     },
+     {
+      "w": "the",
+      "t0": 24.059,
+      "t1": 24.243
+     },
+     {
+      "w": "word",
+      "t0": 24.243,
+      "t1": 24.463
+     },
+     {
+      "w": "you'd",
+      "t0": 24.463,
+      "t1": 24.683
+     }
+    ]
+   },
+   {
+    "t0": 24.683,
+    "t1": 25.099,
+    "words": [
+     {
+      "w": "pick.",
+      "t0": 24.683,
+      "t1": 25.049
+     }
+    ]
+   },
+   {
+    "t0": 25.049,
+    "t1": 26.016000000000002,
+    "words": [
+     {
+      "w": "Now,",
+      "t0": 25.049,
+      "t1": 25.379
+     },
+     {
+      "w": "your",
+      "t0": 25.379,
+      "t1": 25.599
+     },
+     {
+      "w": "turn:",
+      "t0": 25.599,
+      "t1": 25.966
+     }
+    ]
+   },
+   {
+    "t0": 25.966,
+    "t1": 27.043,
+    "words": [
+     {
+      "w": "guess",
+      "t0": 25.966,
+      "t1": 26.223
+     },
+     {
+      "w": "the",
+      "t0": 26.223,
+      "t1": 26.406
+     },
+     {
+      "w": "next",
+      "t0": 26.406,
+      "t1": 26.626
+     },
+     {
+      "w": "word.",
+      "t0": 26.626,
+      "t1": 26.993
+     }
+    ]
+   }
+  ]
+ }
+}
