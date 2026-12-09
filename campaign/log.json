@@ -27,14 +27,35 @@
     "sent_at": "2026-12-08T11:36:47+05:30",
     "url": "https://www.instagram.com/reel/DgrUgfVgSA9/",
     "note": "Published 36 min late (11:36 IST, not 11:00) after Rahul reconnected Instagram; new channel ID 6b179e195ead0a865d53d1f7",
-    "metrics": null
+    "metrics": {
+     "24h": {
+      "source": "Supermetrics IGI, pulled 2026-12-09 09:30 IST",
+      "views": 20,
+      "reach": 16,
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "avg_watch_s": 3,
+      "skip_rate_pct": 82.4,
+      "follows": null
+     }
+    }
    },
    "youtube": {
     "buffer_id": "6b17054c35962ff45d511644",
     "status": "published",
     "due": "2026-12-08T11:00:00+05:30",
     "url": "https://www.youtube.com/shorts/gtNI3ut4DTk",
-    "metrics": null,
+    "metrics": {
+     "24h": {
+      "source": "Buffer, metricsUpdatedAt 2026-12-08T20:17Z (~15h after post); Supermetrics YT2 returned no rows yet (YouTube Analytics lag)",
+      "views": 21,
+      "likes": 1,
+      "comments": 0,
+      "engagement_rate_pct": 4.76
+     }
+    },
     "sent_at": "2026-12-08T11:00:15+05:30"
    },
    "linkedin": {
@@ -42,7 +63,19 @@
     "status": "published",
     "due": "2026-12-08T11:00:00+05:30",
     "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7535938834073739264",
-    "metrics": null,
+    "metrics": {
+     "24h": {
+      "source": "Buffer (updated 2026-12-08T17:53Z) + Supermetrics LIP",
+      "impressions": 6,
+      "reach": 3,
+      "video_views": 2,
+      "unique_viewers": 2,
+      "reactions": 0,
+      "comments": 0,
+      "shares": 0,
+      "watch_time_s": 8.1
+     }
+    },
     "sent_at": "2026-12-08T11:00:29+05:30"
    }
   },
@@ -112,25 +145,55 @@
   "posts": {
    "instagram": {
     "buffer_id": "6b17f2014c812eeceb36b51e",
-    "status": "scheduled",
+    "status": "published",
     "due": "2026-12-08T19:00:00+05:30",
-    "url": null,
-    "metrics": null
+    "url": "https://www.instagram.com/reel/DgsHXRVJyDK/",
+    "metrics": {
+     "14h": {
+      "source": "Supermetrics IGI, pulled 2026-12-09 09:30 IST",
+      "views": 16,
+      "reach": 15,
+      "likes": 2,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "avg_watch_s": 3,
+      "skip_rate_pct": 86.7
+     }
+    },
+    "sent_at": "2026-12-08T19:00:53+05:30"
    },
    "youtube": {
     "buffer_id": "6b17f202618e37cab46b2aad",
-    "status": "scheduled",
+    "status": "published",
     "due": "2026-12-08T19:00:00+05:30",
-    "url": null,
+    "url": "https://www.youtube.com/shorts/bRwTxJGuvNE",
     "title": "Prompt Tricks: 3 Ways to Get Better AI Answers",
-    "metrics": null
+    "metrics": {
+     "6h": {
+      "source": "Buffer, updated 2026-12-08T20:17Z",
+      "views": 17,
+      "likes": 1,
+      "engagement_rate_pct": 5.88
+     }
+    },
+    "sent_at": "2026-12-08T19:00:34+05:30"
    },
    "linkedin": {
     "buffer_id": "6b17f20233f1c4451dc79d1f",
-    "status": "scheduled",
+    "status": "published",
     "due": "2026-12-08T19:00:00+05:30",
-    "url": null,
-    "metrics": null
+    "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7536059646021644288",
+    "metrics": {
+     "5h": {
+      "source": "Buffer (2026-12-08T17:53Z) + Supermetrics LIP",
+      "impressions": 3,
+      "reach": 2,
+      "video_views": 1,
+      "watch_time_s": 8.3
+     }
+    },
+    "sent_at": "2026-12-08T19:00:33+05:30"
    }
   },
   "errors": [
@@ -145,6 +208,75 @@
    "Day 2 AM: record 24h metrics for Day 1 AM (YT/LI from 11:00, IG from 11:36) and 24h-pending status for Day 1 PM",
    "Check Day 1 PM went live after 19:00 and record URLs",
    "Compare Day 1 PM vs AM avg view duration / engaged-view share at 48 h"
+  ]
+ },
+ {
+  "day": 2,
+  "slot": "am",
+  "date": "2026-12-09",
+  "lang": "en",
+  "topic": "How an LLM picks the next word",
+  "pillar": "AI explainer",
+  "duration_s": {
+   "ig": 29.97,
+   "yt": 30.67,
+   "li": 29.3
+  },
+  "hook": "Guess the next word. (frame 0: sentence with blinking blank + live probability bars)",
+  "voice": "bf_emma",
+  "template_list": [
+   "next",
+   "next",
+   "next",
+   "temp",
+   "next",
+   "outro"
+  ],
+  "release": "media/day02/ (raw.githubusercontent.com)",
+  "experiment": {
+   "variable": "hook style",
+   "variant": "Participation hook: 'Guess the next word' with a blinking blank and probability bars already moving on frame 0; ~25 s; ends on the same challenge so it loops",
+   "hypothesis": "Asking viewers to play along on frame 0 cuts the Instagram skip rate below Day 1's 82-87% and lifts IG average watch above 3 s"
+  },
+  "posts": {
+   "instagram": {
+    "buffer_id": "6b18d1fb9deff8d778e41db2",
+    "status": "scheduled",
+    "due": "2026-12-09T11:00:00+05:30",
+    "url": null,
+    "metrics": null
+   },
+   "youtube": {
+    "buffer_id": "6b18d1f0ee4647a4ea552176",
+    "status": "scheduled",
+    "due": "2026-12-09T11:00:00+05:30",
+    "url": null,
+    "title": "How ChatGPT Picks the Next Word (LLMs Explained)",
+    "metrics": null
+   },
+   "linkedin": {
+    "buffer_id": "6b18d1fce1411cd087730376",
+    "status": "scheduled",
+    "due": "2026-12-09T11:00:00+05:30",
+    "url": null,
+    "metrics": null
+   }
+  },
+  "errors": [
+   "Buffer upload_asset refused for all 3 files: 'This connector requires additional permissions. The user needs to reconnect it from connector settings.' Worked around by attaching the public raw.githubusercontent.com URL directly in create_post assets (same as Day 1); Buffer accepted all three and read duration/codec.",
+   "Supermetrics YT2 returned no per-video rows for Dec 8 (YouTube Analytics lag); used Buffer views for YouTube.",
+   "add_repo tool not present in this session; all four repos were already attached and cloned, push access confirmed."
+  ],
+  "lessons": [
+   "Day 1 IG reels: avg watch 3 s, skip rate 82% (AM) / 87% (PM) -> the frame-0 headline alone did not fix the hook; both were statement hooks.",
+   "LinkedIn company page: 1-2 video views per post, ~8 s watched each; reach is the constraint there, not retention.",
+   "New engine templates: 'next' (sentence + blank + probability bars, pick animation) and 'temp' (side-by-side vertical bar columns). Second accent colour #8b7cf6 introduced for non-winning bars.",
+   "Buffer create_post still accepts assets by URL even when upload_asset is refused."
+  ],
+  "next": [
+   "Day 2 PM (Hinglish, AI tools for students): different template set (not next/temp), Hindi voice, check Day 2 AM sent + URLs",
+   "Compare Day 2 AM IG skip rate vs 82-87% at the 24h checkpoint (Day 3 AM run)",
+   "Queue candidate: app-dynavids shipped 'animated maths and 3D finance scenes' + 'composition director / prompt-led Auto Mode' this week -> showcase slot"
   ]
  }
 ]
