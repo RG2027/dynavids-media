@@ -1,6 +1,6 @@
 {
  "d1s1": {
-  "status": "awaiting_approval",
+  "status": "approved",
   "due": "2026-12-10T11:00:00+05:30",
   "channels": [
    "instagram",
@@ -8,7 +8,8 @@
    "linkedin"
   ],
   "prerendered": "media/s7-d1s1/",
-  "note": "QC pass 9 Dec; silent source footage (render captions visible without matching narration)"
+  "note": "QC pass 9 Dec; silent source footage (render captions visible without matching narration)",
+  "approved": "Rahul, 2026-12-09 16:08 IST"
  },
  "d1s2": {
   "status": "blocked",
@@ -24,14 +25,15 @@
   ]
  },
  "d1s3": {
-  "status": "awaiting_approval",
+  "status": "approved",
   "due": "2026-12-10T20:00:00+05:30",
   "channels": [
    "instagram",
    "youtube"
   ],
   "prerendered": "media/s7-d1s3/",
-  "note": "QC pass 9 Dec; Maps clip trimmed to avoid third-party logo and a word-break in the render"
+  "note": "QC pass 9 Dec; Maps clip trimmed to avoid third-party logo and a word-break in the render",
+  "approved": "Rahul, 2026-12-09 16:08 IST"
  },
  "d2s1": {
   "status": "needs_input",
@@ -285,5 +287,6 @@
    "youtube"
   ],
   "note": "depends on D1-S2 votes; D1-S2 is blocked, so this slot needs a different payoff or is skipped"
- }
+ },
+ "_campaign_approval": "Full 7-day campaign approved by Rahul 2026-12-09 16:08 IST; slots needing inputs are produced only when real inputs pass preflight + QC."
 }

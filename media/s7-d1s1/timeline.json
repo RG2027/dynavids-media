@@ -1,0 +1,437 @@
+{
+ "ig": {
+  "series": "Made with Dynavids",
+  "lang": "en-us",
+  "speed": 1.08,
+  "cover": 0.5,
+  "pad": 0.25,
+  "real_footage_required": true,
+  "hook_frame0": true,
+  "id": "d1s1",
+  "date": "2026-12-10",
+  "slot": "S1",
+  "voice": "bf_emma",
+  "topic": "What's inside your phone charger? (Realistic 3D)",
+  "pillar": "F6 proof",
+  "qc": {
+   "length": [
+    12,
+    30
+   ]
+  },
+  "experiment": {
+   "variable": "format",
+   "variant": "real Realistic 3D render as hero, curiosity question on frame 0, VO only at start/end",
+   "hypothesis": "Real output in frame 0 beats the 3 s IG baseline avg watch"
+  },
+  "scenes": [
+   {
+    "type": "clip",
+    "kick": "Made with Dynavids \u00b7 real output",
+    "head": "What's *inside* your charger?",
+    "clip": {
+     "src": "../../inputs/verified/charger_1080x1920.mp4",
+     "start": 1.2,
+     "dur": 6.3
+    },
+    "say": "What's inside your phone charger?",
+    "nocap": true,
+    "min": 6.3,
+    "t0": 0.0,
+    "t1": 6.3
+   },
+   {
+    "type": "clip",
+    "kick": "Realistic 3D",
+    "head": "X-ray view. *Zero editing.*",
+    "clip": {
+     "src": "../../inputs/verified/charger_1080x1920.mp4",
+     "start": 7.5,
+     "dur": 8.4
+    },
+    "say": "",
+    "min": 8.4,
+    "t0": 6.3,
+    "t1": 14.7
+   },
+   {
+    "type": "outro",
+    "head": "",
+    "url": "dynavids.com",
+    "cta": "Type a topic. Get the video.",
+    "tag": "150 free credits to start",
+    "say": "One typed line made this. Your first video is free.",
+    "min": 2.4,
+    "t0": 14.7,
+    "t1": 18.008
+   }
+  ],
+  "duration": 18.008,
+  "captions": [
+   {
+    "t0": 14.8,
+    "t1": 15.894,
+    "words": [
+     {
+      "w": "One",
+      "t0": 14.8,
+      "t1": 15.017
+     },
+     {
+      "w": "typed",
+      "t0": 15.017,
+      "t1": 15.322
+     },
+     {
+      "w": "line",
+      "t0": 15.322,
+      "t1": 15.583
+     },
+     {
+      "w": "made",
+      "t0": 15.583,
+      "t1": 15.844
+     }
+    ]
+   },
+   {
+    "t0": 15.844,
+    "t1": 16.329,
+    "words": [
+     {
+      "w": "this.",
+      "t0": 15.844,
+      "t1": 16.279
+     }
+    ]
+   },
+   {
+    "t0": 16.279,
+    "t1": 17.373,
+    "words": [
+     {
+      "w": "Your",
+      "t0": 16.279,
+      "t1": 16.54
+     },
+     {
+      "w": "first",
+      "t0": 16.54,
+      "t1": 16.844
+     },
+     {
+      "w": "video",
+      "t0": 16.844,
+      "t1": 17.149
+     },
+     {
+      "w": "is",
+      "t0": 17.149,
+      "t1": 17.323
+     }
+    ]
+   },
+   {
+    "t0": 17.323,
+    "t1": 17.808,
+    "words": [
+     {
+      "w": "free.",
+      "t0": 17.323,
+      "t1": 17.758
+     }
+    ]
+   }
+  ]
+ },
+ "yt": {
+  "series": "Made with Dynavids",
+  "lang": "en-us",
+  "speed": 1.08,
+  "cover": 0.5,
+  "pad": 0.25,
+  "real_footage_required": true,
+  "hook_frame0": true,
+  "id": "d1s1",
+  "date": "2026-12-10",
+  "slot": "S1",
+  "voice": "bf_emma",
+  "topic": "What's inside your phone charger? (Realistic 3D)",
+  "pillar": "F6 proof",
+  "qc": {
+   "length": [
+    12,
+    30
+   ]
+  },
+  "experiment": {
+   "variable": "format",
+   "variant": "real Realistic 3D render as hero, curiosity question on frame 0, VO only at start/end",
+   "hypothesis": "Real output in frame 0 beats the 3 s IG baseline avg watch"
+  },
+  "scenes": [
+   {
+    "type": "clip",
+    "kick": "Made with Dynavids \u00b7 real output",
+    "head": "What's *inside* your charger?",
+    "clip": {
+     "src": "../../inputs/verified/charger_1080x1920.mp4",
+     "start": 1.2,
+     "dur": 6.3
+    },
+    "say": "What's inside your phone charger?",
+    "nocap": true,
+    "min": 6.3,
+    "t0": 0.0,
+    "t1": 6.3
+   },
+   {
+    "type": "clip",
+    "kick": "Realistic 3D",
+    "head": "X-ray view. *Zero editing.*",
+    "clip": {
+     "src": "../../inputs/verified/charger_1080x1920.mp4",
+     "start": 7.5,
+     "dur": 8.4
+    },
+    "say": "",
+    "min": 8.4,
+    "t0": 6.3,
+    "t1": 14.7
+   },
+   {
+    "type": "outro",
+    "head": "",
+    "url": "dynavids.com",
+    "cta": "Type a topic. Get the video.",
+    "tag": "150 free credits to start",
+    "say": "One typed line made this. Subscribe, then make yours free.",
+    "min": 2.4,
+    "t0": 14.7,
+    "t1": 18.431
+   }
+  ],
+  "duration": 18.431,
+  "captions": [
+   {
+    "t0": 14.8,
+    "t1": 15.89,
+    "words": [
+     {
+      "w": "One",
+      "t0": 14.8,
+      "t1": 15.017
+     },
+     {
+      "w": "typed",
+      "t0": 15.017,
+      "t1": 15.32
+     },
+     {
+      "w": "line",
+      "t0": 15.32,
+      "t1": 15.58
+     },
+     {
+      "w": "made",
+      "t0": 15.58,
+      "t1": 15.84
+     }
+    ]
+   },
+   {
+    "t0": 15.84,
+    "t1": 16.324,
+    "words": [
+     {
+      "w": "this.",
+      "t0": 15.84,
+      "t1": 16.274
+     }
+    ]
+   },
+   {
+    "t0": 16.274,
+    "t1": 17.494,
+    "words": [
+     {
+      "w": "Subscribe,",
+      "t0": 16.274,
+      "t1": 16.924
+     },
+     {
+      "w": "then",
+      "t0": 16.924,
+      "t1": 17.184
+     },
+     {
+      "w": "make",
+      "t0": 17.184,
+      "t1": 17.444
+     }
+    ]
+   },
+   {
+    "t0": 17.444,
+    "t1": 18.231,
+    "words": [
+     {
+      "w": "yours",
+      "t0": 17.444,
+      "t1": 17.748
+     },
+     {
+      "w": "free.",
+      "t0": 17.748,
+      "t1": 18.181
+     }
+    ]
+   }
+  ]
+ },
+ "li": {
+  "series": "Made with Dynavids",
+  "lang": "en-us",
+  "speed": 1.08,
+  "cover": 0.5,
+  "pad": 0.25,
+  "real_footage_required": true,
+  "hook_frame0": true,
+  "id": "d1s1",
+  "date": "2026-12-10",
+  "slot": "S1",
+  "voice": "bf_emma",
+  "topic": "What's inside your phone charger? (Realistic 3D)",
+  "pillar": "F6 proof",
+  "qc": {
+   "length": [
+    12,
+    30
+   ]
+  },
+  "experiment": {
+   "variable": "format",
+   "variant": "real Realistic 3D render as hero, curiosity question on frame 0, VO only at start/end",
+   "hypothesis": "Real output in frame 0 beats the 3 s IG baseline avg watch"
+  },
+  "scenes": [
+   {
+    "type": "clip",
+    "kick": "Made with Dynavids \u00b7 real output",
+    "head": "What's *inside* your charger?",
+    "clip": {
+     "src": "../../inputs/verified/charger_1080x1920.mp4",
+     "start": 1.2,
+     "dur": 6.3
+    },
+    "say": "What's inside your phone charger?",
+    "nocap": true,
+    "min": 6.3,
+    "t0": 0.0,
+    "t1": 6.3
+   },
+   {
+    "type": "clip",
+    "kick": "Realistic 3D",
+    "head": "X-ray view. *Zero editing.*",
+    "clip": {
+     "src": "../../inputs/verified/charger_1080x1920.mp4",
+     "start": 7.5,
+     "dur": 8.4
+    },
+    "say": "",
+    "min": 8.4,
+    "t0": 6.3,
+    "t1": 14.7
+   },
+   {
+    "type": "outro",
+    "head": "",
+    "url": "dynavids.com",
+    "cta": "Type a topic. Get the video.",
+    "tag": "150 free credits to start",
+    "say": "One typed line made this. What would you x-ray first?",
+    "min": 2.4,
+    "t0": 14.7,
+    "t1": 18.074
+   }
+  ],
+  "duration": 18.074,
+  "captions": [
+   {
+    "t0": 14.8,
+    "t1": 15.902000000000001,
+    "words": [
+     {
+      "w": "One",
+      "t0": 14.8,
+      "t1": 15.019
+     },
+     {
+      "w": "typed",
+      "t0": 15.019,
+      "t1": 15.326
+     },
+     {
+      "w": "line",
+      "t0": 15.326,
+      "t1": 15.589
+     },
+     {
+      "w": "made",
+      "t0": 15.589,
+      "t1": 15.852
+     }
+    ]
+   },
+   {
+    "t0": 15.852,
+    "t1": 16.34,
+    "words": [
+     {
+      "w": "this.",
+      "t0": 15.852,
+      "t1": 16.29
+     }
+    ]
+   },
+   {
+    "t0": 16.29,
+    "t1": 17.392,
+    "words": [
+     {
+      "w": "What",
+      "t0": 16.29,
+      "t1": 16.553
+     },
+     {
+      "w": "would",
+      "t0": 16.553,
+      "t1": 16.86
+     },
+     {
+      "w": "you",
+      "t0": 16.86,
+      "t1": 17.079
+     },
+     {
+      "w": "x-ray",
+      "t0": 17.079,
+      "t1": 17.342
+     }
+    ]
+   },
+   {
+    "t0": 17.342,
+    "t1": 17.874000000000002,
+    "words": [
+     {
+      "w": "first?",
+      "t0": 17.342,
+      "t1": 17.824
+     }
+    ]
+   }
+  ]
+ }
+}

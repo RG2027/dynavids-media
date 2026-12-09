@@ -1,0 +1,785 @@
+{
+ "ig": {
+  "series": "Made with Dynavids",
+  "lang": "en-us",
+  "speed": 1.1,
+  "cover": 0.5,
+  "pad": 0.25,
+  "real_footage_required": true,
+  "hook_frame0": true,
+  "id": "d1s3",
+  "date": "2026-12-10",
+  "slot": "S3",
+  "voice": "am_michael",
+  "topic": "5 topics, 5 real Dynavids videos: comment the 6th",
+  "pillar": "F3 comment engine",
+  "qc": {
+   "length": [
+    14,
+    30
+   ]
+  },
+  "experiment": {
+   "variable": "CTA",
+   "variant": "comment-a-topic launch after 5 real outputs",
+   "hypothesis": "Concrete request CTA lifts comments vs prior posts (avg <1)"
+  },
+  "scenes": [
+   {
+    "type": "clip",
+    "kick": "Real Dynavids video 1/5 \u00b7 Maps",
+    "head": "Type a topic. *Get this.*",
+    "clip": {
+     "src": "../../inputs/verified/fastest-route.mp4",
+     "start": 26.3,
+     "dur": 3.2
+    },
+    "say": "Type a topic. Get a video like this.",
+    "nocap": true,
+    "min": 3.2,
+    "t0": 0.0,
+    "t1": 3.2
+   },
+   {
+    "type": "clip",
+    "kick": "2/5 \u00b7 Realistic 3D",
+    "head": "Phone *chargers*",
+    "clip": {
+     "src": "../../inputs/verified/charger_1080x1920.mp4",
+     "start": 4.0,
+     "dur": 2.6
+    },
+    "say": "Chargers.",
+    "nocap": true,
+    "min": 2.6,
+    "t0": 3.2,
+    "t1": 5.8
+   },
+   {
+    "type": "clip",
+    "kick": "3/5 \u00b7 History",
+    "head": "The rise of *Rome*",
+    "clip": {
+     "src": "../../inputs/verified/r3d-story.mp4",
+     "start": 1.0,
+     "dur": 2.6
+    },
+    "say": "Rome.",
+    "nocap": true,
+    "min": 2.6,
+    "t0": 5.8,
+    "t1": 8.4
+   },
+   {
+    "type": "clip",
+    "kick": "4/5 \u00b7 Tech",
+    "head": "Inside a *web backend*",
+    "clip": {
+     "src": "../../inputs/verified/r3d-architecture.mp4",
+     "start": 1.0,
+     "dur": 2.6
+    },
+    "say": "Backends.",
+    "nocap": true,
+    "min": 2.6,
+    "t0": 8.4,
+    "t1": 11.0
+   },
+   {
+    "type": "clip",
+    "kick": "5/5 \u00b7 Finance",
+    "head": "Options, *explained*",
+    "clip": {
+     "src": "../../inputs/verified/r3d-finance.mp4",
+     "start": 1.0,
+     "dur": 2.6
+    },
+    "say": "Options.",
+    "nocap": true,
+    "min": 2.6,
+    "t0": 11.0,
+    "t1": 13.6
+   },
+   {
+    "type": "kinetic",
+    "lines": [
+     "Your topic",
+     "next?"
+    ],
+    "kick": "Comment below",
+    "head": "Comment *any topic*",
+    "say": "Comment any topic, and send this to your most curious friend.",
+    "min": 3.0,
+    "t0": 13.6,
+    "t1": 17.361
+   },
+   {
+    "type": "outro",
+    "head": "",
+    "url": "dynavids.com",
+    "cta": "Type a topic. Get the video.",
+    "tag": "150 free credits to start",
+    "say": "All five are real Dynavids videos. Make yours free.",
+    "min": 2.4,
+    "t0": 17.361,
+    "t1": 21.3
+   }
+  ],
+  "duration": 21.3,
+  "captions": [
+   {
+    "t0": 13.7,
+    "t1": 15.045,
+    "words": [
+     {
+      "w": "Comment",
+      "t0": 13.7,
+      "t1": 14.089
+     },
+     {
+      "w": "any",
+      "t0": 14.089,
+      "t1": 14.304
+     },
+     {
+      "w": "topic,",
+      "t0": 14.304,
+      "t1": 14.779
+     },
+     {
+      "w": "and",
+      "t0": 14.779,
+      "t1": 14.995
+     }
+    ]
+   },
+   {
+    "t0": 14.995,
+    "t1": 16.254,
+    "words": [
+     {
+      "w": "send",
+      "t0": 14.995,
+      "t1": 15.254
+     },
+     {
+      "w": "this",
+      "t0": 15.254,
+      "t1": 15.513
+     },
+     {
+      "w": "to",
+      "t0": 15.513,
+      "t1": 15.686
+     },
+     {
+      "w": "your",
+      "t0": 15.686,
+      "t1": 15.945
+     },
+     {
+      "w": "most",
+      "t0": 15.945,
+      "t1": 16.204
+     }
+    ]
+   },
+   {
+    "t0": 16.204,
+    "t1": 17.161,
+    "words": [
+     {
+      "w": "curious",
+      "t0": 16.204,
+      "t1": 16.593
+     },
+     {
+      "w": "friend.",
+      "t0": 16.593,
+      "t1": 17.111
+     }
+    ]
+   },
+   {
+    "t0": 17.461,
+    "t1": 18.689,
+    "words": [
+     {
+      "w": "All",
+      "t0": 17.461,
+      "t1": 17.729
+     },
+     {
+      "w": "five",
+      "t0": 17.729,
+      "t1": 18.05
+     },
+     {
+      "w": "are",
+      "t0": 18.05,
+      "t1": 18.318
+     },
+     {
+      "w": "real",
+      "t0": 18.318,
+      "t1": 18.639
+     }
+    ]
+   },
+   {
+    "t0": 18.639,
+    "t1": 19.868000000000002,
+    "words": [
+     {
+      "w": "Dynavids",
+      "t0": 18.639,
+      "t1": 19.175
+     },
+     {
+      "w": "videos.",
+      "t0": 19.175,
+      "t1": 19.818
+     }
+    ]
+   },
+   {
+    "t0": 19.818,
+    "t1": 21.1,
+    "words": [
+     {
+      "w": "Make",
+      "t0": 19.818,
+      "t1": 20.139
+     },
+     {
+      "w": "yours",
+      "t0": 20.139,
+      "t1": 20.514
+     },
+     {
+      "w": "free.",
+      "t0": 20.514,
+      "t1": 21.05
+     }
+    ]
+   }
+  ]
+ },
+ "yt": {
+  "series": "Made with Dynavids",
+  "lang": "en-us",
+  "speed": 1.1,
+  "cover": 0.5,
+  "pad": 0.25,
+  "real_footage_required": true,
+  "hook_frame0": true,
+  "id": "d1s3",
+  "date": "2026-12-10",
+  "slot": "S3",
+  "voice": "am_michael",
+  "topic": "5 topics, 5 real Dynavids videos: comment the 6th",
+  "pillar": "F3 comment engine",
+  "qc": {
+   "length": [
+    14,
+    30
+   ]
+  },
+  "experiment": {
+   "variable": "CTA",
+   "variant": "comment-a-topic launch after 5 real outputs",
+   "hypothesis": "Concrete request CTA lifts comments vs prior posts (avg <1)"
+  },
+  "scenes": [
+   {
+    "type": "clip",
+    "kick": "Real Dynavids video 1/5 \u00b7 Maps",
+    "head": "Type a topic. *Get this.*",
+    "clip": {
+     "src": "../../inputs/verified/fastest-route.mp4",
+     "start": 26.3,
+     "dur": 3.2
+    },
+    "say": "Type a topic. Get a video like this.",
+    "nocap": true,
+    "min": 3.2,
+    "t0": 0.0,
+    "t1": 3.2
+   },
+   {
+    "type": "clip",
+    "kick": "2/5 \u00b7 Realistic 3D",
+    "head": "Phone *chargers*",
+    "clip": {
+     "src": "../../inputs/verified/charger_1080x1920.mp4",
+     "start": 4.0,
+     "dur": 2.6
+    },
+    "say": "Chargers.",
+    "nocap": true,
+    "min": 2.6,
+    "t0": 3.2,
+    "t1": 5.8
+   },
+   {
+    "type": "clip",
+    "kick": "3/5 \u00b7 History",
+    "head": "The rise of *Rome*",
+    "clip": {
+     "src": "../../inputs/verified/r3d-story.mp4",
+     "start": 1.0,
+     "dur": 2.6
+    },
+    "say": "Rome.",
+    "nocap": true,
+    "min": 2.6,
+    "t0": 5.8,
+    "t1": 8.4
+   },
+   {
+    "type": "clip",
+    "kick": "4/5 \u00b7 Tech",
+    "head": "Inside a *web backend*",
+    "clip": {
+     "src": "../../inputs/verified/r3d-architecture.mp4",
+     "start": 1.0,
+     "dur": 2.6
+    },
+    "say": "Backends.",
+    "nocap": true,
+    "min": 2.6,
+    "t0": 8.4,
+    "t1": 11.0
+   },
+   {
+    "type": "clip",
+    "kick": "5/5 \u00b7 Finance",
+    "head": "Options, *explained*",
+    "clip": {
+     "src": "../../inputs/verified/r3d-finance.mp4",
+     "start": 1.0,
+     "dur": 2.6
+    },
+    "say": "Options.",
+    "nocap": true,
+    "min": 2.6,
+    "t0": 11.0,
+    "t1": 13.6
+   },
+   {
+    "type": "kinetic",
+    "lines": [
+     "Your topic",
+     "next?"
+    ],
+    "kick": "Comment below",
+    "head": "Comment *any topic*",
+    "say": "Comment any topic, and subscribe to see it made.",
+    "min": 3.0,
+    "t0": 13.6,
+    "t1": 16.834
+   },
+   {
+    "type": "outro",
+    "head": "",
+    "url": "dynavids.com",
+    "cta": "Type a topic. Get the video.",
+    "tag": "150 free credits to start",
+    "say": "All five are real Dynavids videos. Make yours free.",
+    "min": 2.4,
+    "t0": 16.834,
+    "t1": 20.774
+   }
+  ],
+  "duration": 20.774,
+  "captions": [
+   {
+    "t0": 13.7,
+    "t1": 15.102,
+    "words": [
+     {
+      "w": "Comment",
+      "t0": 13.7,
+      "t1": 14.106
+     },
+     {
+      "w": "any",
+      "t0": 14.106,
+      "t1": 14.331
+     },
+     {
+      "w": "topic,",
+      "t0": 14.331,
+      "t1": 14.827
+     },
+     {
+      "w": "and",
+      "t0": 14.827,
+      "t1": 15.052
+     }
+    ]
+   },
+   {
+    "t0": 15.052,
+    "t1": 16.184,
+    "words": [
+     {
+      "w": "subscribe",
+      "t0": 15.052,
+      "t1": 15.548
+     },
+     {
+      "w": "to",
+      "t0": 15.548,
+      "t1": 15.728
+     },
+     {
+      "w": "see",
+      "t0": 15.728,
+      "t1": 15.953
+     },
+     {
+      "w": "it",
+      "t0": 15.953,
+      "t1": 16.134
+     }
+    ]
+   },
+   {
+    "t0": 16.134,
+    "t1": 16.634,
+    "words": [
+     {
+      "w": "made.",
+      "t0": 16.134,
+      "t1": 16.584
+     }
+    ]
+   },
+   {
+    "t0": 16.934,
+    "t1": 18.163,
+    "words": [
+     {
+      "w": "All",
+      "t0": 16.934,
+      "t1": 17.202
+     },
+     {
+      "w": "five",
+      "t0": 17.202,
+      "t1": 17.523
+     },
+     {
+      "w": "are",
+      "t0": 17.523,
+      "t1": 17.791
+     },
+     {
+      "w": "real",
+      "t0": 17.791,
+      "t1": 18.113
+     }
+    ]
+   },
+   {
+    "t0": 18.113,
+    "t1": 19.341,
+    "words": [
+     {
+      "w": "Dynavids",
+      "t0": 18.113,
+      "t1": 18.648
+     },
+     {
+      "w": "videos.",
+      "t0": 18.648,
+      "t1": 19.291
+     }
+    ]
+   },
+   {
+    "t0": 19.291,
+    "t1": 20.574,
+    "words": [
+     {
+      "w": "Make",
+      "t0": 19.291,
+      "t1": 19.613
+     },
+     {
+      "w": "yours",
+      "t0": 19.613,
+      "t1": 19.988
+     },
+     {
+      "w": "free.",
+      "t0": 19.988,
+      "t1": 20.524
+     }
+    ]
+   }
+  ]
+ },
+ "li": {
+  "series": "Made with Dynavids",
+  "lang": "en-us",
+  "speed": 1.1,
+  "cover": 0.5,
+  "pad": 0.25,
+  "real_footage_required": true,
+  "hook_frame0": true,
+  "id": "d1s3",
+  "date": "2026-12-10",
+  "slot": "S3",
+  "voice": "am_michael",
+  "topic": "5 topics, 5 real Dynavids videos: comment the 6th",
+  "pillar": "F3 comment engine",
+  "qc": {
+   "length": [
+    14,
+    30
+   ]
+  },
+  "experiment": {
+   "variable": "CTA",
+   "variant": "comment-a-topic launch after 5 real outputs",
+   "hypothesis": "Concrete request CTA lifts comments vs prior posts (avg <1)"
+  },
+  "scenes": [
+   {
+    "type": "clip",
+    "kick": "Real Dynavids video 1/5 \u00b7 Maps",
+    "head": "Type a topic. *Get this.*",
+    "clip": {
+     "src": "../../inputs/verified/fastest-route.mp4",
+     "start": 26.3,
+     "dur": 3.2
+    },
+    "say": "Type a topic. Get a video like this.",
+    "nocap": true,
+    "min": 3.2,
+    "t0": 0.0,
+    "t1": 3.2
+   },
+   {
+    "type": "clip",
+    "kick": "2/5 \u00b7 Realistic 3D",
+    "head": "Phone *chargers*",
+    "clip": {
+     "src": "../../inputs/verified/charger_1080x1920.mp4",
+     "start": 4.0,
+     "dur": 2.6
+    },
+    "say": "Chargers.",
+    "nocap": true,
+    "min": 2.6,
+    "t0": 3.2,
+    "t1": 5.8
+   },
+   {
+    "type": "clip",
+    "kick": "3/5 \u00b7 History",
+    "head": "The rise of *Rome*",
+    "clip": {
+     "src": "../../inputs/verified/r3d-story.mp4",
+     "start": 1.0,
+     "dur": 2.6
+    },
+    "say": "Rome.",
+    "nocap": true,
+    "min": 2.6,
+    "t0": 5.8,
+    "t1": 8.4
+   },
+   {
+    "type": "clip",
+    "kick": "4/5 \u00b7 Tech",
+    "head": "Inside a *web backend*",
+    "clip": {
+     "src": "../../inputs/verified/r3d-architecture.mp4",
+     "start": 1.0,
+     "dur": 2.6
+    },
+    "say": "Backends.",
+    "nocap": true,
+    "min": 2.6,
+    "t0": 8.4,
+    "t1": 11.0
+   },
+   {
+    "type": "clip",
+    "kick": "5/5 \u00b7 Finance",
+    "head": "Options, *explained*",
+    "clip": {
+     "src": "../../inputs/verified/r3d-finance.mp4",
+     "start": 1.0,
+     "dur": 2.6
+    },
+    "say": "Options.",
+    "nocap": true,
+    "min": 2.6,
+    "t0": 11.0,
+    "t1": 13.6
+   },
+   {
+    "type": "kinetic",
+    "lines": [
+     "Your topic",
+     "next?"
+    ],
+    "kick": "Comment below",
+    "head": "Comment *any topic*",
+    "say": "Comment any topic. The best ones get made this week.",
+    "min": 3.0,
+    "t0": 13.6,
+    "t1": 17.166
+   },
+   {
+    "type": "outro",
+    "head": "",
+    "url": "dynavids.com",
+    "cta": "Type a topic. Get the video.",
+    "tag": "150 free credits to start",
+    "say": "All five are real Dynavids videos. Make yours free.",
+    "min": 2.4,
+    "t0": 17.166,
+    "t1": 21.105
+   }
+  ],
+  "duration": 21.105,
+  "captions": [
+   {
+    "t0": 13.7,
+    "t1": 14.915000000000001,
+    "words": [
+     {
+      "w": "Comment",
+      "t0": 13.7,
+      "t1": 14.119
+     },
+     {
+      "w": "any",
+      "t0": 14.119,
+      "t1": 14.352
+     },
+     {
+      "w": "topic.",
+      "t0": 14.352,
+      "t1": 14.865
+     }
+    ]
+   },
+   {
+    "t0": 14.865,
+    "t1": 16.220000000000002,
+    "words": [
+     {
+      "w": "The",
+      "t0": 14.865,
+      "t1": 15.098
+     },
+     {
+      "w": "best",
+      "t0": 15.098,
+      "t1": 15.378
+     },
+     {
+      "w": "ones",
+      "t0": 15.378,
+      "t1": 15.657
+     },
+     {
+      "w": "get",
+      "t0": 15.657,
+      "t1": 15.89
+     },
+     {
+      "w": "made",
+      "t0": 15.89,
+      "t1": 16.17
+     }
+    ]
+   },
+   {
+    "t0": 16.17,
+    "t1": 16.966,
+    "words": [
+     {
+      "w": "this",
+      "t0": 16.17,
+      "t1": 16.45
+     },
+     {
+      "w": "week.",
+      "t0": 16.45,
+      "t1": 16.916
+     }
+    ]
+   },
+   {
+    "t0": 17.266,
+    "t1": 18.494,
+    "words": [
+     {
+      "w": "All",
+      "t0": 17.266,
+      "t1": 17.534
+     },
+     {
+      "w": "five",
+      "t0": 17.534,
+      "t1": 17.855
+     },
+     {
+      "w": "are",
+      "t0": 17.855,
+      "t1": 18.123
+     },
+     {
+      "w": "real",
+      "t0": 18.123,
+      "t1": 18.444
+     }
+    ]
+   },
+   {
+    "t0": 18.444,
+    "t1": 19.673000000000002,
+    "words": [
+     {
+      "w": "Dynavids",
+      "t0": 18.444,
+      "t1": 18.98
+     },
+     {
+      "w": "videos.",
+      "t0": 18.98,
+      "t1": 19.623
+     }
+    ]
+   },
+   {
+    "t0": 19.623,
+    "t1": 20.905,
+    "words": [
+     {
+      "w": "Make",
+      "t0": 19.623,
+      "t1": 19.944
+     },
+     {
+      "w": "yours",
+      "t0": 19.944,
+      "t1": 20.319
+     },
+     {
+      "w": "free.",
+      "t0": 20.319,
+      "t1": 20.855
+     }
+    ]
+   }
+  ]
+ }
+}
