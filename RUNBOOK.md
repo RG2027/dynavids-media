@@ -1,3 +1,5 @@
+> **10–16 Dec 2026: follow `RUNBOOK-SPRINT7.md`.** The 11:00/19:00 slots and 09:20/17:20 runs below no longer apply.
+
 # Daily runbook — Dynavids 30-day campaign
 
 Source of truth for every scheduled run. The campaign brief is `CAMPAIGN.md`, the content strategy `STRATEGY.md` (both Rahul's own words) and the growth playbook `GROWTH.md`; this file is how they are carried out. When GROWTH.md and this file disagree on content, GROWTH.md wins.

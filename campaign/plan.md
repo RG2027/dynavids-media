@@ -1,3 +1,5 @@
+> **Superseded for 10–16 Dec 2026 by `campaign/sprint7/PLAN.md`** (Dynavids-only content, 11:00/16:00/20:00 IST). Generic AI-lesson topics below are retired.
+
 # 30-day plan — 2 posts a day (AM 11:00, PM 19:00), 60 unique topics (tentative — each run may swap a topic after research; never repeat one)
 
 Rules: no two neighbouring days share a pillar or a template set; at least 1 in 3 videos shows a Dynavids product (Video Animation Studio, Reels Studio, Story Studio, automation) with a real demo or real output; about 1 in 3 is Hindi or Hinglish; a new feature found in the repos jumps the queue.

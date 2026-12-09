@@ -1,0 +1,128 @@
+01|Research
+02|Story & script
+03|Voice & visuals
+04|Preview & render
+modern_dark|Modern Dark
+motion_graphics|Motion Graphics
+minimal|Minimal
+corporate|Corporate
+infographic|Infographic
+swiss|Swiss Design
+dashboard|Data Dashboard
+whiteboard|Whiteboard
+chalkboard|Chalkboard
+paper_cutout|Paper Cut-out
+watercolor|Watercolor Storybook
+animation_2d|2D Animation
+cartoon|Cartoon
+anime|Anime
+pixel_art|Pixel Art
+isometric|Isometric
+three_d|Realistic 3D
+clay|Clay 3D
+blueprint|Blueprint
+scifi_hud|Sci-Fi HUD
+glassmorphism|Glassmorphism
+retro_crt|Retro Terminal
+kinetic_typography|Kinetic Typography
+neon_cyber|Neon Cyberpunk
+comic_halftone|Comic Halftone
+cinematic|Cinematic
+news_broadcast|News Broadcast
+archive_lighttable|Archive Light Table
+briefing_board|Engineering Briefing Board
+dark_documentary|Radar Sweep Documentary
+lidar_survey|LiDAR Survey
+microscope|Under the Microscope
+satellite_briefing|Satellite Briefing
+security_xray|Security X-ray
+thermal_camera|Thermal Camera
+visual_investigation|Visual Investigation
+ascii_crt|CRT ASCII Terminal
+backrooms|Liminal Found Footage
+double_exposure|Double Exposure
+scratch_film|Scratch Film
+silent_film|1920s Silent Film
+engraving|Copperplate Engraving
+halftone_dossier|Halftone Dossier
+pop_art|Pop Art
+printed_long_take|Scratchboard Long Take
+risograph|Risograph Print
+silkscreen_poster|Silkscreen Travel Poster
+vintage_collage|Vintage Engraving Collage
+woodcut|Woodcut Print
+colored_pencil|Colored-Pencil Science
+crayon_book|Crayon Picture Book
+impasto|Impasto Oil Painting
+urban_sketch|Urban Sketch · Pen & Wash
+gilded_illumination|Gilded Illumination
+ink_wash|Chinese Ink Wash
+paper_lantern|Paper-cut Lightbox
+papercut_red|Red Paper-cut
+shadow_puppet|Shadow Puppetry
+stained_glass|Stained Glass
+ukiyoe|Ukiyo-e
+assembly_line_diagram|Assembly-Line Diagram
+hardcore_info|Line-Art Cutaway
+instruction_manual|Instruction Manual Art
+iso_infographic|Isometric Infographic
+pen_plotter|Pen Plotter
+precise_mechanism|Color-Coded Mechanism
+teardown|Exploded Teardown
+ipad_sketch|Tablet Sketch Explainer
+marker_paper|Marker on Paper
+one_line|One-line Drawing
+sketchnote|Sketchnote
+stick_explainer|Stick-figure Explainer
+cel_anime_80s|80s Cel Anime
+comic_history|Comic History Cartoon
+midcentury_toon|Mid-century Cartoon
+rubber_hose|1930s Rubber Hose
+scifi_toon|Sci-Fi Sitcom Toon
+game_show|Rhythm Game Show
+hd_2d|2.5D Pixel Art
+microgame|Microgame Frenzy
+pixel_rpg|16-bit Pixel RPG
+brick_toy|Brick Toy
+crayon_world|Crayon World 3D
+data_physical|Data Physicalization
+glass_product|Glass Product Render
+isometric_picture_book|Isometric People Scene
+lowpoly_island|Low-poly Island
+memphis_diorama|Memphis Diorama
+paper_popup|Paper Pop-up Book
+tilt_shift|Tilt-Shift Miniature
+white_model|Projection-Mapped Model
+circuit_board|Circuit Board
+firefly_pointillism|Firefly Pointillism
+flow_field|Flow-field Wind Lines
+neon_tubes|Neon Tubes
+oscilloscope_math|Oscilloscope Math
+art_deco|Art Deco
+bauhaus_shapes|Bauhaus Shapes
+flat_space_explainer|Scale Zoom Explainer
+pictogram_motion|Pictogram Motion
+silhouette_rhythm|Silhouette Rhythm
+spy_titles|60s Spy Title Sequence
+text_flash_cuts|Text Flash Cuts
+dark_keynote|Dark Tech Keynote
+desktop_flythrough|Tabletop App Flythrough
+living_screencast|Mascot Screencast
+one_bit_dither|1-bit Dither
+spreadsheet|Spreadsheet Film
+dataviz|Data Storytelling
+map_explainer|3D Map Explainer
+pip_simulation|Blob Simulation
+transit_map|Transit Map
+caption_news|Caption News
+city_symphony|City Symphony
+countdown|Live Countdown Split-screen
+kino_montage|Constructivist Montage
+newsreel|1920s Newsreel
+telestrator|Sports Telestrator
+free|Free Trial
+lite|Lite
+starter|Starter
+pro|Pro
+studio|Studio
+business|Business

@@ -3,3 +3,4 @@
 preview_*
 _*
 __pycache__/
+!inputs/**/*.mp4
