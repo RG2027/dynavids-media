@@ -34,7 +34,7 @@ All six Day 1 posts are published (Buffer status sent, public URLs in `campaign/
 - No web research was done this slot (time spent on the new template); topic follows `campaign/plan.md`.
 
 ## Problems
-1. Buffer `upload_asset` refused for all three files: "This connector requires additional permissions. The user needs to reconnect it from connector settings." Worked around by attaching the public media URL directly in `create_post` (as on Day 1); Buffer accepted all three. If Buffer stops accepting URLs, Rahul needs to reconnect the Buffer connector with media-upload permission.
+1. Buffer `upload_asset` refused for all three files: "This connector requires additional permissions. The user needs to reconnect it from connector settings." Worked around by attaching the public media URL directly in `create_post` (as on Day 1); Buffer accepted all three. Rahul reconnected the Buffer connector at ~09:40 IST; a test `upload_asset` then succeeded (status ready). Resolved.
 2. Supermetrics YouTube (YT2) returned no per-video rows for Dec 8; Buffer numbers used instead.
 3. `add_repo` tool not available in this session; all four repos were already attached and cloned (push access confirmed).
 

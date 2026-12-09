@@ -263,7 +263,7 @@
    }
   },
   "errors": [
-   "Buffer upload_asset refused for all 3 files: 'This connector requires additional permissions. The user needs to reconnect it from connector settings.' Worked around by attaching the public raw.githubusercontent.com URL directly in create_post assets (same as Day 1); Buffer accepted all three and read duration/codec.",
+   "Buffer upload_asset refused for all 3 files: 'This connector requires additional permissions. The user needs to reconnect it from connector settings.' Worked around by attaching the public raw.githubusercontent.com URL directly in create_post assets (same as Day 1); Buffer accepted all three and read duration/codec. RESOLVED ~09:40 IST: Rahul reconnected Buffer; test upload_asset returned ready.",
    "Supermetrics YT2 returned no per-video rows for Dec 8 (YouTube Analytics lag); used Buffer views for YouTube.",
    "add_repo tool not present in this session; all four repos were already attached and cloned, push access confirmed."
   ],
