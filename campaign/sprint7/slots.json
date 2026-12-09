@@ -1,6 +1,6 @@
 {
  "d1s1": {
-  "status": "approved",
+  "status": "scheduled",
   "due": "2026-12-10T11:00:00+05:30",
   "channels": [
    "instagram",
@@ -9,7 +9,12 @@
   ],
   "prerendered": "media/s7-d1s1/",
   "note": "QC pass 9 Dec; silent source footage (render captions visible without matching narration)",
-  "approved": "Rahul, 2026-12-09 16:08 IST"
+  "approved": "Rahul, 2026-12-09 16:08 IST",
+  "buffer": {
+   "instagram": "6b19373c8518de05f27dd151",
+   "youtube": "6b19373cd814485e6b456fad",
+   "linkedin": "6b19373c0c15b9308666c274"
+  }
  },
  "d1s2": {
   "status": "blocked",
@@ -25,7 +30,7 @@
   ]
  },
  "d1s3": {
-  "status": "approved",
+  "status": "scheduled",
   "due": "2026-12-10T20:00:00+05:30",
   "channels": [
    "instagram",
@@ -33,7 +38,11 @@
   ],
   "prerendered": "media/s7-d1s3/",
   "note": "QC pass 9 Dec; Maps clip trimmed to avoid third-party logo and a word-break in the render",
-  "approved": "Rahul, 2026-12-09 16:08 IST"
+  "approved": "Rahul, 2026-12-09 16:08 IST",
+  "buffer": {
+   "instagram": "6b19373df3695070411c33da",
+   "youtube": "6b19373d9ed241940f4e83cd"
+  }
  },
  "d2s1": {
   "status": "needs_input",

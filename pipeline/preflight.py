@@ -10,6 +10,7 @@ slots = json.loads((ROOT / "campaign/sprint7/slots.json").read_text())
 s = slots.get(sid)
 if not s: print(f"SKIP: unknown slot {sid}"); sys.exit(2)
 st = s["status"]
+if st == "scheduled": print(f"SKIP: {sid} already scheduled in Buffer {s.get('buffer')} — verify status only"); sys.exit(2)
 if st in ("blocked", "awaiting_approval", "rejected"): print(f"SKIP: {sid} status={st} {s.get('reason','')}"); sys.exit(2)
 if st == "approved":
     d = ROOT / s["prerendered"]
