@@ -13,9 +13,33 @@ ROOT = Path(__file__).resolve().parent
 SR = 24000
 FPS = 30
 FORMATS = {"v": (1080, 1920), "s": (1080, 1080)}
+STAGE = {"v": (60, 550, 960, 853), "s": (236, 286, 608, 540)}  # must match L.stage in engine.html
 
 
-def tts(spec, out: Path, models: Path):
+def clip_path(sc, day: Path):
+    p = Path(sc["clip"]["src"])
+    return p if p.is_absolute() else (day / p).resolve()
+
+
+HERO = {"v": (180, 520, 720, 1280), "s": (330, 240, 420, 747)}  # portrait footage shown large; its own burned captions stay readable
+
+
+def clip_rect(sc, fmt, day: Path = None):
+    """Pixel box for real footage: spec clip.rect.{v|s} = [x, y, w, h]; default HERO for portrait clips, else the stage."""
+    if fmt in sc["clip"].get("rect", {}): return tuple(sc["clip"]["rect"][fmt])
+    w, h = map(int, subprocess.check_output(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=width,height",
+                                             "-of", "csv=p=0", str(clip_path(sc, day))]).decode().strip().split(","))
+    return HERO[fmt] if h > w * 1.2 else STAGE[fmt]
+
+
+def clip_audio(sc, day: Path):
+    c = sc["clip"]
+    raw = subprocess.check_output(["ffmpeg", "-v", "error", "-ss", str(c.get("start", 0)), "-t", str(c["dur"]), "-i", str(clip_path(sc, day)),
+                                   "-ac", "1", "-ar", str(SR), "-f", "f32le", "-"])
+    return np.frombuffer(raw, np.float32).copy()
+
+
+def tts(spec, out: Path, models: Path, day: Path = None):
     from kokoro_onnx import Kokoro
     k = Kokoro(str(models / "kokoro-v1.0.onnx"), str(models / "voices-v1.0.bin"))
     voice, speed = spec.get("voice", "af_heart"), spec.get("speed", 1.0)
@@ -24,16 +48,18 @@ def tts(spec, out: Path, models: Path):
     for i, sc in enumerate(spec["scenes"]):
         say = sc.get("say", "").strip()
         spoken = sc.get("speak", say)  # phonetic override for TTS only
-        if spoken:
+        if sc.get("clip") and sc["clip"].get("audio") and not spoken:
+            a = clip_audio(sc, day)  # the render's own narration plays instead of TTS
+        elif spoken:
             a, sr = k.create(spoken, voice=voice, speed=speed, lang=spec.get("lang", "en-us"))
             a = trim(np.asarray(a, dtype=np.float32), sr)
         else:
             a = np.zeros(int(SR * 1.0), np.float32)
         start = t + (lead if i == 0 else 0.1)
-        dur = max(sc.get("min", 0), (start - t) + len(a) / SR + pad)
+        dur = max(sc.get("min", 0), (start - t) + len(a) / SR + pad, sc["clip"]["dur"] if sc.get("clip") else 0)
         sc["t0"], sc["t1"] = round(t, 3), round(t + dur, 3)
         chunks.append((start, a))
-        if say:
+        if say and not sc.get("nocap"):  # nocap: the headline already shows the line, or real footage carries its own captions
             caps += captions(say, start, len(a) / SR)
         t += dur
     spec["duration"] = round(t, 3)
@@ -157,7 +183,17 @@ def frames(spec, day: Path, fmt: str, tag: str, preview=False):
                     ff.stdin.write(pg.screenshot(type="jpeg", quality=92))
                 ff.stdin.close()
                 if ff.wait() != 0: sys.exit(f"segment {tag}{i} failed")
-                tmp.rename(fin)
+                if sc.get("clip"):
+                    src = clip_path(sc, day)
+                    if not src.exists(): sys.exit(f"QC FAIL: real footage missing: {src}")
+                    x, y, bw, bh = clip_rect(sc, fmt, day); c = sc["clip"]
+                    run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(tmp), "-ss", str(c.get("start", 0)), "-i", str(src),
+                         "-filter_complex", f"[1:v]fps={FPS},scale={bw - 8}:{bh - 8}:force_original_aspect_ratio=decrease,setsar=1[c];"
+                         f"[0:v][c]overlay=x={x}+({bw}-overlay_w)/2:y={y}+({bh}-overlay_h)/2:eof_action=repeat[o]",
+                         "-map", "[o]", "-an", "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-pix_fmt", "yuv420p", str(fin)])
+                    tmp.unlink()
+                else:
+                    tmp.rename(fin)
             parts.append(fin)
         pg.evaluate(f"seek({spec.get('cover', 2.6)})")
         pg.screenshot(path=str(day / f"cover_{tag}.jpg"), type="jpeg", quality=92)
@@ -180,6 +216,29 @@ def run(cmd):
     if r.returncode: sys.exit(f"failed: {' '.join(cmd[:6])}")
 
 
+def loudness(p):
+    """Integrated loudness (LUFS) and max volume (dB) of the final file."""
+    err = subprocess.run(["ffmpeg", "-hide_banner", "-i", str(p), "-af", "ebur128,volumedetect", "-f", "null", "-"], capture_output=True, text=True).stderr
+    lufs = re.findall(r"I:\s+(-?[\d.]+) LUFS", err); mx = re.findall(r"max_volume: (-?[\d.]+) dB", err)
+    return float(lufs[-1]) if lufs else None, float(mx[-1]) if mx else None
+
+
+def qc(spec, report):
+    """Hard gate: any failure means the slot is NOT published (see RUNBOOK 'Failure handling')."""
+    errs = []
+    want = {"ig_9x16.mp4": (1080, 1920), "yt_9x16.mp4": (1080, 1920), "li_1x1.mp4": (1080, 1080)}
+    lo, hi = spec.get("qc", {}).get("length", [8, 60])
+    for name, r in report.items():
+        if (r["w"], r["h"]) != want[name]: errs.append(f"{name}: {r['w']}x{r['h']}")
+        if not r["audio"]: errs.append(f"{name}: no audio")
+        if not lo <= r["dur"] <= hi: errs.append(f"{name}: {r['dur']:.1f}s outside {lo}-{hi}s")
+        if r.get("lufs") is None or not -18 <= r["lufs"] <= -10: errs.append(f"{name}: loudness {r.get('lufs')} LUFS")
+        if r.get("max_db") is not None and r["max_db"] > -0.5: errs.append(f"{name}: clipping {r['max_db']} dB")
+    if spec.get("real_footage_required") and not any(sc.get("clip") for sc in spec["scenes"]):
+        errs.append("spec requires real Dynavids footage but has no clip scene")
+    return errs
+
+
 def probe(p):
     j = json.loads(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "stream=codec_type,width,height:format=duration", "-of", "json", str(p)]))
     v = [s for s in j["streams"] if s["codec_type"] == "video"][0]
@@ -197,7 +256,7 @@ def main():
     report, timelines = {}, {}
     for tag, (fmt, name) in CUTS.items():
         sp = merged(base, base.get("platforms", {}).get(tag))
-        sp = tts(sp, day / f"_voice_{tag}.wav", models)
+        sp = tts(sp, day / f"_voice_{tag}.wav", models, day)
         timelines[tag] = sp
         if preview:
             frames(sp, day, fmt, tag, preview=True); continue
@@ -212,14 +271,19 @@ def main():
         run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(silent), "-i", str(day / f"_audio_{tag}.m4a"), "-map", "0:v", "-map", "1:a",
              "-c:v", "copy", "-c:a", "copy", "-shortest", "-movflags", "+faststart", str(out)])
         report[name] = probe(out)
+        report[name]["lufs"], report[name]["max_db"] = loudness(out)
     (day / "timeline.json").write_text(json.dumps(timelines, indent=1))
     import shutil
     for f in day.glob("_*"):
         shutil.rmtree(f) if f.is_dir() else f.unlink()
     if preview:
         print("previews written", {k: v["duration"] for k, v in timelines.items()}); return
+    errs = qc(base, report)
+    report["qc"] = {"pass": not errs, "errors": errs}
     (day / "render_report.json").write_text(json.dumps(report, indent=1))
     print(json.dumps(report))
+    if errs:
+        sys.exit("QC FAIL: " + "; ".join(errs))
 
 
 if __name__ == "__main__":

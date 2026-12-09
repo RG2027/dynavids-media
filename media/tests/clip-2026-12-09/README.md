@@ -1,0 +1,1 @@
+Pipeline test (2026-12-09): real-footage `clip` scenes. Footage: Dynavids Realistic 3D render `cinema3d_demo_charger.mp4` (same video as dynavids.com/media/showcase/realistic-3d-charger.mp4). Not a campaign post. Input clip is not committed.

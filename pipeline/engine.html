@@ -142,6 +142,7 @@ T.kinetic=(lt,d,sc)=>{
   s+=`<g ${mv(a,50)}>${tx(450,120+i*g+g*.5,x,hot?(sc.big||96):(sc.size||80),hot?C.lime:C.ink,800,'middle','Bric')}</g>`});
  return s;
 };
+T.clip=(lt,d,sc)=>''; // real Dynavids footage is composited by render.py (clip_rect); the stage stays empty
 T.code=(lt,d,sc)=>{
  const ls=sc.code||[];let s=`<g opacity="${ap(lt,0)}">${box(20,30,860,740,24,'#0d1210',C.line,3)}<circle cx="64" cy="72" r="10" fill="#ff6b5b"/><circle cx="96" cy="72" r="10" fill="#f2c94c"/><circle cx="128" cy="72" r="10" fill="${C.lime}"/>${tx(860,80,sc.file||'main.py',22,C.faint,500,'end','GMono')}`;
  let total=ls.join('').length,typed=Math.floor(cl((lt-.3)/(d*.75-.3))*total),c=0;

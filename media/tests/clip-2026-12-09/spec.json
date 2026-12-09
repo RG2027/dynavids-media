@@ -1,0 +1,71 @@
+{
+ "day": 0,
+ "slot": "test",
+ "series": "Made with Dynavids",
+ "lang": "en-us",
+ "voice": "bf_emma",
+ "speed": 1.08,
+ "cover": 0.5,
+ "pad": 0.25,
+ "topic": "X-ray your phone charger (Realistic 3D)",
+ "pillar": "F6 satisfying",
+ "real_footage_required": true,
+ "qc": {
+  "length": [
+   12,
+   30
+  ]
+ },
+ "scenes": [
+  {
+   "type": "clip",
+   "kick": "Made with Dynavids \u00b7 real output",
+   "head": "What's *inside* your charger?",
+   "clip": {
+    "src": "inputs/charger.mp4",
+    "start": 1.2,
+    "dur": 6.3
+   },
+   "say": "What's inside your phone charger?",
+   "min": 6.3,
+   "nocap": true
+  },
+  {
+   "type": "clip",
+   "kick": "Realistic 3D",
+   "head": "X-ray view. *Zero editing.*",
+   "clip": {
+    "src": "inputs/charger.mp4",
+    "start": 7.5,
+    "dur": 8.4
+   },
+   "say": "",
+   "min": 8.4
+  },
+  {
+   "type": "outro",
+   "head": "",
+   "url": "dynavids.com",
+   "cta": "Type a topic. Get the video.",
+   "tag": "150 free credits to start",
+   "say": "One typed line made this. Your first video is free.",
+   "min": 2.2
+  }
+ ],
+ "platforms": {
+  "yt": {
+   "scenes": {
+    "2": {
+     "say": "One typed line made this. Subscribe, then make yours free."
+    }
+   }
+  },
+  "li": {
+   "scenes": {
+    "2": {
+     "say": "One typed line made this. What would you x-ray first?"
+    }
+   }
+  }
+ }
+}
