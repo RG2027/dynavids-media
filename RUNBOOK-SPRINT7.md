@@ -7,6 +7,7 @@ Plan: `campaign/sprint7/PLAN.md` (content, copy, QC, failure rules). Everything 
 - Run 12:52 → **S2**, publish **16:00:00+05:30** (IG, YT, LI)
 - Run 16:52 → **S3**, publish **20:00:00+05:30** (IG, YT only)
 - Day: 10 Dec = D1 … 16 Dec = D7. Slot ID = `d<day>s<slot>` (e.g. d2s1). Folder `days/s7-<ID>/`, inputs `inputs/<ID>/` (or `inputs/verified/`).
+- Before 10 Dec: do nothing and say so.
 - On 17 Dec the 07:52 run writes `reports/sprint7.md`, then disables this task. Any later run: disable only.
 
 ## Steps
