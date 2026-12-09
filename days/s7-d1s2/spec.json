@@ -1,0 +1,951 @@
+{
+ "series": "Made with Dynavids",
+ "lang": "en-us",
+ "speed": 1.12,
+ "cover": 0.5,
+ "pad": 0.12,
+ "real_footage_required": true,
+ "hook_frame0": true,
+ "id": "d1s2",
+ "date": "2026-12-10",
+ "slot": "S2",
+ "voice": "af_heart",
+ "topic": "Pick a number: 12 of the 118 Dynavids styles",
+ "pillar": "F2 game",
+ "qc": {
+  "length": [
+   14,
+   30
+  ]
+ },
+ "experiment": {
+  "variable": "hook",
+  "variant": "participation game on frame 0 with real style-picker previews",
+  "hypothesis": "Number-pick game lifts comments and rewatches"
+ },
+ "scenes": [
+  {
+   "type": "grid",
+   "tiles": [
+    {
+     "src": "../../inputs/verified/styles/ink_wash.webp",
+     "name": "Chinese Ink Wash"
+    },
+    {
+     "src": "../../inputs/verified/styles/ukiyoe.webp",
+     "name": "Ukiyo-e"
+    },
+    {
+     "src": "../../inputs/verified/styles/newsreel.webp",
+     "name": "1920s Newsreel"
+    },
+    {
+     "src": "../../inputs/verified/styles/neon_tubes.webp",
+     "name": "Neon Tubes"
+    },
+    {
+     "src": "../../inputs/verified/styles/thermal_camera.webp",
+     "name": "Thermal Camera"
+    },
+    {
+     "src": "../../inputs/verified/styles/transit_map.webp",
+     "name": "Transit Map"
+    },
+    {
+     "src": "../../inputs/verified/styles/stained_glass.webp",
+     "name": "Stained Glass"
+    },
+    {
+     "src": "../../inputs/verified/styles/woodcut.webp",
+     "name": "Woodcut Print"
+    },
+    {
+     "src": "../../inputs/verified/styles/risograph.webp",
+     "name": "Risograph Print"
+    },
+    {
+     "src": "../../inputs/verified/styles/pop_art.webp",
+     "name": "Pop Art"
+    },
+    {
+     "src": "../../inputs/verified/styles/cel_anime_80s.webp",
+     "name": "80s Cel Anime"
+    },
+    {
+     "src": "../../inputs/verified/styles/three_d.webp",
+     "name": "Realistic 3D"
+    }
+   ],
+   "pulse": true,
+   "kick": "Real Dynavids style picker",
+   "head": "Pick a number *1–12*",
+   "say": "Pick a number. One to twelve.",
+   "nocap": true,
+   "min": 2.2,
+   "static": false
+  },
+  {
+   "type": "grid",
+   "tiles": [
+    {
+     "src": "../../inputs/verified/styles/ink_wash.webp",
+     "name": "Chinese Ink Wash"
+    },
+    {
+     "src": "../../inputs/verified/styles/ukiyoe.webp",
+     "name": "Ukiyo-e"
+    },
+    {
+     "src": "../../inputs/verified/styles/newsreel.webp",
+     "name": "1920s Newsreel"
+    },
+    {
+     "src": "../../inputs/verified/styles/neon_tubes.webp",
+     "name": "Neon Tubes"
+    },
+    {
+     "src": "../../inputs/verified/styles/thermal_camera.webp",
+     "name": "Thermal Camera"
+    },
+    {
+     "src": "../../inputs/verified/styles/transit_map.webp",
+     "name": "Transit Map"
+    },
+    {
+     "src": "../../inputs/verified/styles/stained_glass.webp",
+     "name": "Stained Glass"
+    },
+    {
+     "src": "../../inputs/verified/styles/woodcut.webp",
+     "name": "Woodcut Print"
+    },
+    {
+     "src": "../../inputs/verified/styles/risograph.webp",
+     "name": "Risograph Print"
+    },
+    {
+     "src": "../../inputs/verified/styles/pop_art.webp",
+     "name": "Pop Art"
+    },
+    {
+     "src": "../../inputs/verified/styles/cel_anime_80s.webp",
+     "name": "80s Cel Anime"
+    },
+    {
+     "src": "../../inputs/verified/styles/three_d.webp",
+     "name": "Realistic 3D"
+    }
+   ],
+   "hi": 0,
+   "static": true,
+   "kick": "1 of 12 · 118 styles in Dynavids",
+   "head": "Your video's *style*",
+   "say": "Chinese Ink Wash.",
+   "nocap": true,
+   "min": 0.85
+  },
+  {
+   "type": "grid",
+   "tiles": [
+    {
+     "src": "../../inputs/verified/styles/ink_wash.webp",
+     "name": "Chinese Ink Wash"
+    },
+    {
+     "src": "../../inputs/verified/styles/ukiyoe.webp",
+     "name": "Ukiyo-e"
+    },
+    {
+     "src": "../../inputs/verified/styles/newsreel.webp",
+     "name": "1920s Newsreel"
+    },
+    {
+     "src": "../../inputs/verified/styles/neon_tubes.webp",
+     "name": "Neon Tubes"
+    },
+    {
+     "src": "../../inputs/verified/styles/thermal_camera.webp",
+     "name": "Thermal Camera"
+    },
+    {
+     "src": "../../inputs/verified/styles/transit_map.webp",
+     "name": "Transit Map"
+    },
+    {
+     "src": "../../inputs/verified/styles/stained_glass.webp",
+     "name": "Stained Glass"
+    },
+    {
+     "src": "../../inputs/verified/styles/woodcut.webp",
+     "name": "Woodcut Print"
+    },
+    {
+     "src": "../../inputs/verified/styles/risograph.webp",
+     "name": "Risograph Print"
+    },
+    {
+     "src": "../../inputs/verified/styles/pop_art.webp",
+     "name": "Pop Art"
+    },
+    {
+     "src": "../../inputs/verified/styles/cel_anime_80s.webp",
+     "name": "80s Cel Anime"
+    },
+    {
+     "src": "../../inputs/verified/styles/three_d.webp",
+     "name": "Realistic 3D"
+    }
+   ],
+   "hi": 1,
+   "static": true,
+   "kick": "2 of 12 · 118 styles in Dynavids",
+   "head": "Your video's *style*",
+   "say": "Ukiyo-e.",
+   "nocap": true,
+   "min": 0.85
+  },
+  {
+   "type": "grid",
+   "tiles": [
+    {
+     "src": "../../inputs/verified/styles/ink_wash.webp",
+     "name": "Chinese Ink Wash"
+    },
+    {
+     "src": "../../inputs/verified/styles/ukiyoe.webp",
+     "name": "Ukiyo-e"
+    },
+    {
+     "src": "../../inputs/verified/styles/newsreel.webp",
+     "name": "1920s Newsreel"
+    },
+    {
+     "src": "../../inputs/verified/styles/neon_tubes.webp",
+     "name": "Neon Tubes"
+    },
+    {
+     "src": "../../inputs/verified/styles/thermal_camera.webp",
+     "name": "Thermal Camera"
+    },
+    {
+     "src": "../../inputs/verified/styles/transit_map.webp",
+     "name": "Transit Map"
+    },
+    {
+     "src": "../../inputs/verified/styles/stained_glass.webp",
+     "name": "Stained Glass"
+    },
+    {
+     "src": "../../inputs/verified/styles/woodcut.webp",
+     "name": "Woodcut Print"
+    },
+    {
+     "src": "../../inputs/verified/styles/risograph.webp",
+     "name": "Risograph Print"
+    },
+    {
+     "src": "../../inputs/verified/styles/pop_art.webp",
+     "name": "Pop Art"
+    },
+    {
+     "src": "../../inputs/verified/styles/cel_anime_80s.webp",
+     "name": "80s Cel Anime"
+    },
+    {
+     "src": "../../inputs/verified/styles/three_d.webp",
+     "name": "Realistic 3D"
+    }
+   ],
+   "hi": 2,
+   "static": true,
+   "kick": "3 of 12 · 118 styles in Dynavids",
+   "head": "Your video's *style*",
+   "say": "1920s Newsreel.",
+   "nocap": true,
+   "min": 0.85
+  },
+  {
+   "type": "grid",
+   "tiles": [
+    {
+     "src": "../../inputs/verified/styles/ink_wash.webp",
+     "name": "Chinese Ink Wash"
+    },
+    {
+     "src": "../../inputs/verified/styles/ukiyoe.webp",
+     "name": "Ukiyo-e"
+    },
+    {
+     "src": "../../inputs/verified/styles/newsreel.webp",
+     "name": "1920s Newsreel"
+    },
+    {
+     "src": "../../inputs/verified/styles/neon_tubes.webp",
+     "name": "Neon Tubes"
+    },
+    {
+     "src": "../../inputs/verified/styles/thermal_camera.webp",
+     "name": "Thermal Camera"
+    },
+    {
+     "src": "../../inputs/verified/styles/transit_map.webp",
+     "name": "Transit Map"
+    },
+    {
+     "src": "../../inputs/verified/styles/stained_glass.webp",
+     "name": "Stained Glass"
+    },
+    {
+     "src": "../../inputs/verified/styles/woodcut.webp",
+     "name": "Woodcut Print"
+    },
+    {
+     "src": "../../inputs/verified/styles/risograph.webp",
+     "name": "Risograph Print"
+    },
+    {
+     "src": "../../inputs/verified/styles/pop_art.webp",
+     "name": "Pop Art"
+    },
+    {
+     "src": "../../inputs/verified/styles/cel_anime_80s.webp",
+     "name": "80s Cel Anime"
+    },
+    {
+     "src": "../../inputs/verified/styles/three_d.webp",
+     "name": "Realistic 3D"
+    }
+   ],
+   "hi": 3,
+   "static": true,
+   "kick": "4 of 12 · 118 styles in Dynavids",
+   "head": "Your video's *style*",
+   "say": "Neon Tubes.",
+   "nocap": true,
+   "min": 0.85
+  },
+  {
+   "type": "grid",
+   "tiles": [
+    {
+     "src": "../../inputs/verified/styles/ink_wash.webp",
+     "name": "Chinese Ink Wash"
+    },
+    {
+     "src": "../../inputs/verified/styles/ukiyoe.webp",
+     "name": "Ukiyo-e"
+    },
+    {
+     "src": "../../inputs/verified/styles/newsreel.webp",
+     "name": "1920s Newsreel"
+    },
+    {
+     "src": "../../inputs/verified/styles/neon_tubes.webp",
+     "name": "Neon Tubes"
+    },
+    {
+     "src": "../../inputs/verified/styles/thermal_camera.webp",
+     "name": "Thermal Camera"
+    },
+    {
+     "src": "../../inputs/verified/styles/transit_map.webp",
+     "name": "Transit Map"
+    },
+    {
+     "src": "../../inputs/verified/styles/stained_glass.webp",
+     "name": "Stained Glass"
+    },
+    {
+     "src": "../../inputs/verified/styles/woodcut.webp",
+     "name": "Woodcut Print"
+    },
+    {
+     "src": "../../inputs/verified/styles/risograph.webp",
+     "name": "Risograph Print"
+    },
+    {
+     "src": "../../inputs/verified/styles/pop_art.webp",
+     "name": "Pop Art"
+    },
+    {
+     "src": "../../inputs/verified/styles/cel_anime_80s.webp",
+     "name": "80s Cel Anime"
+    },
+    {
+     "src": "../../inputs/verified/styles/three_d.webp",
+     "name": "Realistic 3D"
+    }
+   ],
+   "hi": 4,
+   "static": true,
+   "kick": "5 of 12 · 118 styles in Dynavids",
+   "head": "Your video's *style*",
+   "say": "Thermal Camera.",
+   "nocap": true,
+   "min": 0.85
+  },
+  {
+   "type": "grid",
+   "tiles": [
+    {
+     "src": "../../inputs/verified/styles/ink_wash.webp",
+     "name": "Chinese Ink Wash"
+    },
+    {
+     "src": "../../inputs/verified/styles/ukiyoe.webp",
+     "name": "Ukiyo-e"
+    },
+    {
+     "src": "../../inputs/verified/styles/newsreel.webp",
+     "name": "1920s Newsreel"
+    },
+    {
+     "src": "../../inputs/verified/styles/neon_tubes.webp",
+     "name": "Neon Tubes"
+    },
+    {
+     "src": "../../inputs/verified/styles/thermal_camera.webp",
+     "name": "Thermal Camera"
+    },
+    {
+     "src": "../../inputs/verified/styles/transit_map.webp",
+     "name": "Transit Map"
+    },
+    {
+     "src": "../../inputs/verified/styles/stained_glass.webp",
+     "name": "Stained Glass"
+    },
+    {
+     "src": "../../inputs/verified/styles/woodcut.webp",
+     "name": "Woodcut Print"
+    },
+    {
+     "src": "../../inputs/verified/styles/risograph.webp",
+     "name": "Risograph Print"
+    },
+    {
+     "src": "../../inputs/verified/styles/pop_art.webp",
+     "name": "Pop Art"
+    },
+    {
+     "src": "../../inputs/verified/styles/cel_anime_80s.webp",
+     "name": "80s Cel Anime"
+    },
+    {
+     "src": "../../inputs/verified/styles/three_d.webp",
+     "name": "Realistic 3D"
+    }
+   ],
+   "hi": 5,
+   "static": true,
+   "kick": "6 of 12 · 118 styles in Dynavids",
+   "head": "Your video's *style*",
+   "say": "Transit Map.",
+   "nocap": true,
+   "min": 0.85
+  },
+  {
+   "type": "grid",
+   "tiles": [
+    {
+     "src": "../../inputs/verified/styles/ink_wash.webp",
+     "name": "Chinese Ink Wash"
+    },
+    {
+     "src": "../../inputs/verified/styles/ukiyoe.webp",
+     "name": "Ukiyo-e"
+    },
+    {
+     "src": "../../inputs/verified/styles/newsreel.webp",
+     "name": "1920s Newsreel"
+    },
+    {
+     "src": "../../inputs/verified/styles/neon_tubes.webp",
+     "name": "Neon Tubes"
+    },
+    {
+     "src": "../../inputs/verified/styles/thermal_camera.webp",
+     "name": "Thermal Camera"
+    },
+    {
+     "src": "../../inputs/verified/styles/transit_map.webp",
+     "name": "Transit Map"
+    },
+    {
+     "src": "../../inputs/verified/styles/stained_glass.webp",
+     "name": "Stained Glass"
+    },
+    {
+     "src": "../../inputs/verified/styles/woodcut.webp",
+     "name": "Woodcut Print"
+    },
+    {
+     "src": "../../inputs/verified/styles/risograph.webp",
+     "name": "Risograph Print"
+    },
+    {
+     "src": "../../inputs/verified/styles/pop_art.webp",
+     "name": "Pop Art"
+    },
+    {
+     "src": "../../inputs/verified/styles/cel_anime_80s.webp",
+     "name": "80s Cel Anime"
+    },
+    {
+     "src": "../../inputs/verified/styles/three_d.webp",
+     "name": "Realistic 3D"
+    }
+   ],
+   "hi": 6,
+   "static": true,
+   "kick": "7 of 12 · 118 styles in Dynavids",
+   "head": "Your video's *style*",
+   "say": "Stained Glass.",
+   "nocap": true,
+   "min": 0.85
+  },
+  {
+   "type": "grid",
+   "tiles": [
+    {
+     "src": "../../inputs/verified/styles/ink_wash.webp",
+     "name": "Chinese Ink Wash"
+    },
+    {
+     "src": "../../inputs/verified/styles/ukiyoe.webp",
+     "name": "Ukiyo-e"
+    },
+    {
+     "src": "../../inputs/verified/styles/newsreel.webp",
+     "name": "1920s Newsreel"
+    },
+    {
+     "src": "../../inputs/verified/styles/neon_tubes.webp",
+     "name": "Neon Tubes"
+    },
+    {
+     "src": "../../inputs/verified/styles/thermal_camera.webp",
+     "name": "Thermal Camera"
+    },
+    {
+     "src": "../../inputs/verified/styles/transit_map.webp",
+     "name": "Transit Map"
+    },
+    {
+     "src": "../../inputs/verified/styles/stained_glass.webp",
+     "name": "Stained Glass"
+    },
+    {
+     "src": "../../inputs/verified/styles/woodcut.webp",
+     "name": "Woodcut Print"
+    },
+    {
+     "src": "../../inputs/verified/styles/risograph.webp",
+     "name": "Risograph Print"
+    },
+    {
+     "src": "../../inputs/verified/styles/pop_art.webp",
+     "name": "Pop Art"
+    },
+    {
+     "src": "../../inputs/verified/styles/cel_anime_80s.webp",
+     "name": "80s Cel Anime"
+    },
+    {
+     "src": "../../inputs/verified/styles/three_d.webp",
+     "name": "Realistic 3D"
+    }
+   ],
+   "hi": 7,
+   "static": true,
+   "kick": "8 of 12 · 118 styles in Dynavids",
+   "head": "Your video's *style*",
+   "say": "Woodcut Print.",
+   "nocap": true,
+   "min": 0.85
+  },
+  {
+   "type": "grid",
+   "tiles": [
+    {
+     "src": "../../inputs/verified/styles/ink_wash.webp",
+     "name": "Chinese Ink Wash"
+    },
+    {
+     "src": "../../inputs/verified/styles/ukiyoe.webp",
+     "name": "Ukiyo-e"
+    },
+    {
+     "src": "../../inputs/verified/styles/newsreel.webp",
+     "name": "1920s Newsreel"
+    },
+    {
+     "src": "../../inputs/verified/styles/neon_tubes.webp",
+     "name": "Neon Tubes"
+    },
+    {
+     "src": "../../inputs/verified/styles/thermal_camera.webp",
+     "name": "Thermal Camera"
+    },
+    {
+     "src": "../../inputs/verified/styles/transit_map.webp",
+     "name": "Transit Map"
+    },
+    {
+     "src": "../../inputs/verified/styles/stained_glass.webp",
+     "name": "Stained Glass"
+    },
+    {
+     "src": "../../inputs/verified/styles/woodcut.webp",
+     "name": "Woodcut Print"
+    },
+    {
+     "src": "../../inputs/verified/styles/risograph.webp",
+     "name": "Risograph Print"
+    },
+    {
+     "src": "../../inputs/verified/styles/pop_art.webp",
+     "name": "Pop Art"
+    },
+    {
+     "src": "../../inputs/verified/styles/cel_anime_80s.webp",
+     "name": "80s Cel Anime"
+    },
+    {
+     "src": "../../inputs/verified/styles/three_d.webp",
+     "name": "Realistic 3D"
+    }
+   ],
+   "hi": 8,
+   "static": true,
+   "kick": "9 of 12 · 118 styles in Dynavids",
+   "head": "Your video's *style*",
+   "say": "Risograph Print.",
+   "nocap": true,
+   "min": 0.85
+  },
+  {
+   "type": "grid",
+   "tiles": [
+    {
+     "src": "../../inputs/verified/styles/ink_wash.webp",
+     "name": "Chinese Ink Wash"
+    },
+    {
+     "src": "../../inputs/verified/styles/ukiyoe.webp",
+     "name": "Ukiyo-e"
+    },
+    {
+     "src": "../../inputs/verified/styles/newsreel.webp",
+     "name": "1920s Newsreel"
+    },
+    {
+     "src": "../../inputs/verified/styles/neon_tubes.webp",
+     "name": "Neon Tubes"
+    },
+    {
+     "src": "../../inputs/verified/styles/thermal_camera.webp",
+     "name": "Thermal Camera"
+    },
+    {
+     "src": "../../inputs/verified/styles/transit_map.webp",
+     "name": "Transit Map"
+    },
+    {
+     "src": "../../inputs/verified/styles/stained_glass.webp",
+     "name": "Stained Glass"
+    },
+    {
+     "src": "../../inputs/verified/styles/woodcut.webp",
+     "name": "Woodcut Print"
+    },
+    {
+     "src": "../../inputs/verified/styles/risograph.webp",
+     "name": "Risograph Print"
+    },
+    {
+     "src": "../../inputs/verified/styles/pop_art.webp",
+     "name": "Pop Art"
+    },
+    {
+     "src": "../../inputs/verified/styles/cel_anime_80s.webp",
+     "name": "80s Cel Anime"
+    },
+    {
+     "src": "../../inputs/verified/styles/three_d.webp",
+     "name": "Realistic 3D"
+    }
+   ],
+   "hi": 9,
+   "static": true,
+   "kick": "10 of 12 · 118 styles in Dynavids",
+   "head": "Your video's *style*",
+   "say": "Pop Art.",
+   "nocap": true,
+   "min": 0.85
+  },
+  {
+   "type": "grid",
+   "tiles": [
+    {
+     "src": "../../inputs/verified/styles/ink_wash.webp",
+     "name": "Chinese Ink Wash"
+    },
+    {
+     "src": "../../inputs/verified/styles/ukiyoe.webp",
+     "name": "Ukiyo-e"
+    },
+    {
+     "src": "../../inputs/verified/styles/newsreel.webp",
+     "name": "1920s Newsreel"
+    },
+    {
+     "src": "../../inputs/verified/styles/neon_tubes.webp",
+     "name": "Neon Tubes"
+    },
+    {
+     "src": "../../inputs/verified/styles/thermal_camera.webp",
+     "name": "Thermal Camera"
+    },
+    {
+     "src": "../../inputs/verified/styles/transit_map.webp",
+     "name": "Transit Map"
+    },
+    {
+     "src": "../../inputs/verified/styles/stained_glass.webp",
+     "name": "Stained Glass"
+    },
+    {
+     "src": "../../inputs/verified/styles/woodcut.webp",
+     "name": "Woodcut Print"
+    },
+    {
+     "src": "../../inputs/verified/styles/risograph.webp",
+     "name": "Risograph Print"
+    },
+    {
+     "src": "../../inputs/verified/styles/pop_art.webp",
+     "name": "Pop Art"
+    },
+    {
+     "src": "../../inputs/verified/styles/cel_anime_80s.webp",
+     "name": "80s Cel Anime"
+    },
+    {
+     "src": "../../inputs/verified/styles/three_d.webp",
+     "name": "Realistic 3D"
+    }
+   ],
+   "hi": 10,
+   "static": true,
+   "kick": "11 of 12 · 118 styles in Dynavids",
+   "head": "Your video's *style*",
+   "say": "80s Cel Anime.",
+   "nocap": true,
+   "min": 0.85
+  },
+  {
+   "type": "grid",
+   "tiles": [
+    {
+     "src": "../../inputs/verified/styles/ink_wash.webp",
+     "name": "Chinese Ink Wash"
+    },
+    {
+     "src": "../../inputs/verified/styles/ukiyoe.webp",
+     "name": "Ukiyo-e"
+    },
+    {
+     "src": "../../inputs/verified/styles/newsreel.webp",
+     "name": "1920s Newsreel"
+    },
+    {
+     "src": "../../inputs/verified/styles/neon_tubes.webp",
+     "name": "Neon Tubes"
+    },
+    {
+     "src": "../../inputs/verified/styles/thermal_camera.webp",
+     "name": "Thermal Camera"
+    },
+    {
+     "src": "../../inputs/verified/styles/transit_map.webp",
+     "name": "Transit Map"
+    },
+    {
+     "src": "../../inputs/verified/styles/stained_glass.webp",
+     "name": "Stained Glass"
+    },
+    {
+     "src": "../../inputs/verified/styles/woodcut.webp",
+     "name": "Woodcut Print"
+    },
+    {
+     "src": "../../inputs/verified/styles/risograph.webp",
+     "name": "Risograph Print"
+    },
+    {
+     "src": "../../inputs/verified/styles/pop_art.webp",
+     "name": "Pop Art"
+    },
+    {
+     "src": "../../inputs/verified/styles/cel_anime_80s.webp",
+     "name": "80s Cel Anime"
+    },
+    {
+     "src": "../../inputs/verified/styles/three_d.webp",
+     "name": "Realistic 3D"
+    }
+   ],
+   "hi": 11,
+   "static": true,
+   "kick": "12 of 12 · 118 styles in Dynavids",
+   "head": "Your video's *style*",
+   "say": "Realistic 3D.",
+   "nocap": true,
+   "min": 0.85
+  },
+  {
+   "type": "grid",
+   "tiles": [
+    {
+     "src": "../../inputs/verified/styles/ink_wash.webp",
+     "name": "Chinese Ink Wash"
+    },
+    {
+     "src": "../../inputs/verified/styles/ukiyoe.webp",
+     "name": "Ukiyo-e"
+    },
+    {
+     "src": "../../inputs/verified/styles/newsreel.webp",
+     "name": "1920s Newsreel"
+    },
+    {
+     "src": "../../inputs/verified/styles/neon_tubes.webp",
+     "name": "Neon Tubes"
+    },
+    {
+     "src": "../../inputs/verified/styles/thermal_camera.webp",
+     "name": "Thermal Camera"
+    },
+    {
+     "src": "../../inputs/verified/styles/transit_map.webp",
+     "name": "Transit Map"
+    },
+    {
+     "src": "../../inputs/verified/styles/stained_glass.webp",
+     "name": "Stained Glass"
+    },
+    {
+     "src": "../../inputs/verified/styles/woodcut.webp",
+     "name": "Woodcut Print"
+    },
+    {
+     "src": "../../inputs/verified/styles/risograph.webp",
+     "name": "Risograph Print"
+    },
+    {
+     "src": "../../inputs/verified/styles/pop_art.webp",
+     "name": "Pop Art"
+    },
+    {
+     "src": "../../inputs/verified/styles/cel_anime_80s.webp",
+     "name": "80s Cel Anime"
+    },
+    {
+     "src": "../../inputs/verified/styles/three_d.webp",
+     "name": "Realistic 3D"
+    }
+   ],
+   "pulse": true,
+   "kick": "Or let Adaptive pick",
+   "head": "*118* styles in Dynavids",
+   "say": "Dynavids has a hundred and eighteen styles, or let Adaptive pick for you.",
+   "min": 3.0,
+   "static": true
+  },
+  {
+   "type": "grid",
+   "tiles": [
+    {
+     "src": "../../inputs/verified/styles/ink_wash.webp",
+     "name": "Chinese Ink Wash"
+    },
+    {
+     "src": "../../inputs/verified/styles/ukiyoe.webp",
+     "name": "Ukiyo-e"
+    },
+    {
+     "src": "../../inputs/verified/styles/newsreel.webp",
+     "name": "1920s Newsreel"
+    },
+    {
+     "src": "../../inputs/verified/styles/neon_tubes.webp",
+     "name": "Neon Tubes"
+    },
+    {
+     "src": "../../inputs/verified/styles/thermal_camera.webp",
+     "name": "Thermal Camera"
+    },
+    {
+     "src": "../../inputs/verified/styles/transit_map.webp",
+     "name": "Transit Map"
+    },
+    {
+     "src": "../../inputs/verified/styles/stained_glass.webp",
+     "name": "Stained Glass"
+    },
+    {
+     "src": "../../inputs/verified/styles/woodcut.webp",
+     "name": "Woodcut Print"
+    },
+    {
+     "src": "../../inputs/verified/styles/risograph.webp",
+     "name": "Risograph Print"
+    },
+    {
+     "src": "../../inputs/verified/styles/pop_art.webp",
+     "name": "Pop Art"
+    },
+    {
+     "src": "../../inputs/verified/styles/cel_anime_80s.webp",
+     "name": "80s Cel Anime"
+    },
+    {
+     "src": "../../inputs/verified/styles/three_d.webp",
+     "name": "Realistic 3D"
+    }
+   ],
+   "pulse": true,
+   "kick": "Winner gets made Wednesday",
+   "head": "Comment your *number*",
+   "say": "Comment your number. We'll make the winner on Wednesday.",
+   "min": 3.0,
+   "static": true
+  },
+  {
+   "type": "outro",
+   "head": "",
+   "url": "dynavids.com",
+   "cta": "Pick a style. Type a topic.",
+   "tag": "150 free credits to start",
+   "say": "Twenty-eight styles are on the free trial. Start free.",
+   "min": 2.4
+  }
+ ],
+ "platforms": {
+  "yt": {
+   "scenes": {
+    "15": {
+     "say": "Subscribe to see the winner. Twenty-eight styles are free to try."
+    }
+   }
+  },
+  "li": {
+   "scenes": {
+    "14": {
+     "say": "Which number fits your brand? Comment it. We'll make the winner on Wednesday."
+    }
+   }
+  }
+ }
+}

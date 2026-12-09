@@ -163,6 +163,9 @@ def frames(spec, day: Path, fmt: str, tag: str, preview=False):
         pg.goto((ROOT / "engine.html").as_uri()); pg.wait_for_timeout(300)
         pg.evaluate("([s,f])=>{setup(s,f)}", [spec, fmt])
         pg.evaluate("document.fonts.ready")
+        for sc in spec["scenes"]:
+            if sc.get("tiles"):  # decode images once before capturing frames
+                pg.evaluate(f"seek({sc['t0'] + 0.05})"); pg.wait_for_timeout(400)
         if preview:
             for i, sc in enumerate(spec["scenes"]):
                 pg.evaluate(f"seek({sc['t0'] + (sc['t1'] - sc['t0']) * .8})")
@@ -187,13 +190,15 @@ def frames(spec, day: Path, fmt: str, tag: str, preview=False):
                     src = clip_path(sc, day)
                     if not src.exists(): sys.exit(f"QC FAIL: real footage missing: {src}")
                     x, y, bw, bh = clip_rect(sc, fmt, day); c = sc["clip"]
-                    run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(tmp), "-ss", str(c.get("start", 0)), "-i", str(src),
+                    run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(tmp), "-ss", str(c.get("start", 0)), "-t", str(sc["t1"] - sc["t0"]), "-i", str(src),
                          "-filter_complex", f"[1:v]fps={FPS},scale={bw - 8}:{bh - 8}:force_original_aspect_ratio=decrease,setsar=1[c];"
-                         f"[0:v][c]overlay=x={x}+({bw}-overlay_w)/2:y={y}+({bh}-overlay_h)/2:eof_action=repeat[o]",
-                         "-map", "[o]", "-an", "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-pix_fmt", "yuv420p", str(fin)])
+                         f"[0:v][c]overlay=x={x}+({bw}-overlay_w)/2:y={y}+({bh}-overlay_h)/2:eof_action=repeat:shortest=0[o]",
+                         "-map", "[o]", "-an", "-frames:v", str(f1 - f0), "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-pix_fmt", "yuv420p", str(fin)])
                     tmp.unlink()
                 else:
                     tmp.rename(fin)
+            got = probe_frames(fin); want = round(sc["t1"] * FPS) - round(sc["t0"] * FPS)
+            if abs(got - want) > 1: sys.exit(f"QC FAIL: segment {tag}{i} has {got} frames, expected {want}")
             parts.append(fin)
         pg.evaluate(f"seek({spec.get('cover', 2.6)})")
         pg.screenshot(path=str(day / f"cover_{tag}.jpg"), type="jpeg", quality=92)
@@ -223,7 +228,10 @@ def loudness(p):
     return float(lufs[-1]) if lufs else None, float(mx[-1]) if mx else None
 
 
-def qc(spec, report):
+INPUTS = ROOT.parent / "inputs"
+
+
+def qc(spec, report, day: Path = None):
     """Hard gate: any failure means the slot is NOT published (see RUNBOOK 'Failure handling')."""
     errs = []
     want = {"ig_9x16.mp4": (1080, 1920), "yt_9x16.mp4": (1080, 1920), "li_1x1.mp4": (1080, 1080)}
@@ -234,9 +242,17 @@ def qc(spec, report):
         if not lo <= r["dur"] <= hi: errs.append(f"{name}: {r['dur']:.1f}s outside {lo}-{hi}s")
         if r.get("lufs") is None or not -18 <= r["lufs"] <= -10: errs.append(f"{name}: loudness {r.get('lufs')} LUFS")
         if r.get("max_db") is not None and r["max_db"] > -0.5: errs.append(f"{name}: clipping {r['max_db']} dB")
-    if spec.get("real_footage_required") and not any(sc.get("clip") for sc in spec["scenes"]):
+    for sc in spec["scenes"]:
+        srcs = ([clip_path(sc, day)] if sc.get("clip") else []) + [Path(t["path"]) for t in sc.get("tiles", [])]
+        for p in srcs:
+            if INPUTS.resolve() not in p.resolve().parents: errs.append(f"footage outside inputs/: {p}")
+    if spec.get("real_footage_required") and not any(sc.get("clip") or sc.get("tiles") for sc in spec["scenes"]):
         errs.append("spec requires real Dynavids footage but has no clip scene")
     return errs
+
+
+def probe_frames(p):
+    return int(subprocess.check_output(["ffprobe", "-v", "error", "-count_packets", "-select_streams", "v:0", "-show_entries", "stream=nb_read_packets", "-of", "csv=p=0", str(p)]).decode().strip())
 
 
 def probe(p):
@@ -253,6 +269,12 @@ def main():
     models = Path(sys.argv[sys.argv.index("--models") + 1]) if "--models" in sys.argv else Path.home() / "models"
     preview = "--preview" in sys.argv
     base = json.loads((day / "spec.json").read_text())
+    import base64
+    for sc in base["scenes"]:
+        for t in sc.get("tiles", []):
+            p = (day / t["src"]).resolve()
+            if not p.exists(): sys.exit(f"QC FAIL: tile missing: {p}")
+            t["path"] = str(p); t["src"] = "data:image/webp;base64," + base64.b64encode(p.read_bytes()).decode()
     report, timelines = {}, {}
     for tag, (fmt, name) in CUTS.items():
         sp = merged(base, base.get("platforms", {}).get(tag))
@@ -278,7 +300,7 @@ def main():
         shutil.rmtree(f) if f.is_dir() else f.unlink()
     if preview:
         print("previews written", {k: v["duration"] for k, v in timelines.items()}); return
-    errs = qc(base, report)
+    errs = qc(base, report, day)
     report["qc"] = {"pass": not errs, "errors": errs}
     (day / "render_report.json").write_text(json.dumps(report, indent=1))
     print(json.dumps(report))

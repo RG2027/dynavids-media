@@ -1,0 +1,129 @@
+{
+ "series": "Made with Dynavids",
+ "lang": "en-us",
+ "speed": 1.1,
+ "cover": 0.5,
+ "pad": 0.25,
+ "real_footage_required": true,
+ "hook_frame0": true,
+ "id": "d1s3",
+ "date": "2026-12-10",
+ "slot": "S3",
+ "voice": "am_michael",
+ "topic": "5 topics, 5 real Dynavids videos: comment the 6th",
+ "pillar": "F3 comment engine",
+ "qc": {
+  "length": [
+   14,
+   30
+  ]
+ },
+ "experiment": {
+  "variable": "CTA",
+  "variant": "comment-a-topic launch after 5 real outputs",
+  "hypothesis": "Concrete request CTA lifts comments vs prior posts (avg <1)"
+ },
+ "scenes": [
+  {
+   "type": "clip",
+   "kick": "Real Dynavids video 1/5 \u00b7 Maps",
+   "head": "Type a topic. *Get this.*",
+   "clip": {
+    "src": "../../inputs/verified/fastest-route.mp4",
+    "start": 26.3,
+    "dur": 3.2
+   },
+   "say": "Type a topic. Get a video like this.",
+   "nocap": true,
+   "min": 3.2
+  },
+  {
+   "type": "clip",
+   "kick": "2/5 \u00b7 Realistic 3D",
+   "head": "Phone *chargers*",
+   "clip": {
+    "src": "../../inputs/verified/charger_1080x1920.mp4",
+    "start": 4.0,
+    "dur": 2.6
+   },
+   "say": "Chargers.",
+   "nocap": true,
+   "min": 2.6
+  },
+  {
+   "type": "clip",
+   "kick": "3/5 \u00b7 History",
+   "head": "The rise of *Rome*",
+   "clip": {
+    "src": "../../inputs/verified/r3d-story.mp4",
+    "start": 1.0,
+    "dur": 2.6
+   },
+   "say": "Rome.",
+   "nocap": true,
+   "min": 2.6
+  },
+  {
+   "type": "clip",
+   "kick": "4/5 \u00b7 Tech",
+   "head": "Inside a *web backend*",
+   "clip": {
+    "src": "../../inputs/verified/r3d-architecture.mp4",
+    "start": 1.0,
+    "dur": 2.6
+   },
+   "say": "Backends.",
+   "nocap": true,
+   "min": 2.6
+  },
+  {
+   "type": "clip",
+   "kick": "5/5 \u00b7 Finance",
+   "head": "Options, *explained*",
+   "clip": {
+    "src": "../../inputs/verified/r3d-finance.mp4",
+    "start": 1.0,
+    "dur": 2.6
+   },
+   "say": "Options.",
+   "nocap": true,
+   "min": 2.6
+  },
+  {
+   "type": "kinetic",
+   "lines": [
+    "Your topic",
+    "next?"
+   ],
+   "kick": "Comment below",
+   "head": "Comment *any topic*",
+   "say": "Comment any topic. The best ones get made this week.",
+   "min": 3.0
+  },
+  {
+   "type": "outro",
+   "head": "",
+   "url": "dynavids.com",
+   "cta": "Type a topic. Get the video.",
+   "tag": "150 free credits to start",
+   "say": "All five are real Dynavids videos. Make yours free.",
+   "min": 2.4
+  }
+ ],
+ "platforms": {
+  "ig": {
+   "scenes": {
+    "5": {
+     "say": "Comment any topic, and send this to your most curious friend."
+    }
+   }
+  },
+  "yt": {
+   "scenes": {
+    "5": {
+     "say": "Comment any topic, and subscribe to see it made."
+    }
+   }
+  }
+ }
+}

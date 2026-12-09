@@ -1,0 +1,289 @@
+{
+ "d1s1": {
+  "status": "awaiting_approval",
+  "due": "2026-12-10T11:00:00+05:30",
+  "channels": [
+   "instagram",
+   "youtube",
+   "linkedin"
+  ],
+  "prerendered": "media/s7-d1s1/",
+  "note": "QC pass 9 Dec; silent source footage (render captions visible without matching narration)"
+ },
+ "d1s2": {
+  "status": "blocked",
+  "due": "2026-12-10T16:00:00+05:30",
+  "channels": [
+   "instagram",
+   "youtube",
+   "linkedin"
+  ],
+  "reason": "Style-picker thumbnails (270x338 layout cards) do not visibly match the style names; failed premium/accuracy review. Alt 'guess the topic' failed: topic title is burned into the footage.",
+  "inputs": [
+   "inputs/d1s2/screen.mp4 (recording of the live style picker with motion previews) OR inputs/d1s2/<style_id>.mp4 x12 real renders"
+  ]
+ },
+ "d1s3": {
+  "status": "awaiting_approval",
+  "due": "2026-12-10T20:00:00+05:30",
+  "channels": [
+   "instagram",
+   "youtube"
+  ],
+  "prerendered": "media/s7-d1s3/",
+  "note": "QC pass 9 Dec; Maps clip trimmed to avoid third-party logo and a word-break in the render"
+ },
+ "d2s1": {
+  "status": "needs_input",
+  "inputs": [
+   "inputs/d2s1/*.mp4",
+   "inputs/d2s1/prompt.txt"
+  ],
+  "due": "2026-12-11T11:00:00+05:30",
+  "deadline": "2026-12-10T21:00:00+05:30",
+  "channels": [
+   "instagram",
+   "youtube",
+   "linkedin"
+  ]
+ },
+ "d2s2": {
+  "status": "needs_input",
+  "inputs": [
+   "inputs/d2s2/*.mp4",
+   "inputs/d2s2/prompt.txt"
+  ],
+  "due": "2026-12-11T16:00:00+05:30",
+  "deadline": "2026-12-10T21:00:00+05:30",
+  "channels": [
+   "instagram",
+   "youtube",
+   "linkedin"
+  ]
+ },
+ "d2s3": {
+  "status": "needs_input",
+  "inputs": [
+   "inputs/d2s3/*.mp4",
+   "inputs/d2s3/prompt.txt"
+  ],
+  "due": "2026-12-11T20:00:00+05:30",
+  "deadline": "2026-12-10T21:00:00+05:30",
+  "channels": [
+   "instagram",
+   "youtube"
+  ]
+ },
+ "d3s1": {
+  "status": "needs_input",
+  "inputs": [
+   "inputs/d3s1/screen.mp4",
+   "inputs/d3s1/prompt.txt"
+  ],
+  "due": "2026-12-12T11:00:00+05:30",
+  "deadline": "2026-12-11T21:00:00+05:30",
+  "channels": [
+   "instagram",
+   "youtube",
+   "linkedin"
+  ]
+ },
+ "d3s2": {
+  "status": "needs_input",
+  "inputs": [
+   "inputs/d3s2/*.mp4",
+   "inputs/d3s2/prompt.txt"
+  ],
+  "due": "2026-12-12T16:00:00+05:30",
+  "deadline": "2026-12-11T21:00:00+05:30",
+  "channels": [
+   "instagram",
+   "youtube",
+   "linkedin"
+  ]
+ },
+ "d3s3": {
+  "status": "needs_input",
+  "inputs": [
+   "inputs/d3s3/*.mp4",
+   "inputs/d3s3/prompt.txt"
+  ],
+  "due": "2026-12-12T20:00:00+05:30",
+  "deadline": "2026-12-11T21:00:00+05:30",
+  "channels": [
+   "instagram",
+   "youtube"
+  ]
+ },
+ "d4s1": {
+  "status": "needs_input",
+  "inputs": [
+   "inputs/d4s1/*.mp4",
+   "inputs/d4s1/prompt.txt"
+  ],
+  "due": "2026-12-13T11:00:00+05:30",
+  "deadline": "2026-12-12T21:00:00+05:30",
+  "channels": [
+   "instagram",
+   "youtube",
+   "linkedin"
+  ]
+ },
+ "d4s2": {
+  "status": "needs_input",
+  "inputs": [
+   "inputs/d4s2/*.mp4",
+   "inputs/d4s2/prompt.txt"
+  ],
+  "due": "2026-12-13T16:00:00+05:30",
+  "deadline": "2026-12-12T21:00:00+05:30",
+  "channels": [
+   "instagram",
+   "youtube",
+   "linkedin"
+  ]
+ },
+ "d4s3": {
+  "status": "blocked",
+  "due": "2026-12-13T20:00:00+05:30",
+  "deadline": "2026-12-12T21:00:00+05:30",
+  "channels": [
+   "instagram",
+   "youtube"
+  ],
+  "reason": "V4 shows its topic title in the first frames, so it cannot be a guessing game.",
+  "inputs": [
+   "inputs/d4s3/*.mp4 (new Realistic 3D render whose title card can be trimmed)",
+   "inputs/d4s3/prompt.txt"
+  ]
+ },
+ "d5s1": {
+  "status": "needs_input",
+  "inputs": [
+   "inputs/d5s1/*.mp4",
+   "inputs/d5s1/source.pdf",
+   "inputs/d5s1/prompt.txt"
+  ],
+  "due": "2026-12-14T11:00:00+05:30",
+  "deadline": "2026-12-13T21:00:00+05:30",
+  "channels": [
+   "instagram",
+   "youtube",
+   "linkedin"
+  ]
+ },
+ "d5s2": {
+  "status": "needs_input",
+  "inputs": [
+   "inputs/d5s2/*.mp4",
+   "inputs/d5s2/prompt.txt"
+  ],
+  "due": "2026-12-14T16:00:00+05:30",
+  "deadline": "2026-12-13T21:00:00+05:30",
+  "channels": [
+   "instagram",
+   "youtube",
+   "linkedin"
+  ]
+ },
+ "d5s3": {
+  "status": "needs_input",
+  "inputs": [
+   "inputs/d5s3/*.mp4",
+   "inputs/d5s3/prompt.txt"
+  ],
+  "due": "2026-12-14T20:00:00+05:30",
+  "deadline": "2026-12-13T21:00:00+05:30",
+  "channels": [
+   "instagram",
+   "youtube"
+  ]
+ },
+ "d6s1": {
+  "status": "needs_input",
+  "inputs": [
+   "inputs/d6s1/*.mp4",
+   "inputs/d6s1/brandkits.mp4",
+   "inputs/d6s1/prompt.txt"
+  ],
+  "due": "2026-12-15T11:00:00+05:30",
+  "deadline": "2026-12-14T21:00:00+05:30",
+  "channels": [
+   "instagram",
+   "youtube",
+   "linkedin"
+  ]
+ },
+ "d6s2": {
+  "status": "needs_input",
+  "inputs": [
+   "inputs/d6s2/screen.mp4",
+   "inputs/d6s2/prompt.txt"
+  ],
+  "due": "2026-12-15T16:00:00+05:30",
+  "deadline": "2026-12-14T21:00:00+05:30",
+  "channels": [
+   "instagram",
+   "youtube",
+   "linkedin"
+  ]
+ },
+ "d6s3": {
+  "status": "needs_input",
+  "inputs": [
+   "inputs/d6s3/*.mp4",
+   "inputs/d6s3/prompt.txt"
+  ],
+  "due": "2026-12-15T20:00:00+05:30",
+  "deadline": "2026-12-14T21:00:00+05:30",
+  "channels": [
+   "instagram",
+   "youtube"
+  ]
+ },
+ "d7s1": {
+  "status": "needs_input",
+  "inputs": [
+   "inputs/d7s1/screen.mp4",
+   "inputs/d7s1/*.mp4",
+   "inputs/d7s1/prompt.txt"
+  ],
+  "due": "2026-12-16T11:00:00+05:30",
+  "deadline": "2026-12-15T21:00:00+05:30",
+  "channels": [
+   "instagram",
+   "youtube",
+   "linkedin"
+  ]
+ },
+ "d7s2": {
+  "status": "needs_input",
+  "inputs": [
+   "inputs/d7s2/standard.mp4",
+   "inputs/d7s2/high.mp4",
+   "inputs/d7s2/max.mp4",
+   "inputs/d7s2/prompt.txt"
+  ],
+  "due": "2026-12-16T16:00:00+05:30",
+  "deadline": "2026-12-15T21:00:00+05:30",
+  "channels": [
+   "instagram",
+   "youtube",
+   "linkedin"
+  ]
+ },
+ "d7s3": {
+  "status": "needs_input",
+  "inputs": [
+   "inputs/d7s3/*.mp4",
+   "inputs/d7s3/prompt.txt"
+  ],
+  "due": "2026-12-16T20:00:00+05:30",
+  "deadline": "2026-12-15T21:00:00+05:30",
+  "channels": [
+   "instagram",
+   "youtube"
+  ],
+  "note": "depends on D1-S2 votes; D1-S2 is blocked, so this slot needs a different payoff or is skipped"
+ }
+}

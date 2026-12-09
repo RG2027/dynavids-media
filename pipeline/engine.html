@@ -142,7 +142,16 @@ T.kinetic=(lt,d,sc)=>{
   s+=`<g ${mv(a,50)}>${tx(450,120+i*g+g*.5,x,hot?(sc.big||96):(sc.size||80),hot?C.lime:C.ink,800,'middle','Bric')}</g>`});
  return s;
 };
-T.clip=(lt,d,sc)=>''; // real Dynavids footage is composited by render.py (clip_rect); the stage stays empty
+T.clip=(lt,d,sc)=>'';
+T.grid=(lt,d,sc)=>{ // real style-picker previews (data URIs from render.py); cycle=true highlights each tile in turn
+ const ts=sc.tiles||[],cols=sc.cols||4,rows=Math.ceil(ts.length/cols),tw=189,th=236,gap=14,gx=(900-cols*tw-(cols-1)*gap)/2;
+ let hi=sc.hi!=null?sc.hi:(sc.cycle?Math.min(ts.length-1,Math.floor(lt/(d/ts.length))):-1),s='';
+ ts.forEach((t,i)=>{const c=i%cols,r=Math.floor(i/cols),x=gx+c*(tw+gap),y=r*(th+12),on=i===hi,a=sc.static?1:ap(lt,i*.04,.35),
+  z=(on?1.08:1)*(.9+.1*a)*(sc.pulse&&hi<0?1+.025*Math.sin(lt*5+i):1),op=hi<0?1:(on?1:.32);
+  s+=`<g transform="translate(${x+tw/2} ${y+th/2}) scale(${z}) translate(${-tw/2} ${-th/2})" opacity="${op*a}"><clipPath id="cp${i}"><rect width="${tw}" height="${th}" rx="16"/></clipPath><image href="${t.src}" width="${tw}" height="${th}" preserveAspectRatio="xMidYMid slice" clip-path="url(#cp${i})"/><rect width="${tw}" height="${th}" rx="16" fill="none" stroke="${on?C.lime:'#2a3530'}" stroke-width="${on?6:2}"/><circle cx="30" cy="30" r="22" fill="${on?C.lime:'#0a0e0c'}" opacity=".92"/>${tx(30,39,String(i+1),26,on?'#0a0e0c':C.ink,800,'middle','Bric')}</g>`});
+ if(hi>=0)s+=tx(450,rows*(th+12)+36,ts[hi].name,40,C.lime,760,'middle','Bric');
+ return s;
+}; // real Dynavids footage is composited by render.py (clip_rect); the stage stays empty
 T.code=(lt,d,sc)=>{
  const ls=sc.code||[];let s=`<g opacity="${ap(lt,0)}">${box(20,30,860,740,24,'#0d1210',C.line,3)}<circle cx="64" cy="72" r="10" fill="#ff6b5b"/><circle cx="96" cy="72" r="10" fill="#f2c94c"/><circle cx="128" cy="72" r="10" fill="${C.lime}"/>${tx(860,80,sc.file||'main.py',22,C.faint,500,'end','GMono')}`;
  let total=ls.join('').length,typed=Math.floor(cl((lt-.3)/(d*.75-.3))*total),c=0;

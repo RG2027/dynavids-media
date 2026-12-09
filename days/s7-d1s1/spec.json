@@ -1,0 +1,78 @@
+{
+ "series": "Made with Dynavids",
+ "lang": "en-us",
+ "speed": 1.08,
+ "cover": 0.5,
+ "pad": 0.25,
+ "real_footage_required": true,
+ "hook_frame0": true,
+ "id": "d1s1",
+ "date": "2026-12-10",
+ "slot": "S1",
+ "voice": "bf_emma",
+ "topic": "What's inside your phone charger? (Realistic 3D)",
+ "pillar": "F6 proof",
+ "qc": {
+  "length": [
+   12,
+   30
+  ]
+ },
+ "experiment": {
+  "variable": "format",
+  "variant": "real Realistic 3D render as hero, curiosity question on frame 0, VO only at start/end",
+  "hypothesis": "Real output in frame 0 beats the 3 s IG baseline avg watch"
+ },
+ "scenes": [
+  {
+   "type": "clip",
+   "kick": "Made with Dynavids · real output",
+   "head": "What's *inside* your charger?",
+   "clip": {
+    "src": "../../inputs/verified/charger_1080x1920.mp4",
+    "start": 1.2,
+    "dur": 6.3
+   },
+   "say": "What's inside your phone charger?",
+   "nocap": true,
+   "min": 6.3
+  },
+  {
+   "type": "clip",
+   "kick": "Realistic 3D",
+   "head": "X-ray view. *Zero editing.*",
+   "clip": {
+    "src": "../../inputs/verified/charger_1080x1920.mp4",
+    "start": 7.5,
+    "dur": 8.4
+   },
+   "say": "",
+   "min": 8.4
+  },
+  {
+   "type": "outro",
+   "head": "",
+   "url": "dynavids.com",
+   "cta": "Type a topic. Get the video.",
+   "tag": "150 free credits to start",
+   "say": "One typed line made this. Your first video is free.",
+   "min": 2.4
+  }
+ ],
+ "platforms": {
+  "yt": {
+   "scenes": {
+    "2": {
+     "say": "One typed line made this. Subscribe, then make yours free."
+    }
+   }
+  },
+  "li": {
+   "scenes": {
+    "2": {
+     "say": "One typed line made this. What would you x-ray first?"
+    }
+   }
+  }
+ }
+}

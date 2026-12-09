@@ -1,0 +1,108 @@
+{
+ "series": "Made with Dynavids",
+ "lang": "en-us",
+ "voice": "af_heart",
+ "speed": 1.08,
+ "cover": 0.5,
+ "pad": 0.25,
+ "real_footage_required": true,
+ "id": "d1s2-alt",
+ "date": "2026-12-10",
+ "slot": "S2",
+ "topic": "Guess the topic: a real Realistic 3D Dynavids video",
+ "pillar": "F2 game",
+ "qc": {
+  "length": [
+   12,
+   25
+  ]
+ },
+ "experiment": {
+  "variable": "hook",
+  "variant": "guess-the-topic quiz on real 3D output",
+  "hypothesis": "Quiz lifts rewatches and comments"
+ },
+ "scenes": [
+  {
+   "type": "clip",
+   "kick": "Made with Dynavids \u00b7 real output",
+   "head": "Guess what this *explains*",
+   "clip": {
+    "src": "../../inputs/verified/r3d-architecture.mp4",
+    "start": 0,
+    "dur": 5.0
+   },
+   "say": "Guess what this 3D video explains.",
+   "nocap": true,
+   "min": 5.0
+  },
+  {
+   "type": "kinetic",
+   "lines": [
+    "A  Inside a web backend",
+    "B  How a smart home works",
+    "C  Cooling a data centre"
+   ],
+   "size": 44,
+   "big": 44,
+   "gap": 0.35,
+   "kick": "A, B or C?",
+   "head": "Comment your *answer*",
+   "say": "A, B, or C?",
+   "min": 3.2
+  },
+  {
+   "type": "kinetic",
+   "lines": [
+    "3",
+    "2",
+    "1"
+   ],
+   "size": 120,
+   "big": 160,
+   "gap": 0.33,
+   "kick": "Answer in",
+   "head": "",
+   "say": "",
+   "min": 1.2
+  },
+  {
+   "type": "clip",
+   "kick": "Answer: A",
+   "head": "Inside a *web backend*",
+   "clip": {
+    "src": "../../inputs/verified/r3d-architecture.mp4",
+    "start": 5.0,
+    "dur": 4.9
+   },
+   "say": "A. Inside a web backend. One topic, typed into Dynavids.",
+   "nocap": true,
+   "min": 4.9
+  },
+  {
+   "type": "outro",
+   "head": "",
+   "url": "dynavids.com",
+   "cta": "Type a topic. Get the video.",
+   "tag": "150 free credits to start",
+   "say": "Make yours free.",
+   "min": 2.2
+  }
+ ],
+ "platforms": {
+  "yt": {
+   "scenes": {
+    "4": {
+     "say": "Subscribe, then make yours free."
+    }
+   }
+  },
+  "li": {
+   "scenes": {
+    "4": {
+     "say": "Which topic should your team explain next?"
+    }
+   }
+  }
+ }
+}

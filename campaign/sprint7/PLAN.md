@@ -3,6 +3,13 @@
 
 v2 replaces v1 (9 Dec, 12:30). Every claim below was checked on 9 Dec 2026 against the live site (dynavids.com, /pricing, /changelog v1.38.0), the code (`app-dynavids`, `web-app-dynavids`, `dynavids`), Buffer, and an actual test render. Where something could not be verified it is marked **UNVERIFIED** and the plan does not depend on it.
 
+## Preflight result (9 Dec 2026, 16:10 IST) — supersedes the readiness rows below where they differ
+- **D1-S1 Charger** and **D1-S3 Five real videos**: rendered, QC pass, manually reviewed → `awaiting_approval` (not pushed, not scheduled).
+- **D1-S2 Pick a style**: **blocked**. The style-picker thumbnails are small layout cards that don't visibly match the style names; the "Guess the topic" alternative failed because the topic title is burned into the footage. Needs a screen recording of the live style picker or 12 real style renders.
+- **D4-S3 Guess the topic**: **blocked** for the same reason (title burned in). **D7-S3** depends on D1-S2 votes.
+- Deterministic gate: `campaign/sprint7/slots.json` + `pipeline/preflight.py` (exit 0 go / 2 skip / 3 hold). Render gate rejects footage outside `inputs/` and segment-length drift.
+- Renderer defect found and fixed in preflight: clip scenes ran to the end of the source clip (scene 0 covered the whole video). Now trimmed per scene with a frame-count check.
+
 ---
 
 ## 0. What changed from v1
