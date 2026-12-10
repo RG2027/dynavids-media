@@ -278,5 +278,21 @@
    "Compare Day 2 AM IG skip rate vs 82-87% at the 24h checkpoint (Day 3 AM run)",
    "Queue candidate: app-dynavids shipped 'animated maths and 3D finance scenes' + 'composition director / prompt-led Auto Mode' this week -> showcase slot"
   ]
+ },
+ {
+  "id": "s7-d1s1",
+  "date": "2026-12-10",
+  "run": "07:52 IST",
+  "status": "HOLD",
+  "stage": "facts_check",
+  "buffer": {
+   "instagram": "6b19373c8518de05f27dd151",
+   "youtube": "6b19373cd814485e6b456fad",
+   "linkedin": "6b19373c0c15b9308666c274"
+  },
+  "buffer_status": "scheduled 11:00 IST (pre-approved 9 Dec; not touched by this run)",
+  "error": "dynavids.com /pricing, /changelog and app.dynavids.com unreachable (proxy 403); WebFetch permission unanswered",
+  "posts_created": [],
+  "task_disabled": true
  }
 ]

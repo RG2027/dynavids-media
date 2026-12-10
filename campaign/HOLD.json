@@ -1,0 +1,13 @@
+{
+  "id": "d1s1",
+  "stage": "facts_check",
+  "error": "RUNBOOK-SPRINT7 step 4 (D1 S1 facts check) could not be performed: dynavids.com/pricing, dynavids.com/changelog and the app.dynavids.com UTM register link are blocked from this cloud runner (proxy 403, host not on allowlist) and the WebFetch permission request went unanswered. PLAN §1.3 claims (150 free credits, Realistic 3D, one typed line) could not be re-verified against the live site today.",
+  "time": "2026-12-10T08:05:00+05:30",
+  "files": ["reports/s7-d1s1.md", "campaign/log.json"],
+  "buffer_state_at_hold": {
+    "d1s1": {"instagram": "6b19373c8518de05f27dd151", "youtube": "6b19373cd814485e6b456fad", "linkedin": "6b19373c0c15b9308666c274", "status": "scheduled 2026-12-10T11:00:00+05:30 (created 9 Dec, approved by Rahul; NOT created or deleted by this run)"},
+    "d1s3": {"instagram": "6b19373df3695070411c33da", "youtube": "6b19373d9ed241940f4e83cd", "status": "scheduled 2026-12-10T20:00:00+05:30 (created 9 Dec; untouched)"}
+  },
+  "posts_created_this_run": [],
+  "resume": "Verify pricing/changelog facts (or add dynavids.com + app.dynavids.com to the allowed domains), delete this file, and re-enable the scheduled task."
+}
