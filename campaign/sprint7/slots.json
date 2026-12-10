@@ -45,7 +45,7 @@
   }
  },
  "d2s1": {
-  "status": "needs_input",
+  "status": "awaiting_approval",
   "inputs": [
    "inputs/d2s1/*.mp4",
    "inputs/d2s1/prompt.txt"
@@ -56,7 +56,10 @@
    "instagram",
    "youtube",
    "linkedin"
-  ]
+  ],
+  "prerendered": "media/s7-d2s1/",
+  "spec": "days/s7-d2s1-alt/spec.json",
+  "note": "Replacement: R1 not delivered. Real V2 footage + its own narration; QC pass 10 Dec 21:30 IST. Needs Rahul's approval to publish 11 Dec 11:00."
  },
  "d2s2": {
   "status": "needs_input",

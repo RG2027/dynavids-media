@@ -1,0 +1,57 @@
+{
+ "series": "Made with Dynavids",
+ "id": "d2s1-alt",
+ "date": "2026-12-11",
+ "slot": "S1",
+ "lang": "en-us",
+ "voice": "af_heart",
+ "speed": 1.05,
+ "cover": 0.6,
+ "pad": 0.25,
+ "real_footage_required": true,
+ "hook_frame0": true,
+ "topic": "Real Dynavids video, real narration: How Google Maps finds your fastest route",
+ "pillar": "F6 proof (render audio)",
+ "qc": {"length": [12, 35]},
+ "experiment": {
+  "variable": "sound",
+  "variant": "first post that plays the Dynavids render's own narration for most of the runtime",
+  "hypothesis": "Hearing the real Dynavids voice-over lifts IG avg watch above the D1 posts"
+ },
+ "scenes": [
+  {
+   "type": "clip",
+   "kick": "Made with Dynavids · real output",
+   "head": "One topic in. *This* out.",
+   "clip": {"src": "../../inputs/verified/fastest-route.mp4", "start": 24.9, "dur": 3.4},
+   "say": "We gave Dynavids one topic. Listen to what it made.",
+   "nocap": true,
+   "min": 3.4
+  },
+  {
+   "type": "clip",
+   "kick": "Real Dynavids narration · unedited",
+   "head": "How Maps finds your *fastest route*",
+   "clip": {"src": "../../inputs/verified/fastest-route.mp4", "start": 28.67, "dur": 13.2, "audio": true},
+   "say": "",
+   "nocap": true,
+   "min": 13.2
+  },
+  {
+   "type": "outro",
+   "head": "",
+   "url": "dynavids.com",
+   "cta": "Type a topic. Get the video.",
+   "tag": "150 free credits to start",
+   "say": "Script, voice and animation, all from one topic. Your first video is free.",
+   "min": 2.6
+  }
+ ],
+ "platforms": {
+  "yt": {"scenes": {"2": {"say": "Script, voice and animation, from one topic. Subscribe, then make yours free."}}},
+  "li": {"scenes": {
+    "1": {"clip": {"src": "../../inputs/verified/fastest-route.mp4", "start": 28.67, "dur": 23.0, "audio": true}, "min": 23.0},
+    "2": {"say": "Research, script, voice and animation, from one topic. What would your team explain first?"}
+  }}
+ }
+}
