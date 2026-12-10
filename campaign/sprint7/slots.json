@@ -45,7 +45,7 @@
   }
  },
  "d2s1": {
-  "status": "awaiting_approval",
+  "status": "approved",
   "due": "2026-12-11T11:00:00+05:30",
   "channels": [
    "instagram",
@@ -60,10 +60,11 @@
   "note": "v2 feature campaign (10 Dec): rebuilt from current app-dynavids/web-app code facts. Needs Rahul's approval.",
   "facts_check": [
    "dynavids.com/pricing"
-  ]
+  ],
+  "approved": "Rahul, 2026-12-10 22:06 IST"
  },
  "d2s2": {
-  "status": "awaiting_approval",
+  "status": "approved",
   "due": "2026-12-11T16:00:00+05:30",
   "channels": [
    "instagram",
@@ -78,10 +79,11 @@
   "note": "v2 feature campaign (10 Dec): rebuilt from current app-dynavids/web-app code facts. Needs Rahul's approval.",
   "facts_check": [
    "dynavids.com/pricing"
-  ]
+  ],
+  "approved": "Rahul, 2026-12-10 22:06 IST"
  },
  "d2s3": {
-  "status": "awaiting_approval",
+  "status": "approved",
   "due": "2026-12-11T20:00:00+05:30",
   "channels": [
    "instagram",
@@ -95,10 +97,11 @@
   "note": "v2 feature campaign (10 Dec): rebuilt from current app-dynavids/web-app code facts. Needs Rahul's approval.",
   "facts_check": [
    "dynavids.com/pricing"
-  ]
+  ],
+  "approved": "Rahul, 2026-12-10 22:06 IST"
  },
  "d3s1": {
-  "status": "awaiting_approval",
+  "status": "approved",
   "due": "2026-12-12T11:00:00+05:30",
   "channels": [
    "instagram",
@@ -113,10 +116,11 @@
   "note": "v2 feature campaign (10 Dec): rebuilt from current app-dynavids/web-app code facts. Needs Rahul's approval.",
   "facts_check": [
    "dynavids.com/pricing"
-  ]
+  ],
+  "approved": "Rahul, 2026-12-10 22:06 IST"
  },
  "d3s2": {
-  "status": "awaiting_approval",
+  "status": "approved",
   "due": "2026-12-12T16:00:00+05:30",
   "channels": [
    "instagram",
@@ -131,10 +135,11 @@
   "note": "v2 feature campaign (10 Dec): rebuilt from current app-dynavids/web-app code facts. Needs Rahul's approval.",
   "facts_check": [
    "dynavids.com/pricing"
-  ]
+  ],
+  "approved": "Rahul, 2026-12-10 22:06 IST"
  },
  "d3s3": {
-  "status": "awaiting_approval",
+  "status": "approved",
   "due": "2026-12-12T20:00:00+05:30",
   "channels": [
    "instagram",
@@ -148,10 +153,11 @@
   "note": "v2 feature campaign (10 Dec): rebuilt from current app-dynavids/web-app code facts. Needs Rahul's approval.",
   "facts_check": [
    "dynavids.com/pricing"
-  ]
+  ],
+  "approved": "Rahul, 2026-12-10 22:06 IST"
  },
  "d4s1": {
-  "status": "awaiting_approval",
+  "status": "approved",
   "due": "2026-12-13T11:00:00+05:30",
   "channels": [
    "instagram",
@@ -166,10 +172,11 @@
   "note": "v2 feature campaign (10 Dec): rebuilt from current app-dynavids/web-app code facts. Needs Rahul's approval.",
   "facts_check": [
    "dynavids.com/pricing"
-  ]
+  ],
+  "approved": "Rahul, 2026-12-10 22:06 IST"
  },
  "d4s2": {
-  "status": "awaiting_approval",
+  "status": "approved",
   "due": "2026-12-13T16:00:00+05:30",
   "channels": [
    "instagram",
@@ -187,10 +194,11 @@
    "heygen.com/pricing",
    "synthesia.io/pricing",
    "vyond.com/plans"
-  ]
+  ],
+  "approved": "Rahul, 2026-12-10 22:06 IST"
  },
  "d4s3": {
-  "status": "awaiting_approval",
+  "status": "approved",
   "due": "2026-12-13T20:00:00+05:30",
   "channels": [
    "instagram",
@@ -204,10 +212,11 @@
   "note": "v2 feature campaign (10 Dec): rebuilt from current app-dynavids/web-app code facts. Needs Rahul's approval.",
   "facts_check": [
    "dynavids.com/pricing"
-  ]
+  ],
+  "approved": "Rahul, 2026-12-10 22:06 IST"
  },
  "d5s1": {
-  "status": "awaiting_approval",
+  "status": "approved",
   "due": "2026-12-14T11:00:00+05:30",
   "channels": [
    "instagram",
@@ -222,10 +231,11 @@
   "note": "v2 feature campaign (10 Dec): rebuilt from current app-dynavids/web-app code facts. Needs Rahul's approval.",
   "facts_check": [
    "dynavids.com/pricing"
-  ]
+  ],
+  "approved": "Rahul, 2026-12-10 22:06 IST"
  },
  "d5s2": {
-  "status": "awaiting_approval",
+  "status": "approved",
   "due": "2026-12-14T16:00:00+05:30",
   "channels": [
    "instagram",
@@ -240,10 +250,11 @@
   "note": "v2 feature campaign (10 Dec): rebuilt from current app-dynavids/web-app code facts. Needs Rahul's approval.",
   "facts_check": [
    "dynavids.com/pricing"
-  ]
+  ],
+  "approved": "Rahul, 2026-12-10 22:06 IST"
  },
  "d5s3": {
-  "status": "awaiting_approval",
+  "status": "approved",
   "due": "2026-12-14T20:00:00+05:30",
   "channels": [
    "instagram",
@@ -257,10 +268,11 @@
   "note": "v2 feature campaign (10 Dec): rebuilt from current app-dynavids/web-app code facts. Needs Rahul's approval.",
   "facts_check": [
    "dynavids.com/pricing"
-  ]
+  ],
+  "approved": "Rahul, 2026-12-10 22:06 IST"
  },
  "d6s1": {
-  "status": "awaiting_approval",
+  "status": "approved",
   "due": "2026-12-15T11:00:00+05:30",
   "channels": [
    "instagram",
@@ -275,10 +287,11 @@
   "note": "v2 feature campaign (10 Dec): rebuilt from current app-dynavids/web-app code facts. Needs Rahul's approval.",
   "facts_check": [
    "dynavids.com/pricing"
-  ]
+  ],
+  "approved": "Rahul, 2026-12-10 22:06 IST"
  },
  "d6s2": {
-  "status": "awaiting_approval",
+  "status": "approved",
   "due": "2026-12-15T16:00:00+05:30",
   "channels": [
    "instagram",
@@ -293,10 +306,11 @@
   "note": "v2 feature campaign (10 Dec): rebuilt from current app-dynavids/web-app code facts. Needs Rahul's approval.",
   "facts_check": [
    "dynavids.com/pricing"
-  ]
+  ],
+  "approved": "Rahul, 2026-12-10 22:06 IST"
  },
  "d6s3": {
-  "status": "awaiting_approval",
+  "status": "approved",
   "due": "2026-12-15T20:00:00+05:30",
   "channels": [
    "instagram",
@@ -310,10 +324,11 @@
   "note": "v2 feature campaign (10 Dec): rebuilt from current app-dynavids/web-app code facts. Needs Rahul's approval.",
   "facts_check": [
    "dynavids.com/pricing"
-  ]
+  ],
+  "approved": "Rahul, 2026-12-10 22:06 IST"
  },
  "d7s1": {
-  "status": "awaiting_approval",
+  "status": "approved",
   "due": "2026-12-16T11:00:00+05:30",
   "channels": [
    "instagram",
@@ -328,10 +343,11 @@
   "note": "v2 feature campaign (10 Dec): rebuilt from current app-dynavids/web-app code facts. Needs Rahul's approval.",
   "facts_check": [
    "dynavids.com/pricing"
-  ]
+  ],
+  "approved": "Rahul, 2026-12-10 22:06 IST"
  },
  "d7s2": {
-  "status": "awaiting_approval",
+  "status": "approved",
   "due": "2026-12-16T16:00:00+05:30",
   "channels": [
    "instagram",
@@ -346,10 +362,11 @@
   "note": "v2 feature campaign (10 Dec): rebuilt from current app-dynavids/web-app code facts. Needs Rahul's approval.",
   "facts_check": [
    "dynavids.com/pricing"
-  ]
+  ],
+  "approved": "Rahul, 2026-12-10 22:06 IST"
  },
  "d7s3": {
-  "status": "awaiting_approval",
+  "status": "approved",
   "due": "2026-12-16T20:00:00+05:30",
   "channels": [
    "instagram",
@@ -363,7 +380,8 @@
   "note": "v2 feature campaign (10 Dec): rebuilt from current app-dynavids/web-app code facts. Needs Rahul's approval.",
   "facts_check": [
    "dynavids.com/pricing"
-  ]
+  ],
+  "approved": "Rahul, 2026-12-10 22:06 IST"
  },
  "_campaign_approval": "Full 7-day campaign approved by Rahul 2026-12-09 16:08 IST; slots needing inputs are produced only when real inputs pass preflight + QC.",
  "_v2": "10 Dec 2026 ~22:00 IST: Rahul asked to update all scheduled videos to promote current product (Auto Mode motion graphics, Story Studio, 5,000+ characters, AI Reels, customization, Auto/Manual, Brand Kits, pricing vs others, plan features). D2-D7 replaced; old inputs-based specs retired."

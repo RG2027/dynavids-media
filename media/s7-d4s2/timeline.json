@@ -1,0 +1,1079 @@
+{
+ "ig": {
+  "series": "Dynavids \u00b7 what's inside",
+  "lang": "en-us",
+  "speed": 1.1,
+  "cover": 0.5,
+  "pad": 0.22,
+  "real_footage_required": false,
+  "hook_frame0": true,
+  "id": "d4s2",
+  "date": "2026-12-13",
+  "slot": "S2",
+  "voice": "am_michael",
+  "topic": "Dynavids pricing vs HeyGen, Synthesia and Vyond",
+  "pillar": "Pricing",
+  "qc": {
+   "length": [
+    12,
+    34
+   ]
+  },
+  "scenes": [
+   {
+    "type": "compare",
+    "cols": [
+     {
+      "n": "Dynavids Pro",
+      "hot": true
+     },
+     {
+      "n": "HeyGen Pro"
+     },
+     {
+      "n": "Synthesia Pro"
+     },
+     {
+      "n": "Vyond Starter"
+     }
+    ],
+    "rows": [
+     [
+      "Price / month",
+      "$69",
+      "$49",
+      "$89",
+      "$99"
+     ],
+     [
+      "Free plan",
+      "\u2713",
+      "\u2713",
+      "\u2713",
+      "\u2717"
+     ]
+    ],
+    "note": "List prices, USD, billed monthly. Checked 10 Dec 2026. Promos excluded.",
+    "kick": "Price check \u00b7 Dec 2026",
+    "head": "What do you *pay*?",
+    "say": "Here's what the popular AI video tools cost each month.",
+    "min": 5.6,
+    "nocap": true,
+    "step": 0.6,
+    "t0": 0.0,
+    "t1": 5.6
+   },
+   {
+    "type": "checklist",
+    "title": "Dynavids Pro",
+    "price": "$69/mo",
+    "items": [
+     "3,000 credits a month",
+     "Up to 4K, Max quality tier",
+     "Premium ElevenLabs voices",
+     "50 cartoon episodes, 60 characters",
+     "3 Brand Kits \u00b7 priority queue",
+     "100+ styles \u00b7 AI Reels \u00b7 17 languages"
+    ],
+    "kick": "What $69 includes",
+    "head": "One plan. *A whole studio.*",
+    "say": "Dynavids Pro gets you four K, premium voices, fifty cartoon episodes a month, brand kits and every style.",
+    "min": 6.2,
+    "t0": 5.6,
+    "t1": 13.598
+   },
+   {
+    "type": "stat",
+    "value": 150,
+    "sub": "free credits to start",
+    "sub2": "No plan needed to try it",
+    "kick": "Try before you compare",
+    "head": "Start at *$0*",
+    "say": "And you can start free, with a hundred and fifty credits.",
+    "min": 3.2,
+    "t0": 13.598,
+    "t1": 17.169
+   },
+   {
+    "type": "outro",
+    "head": "",
+    "url": "dynavids.com",
+    "cta": "Start free. Upgrade when it works.",
+    "tag": "Start free \u00b7 150 credits",
+    "say": "Compare it yourself. Link in bio.",
+    "min": 2.6,
+    "t0": 17.169,
+    "t1": 19.769
+   }
+  ],
+  "duration": 19.769,
+  "captions": [
+   {
+    "t0": 5.7,
+    "t1": 7.218,
+    "words": [
+     {
+      "w": "Dynavids",
+      "t0": 5.7,
+      "t1": 6.265
+     },
+     {
+      "w": "Pro",
+      "t0": 6.265,
+      "t1": 6.547
+     },
+     {
+      "w": "gets",
+      "t0": 6.547,
+      "t1": 6.886
+     },
+     {
+      "w": "you",
+      "t0": 6.886,
+      "t1": 7.168
+     }
+    ]
+   },
+   {
+    "t0": 7.168,
+    "t1": 8.46,
+    "words": [
+     {
+      "w": "four",
+      "t0": 7.168,
+      "t1": 7.507
+     },
+     {
+      "w": "K,",
+      "t0": 7.507,
+      "t1": 7.902
+     },
+     {
+      "w": "premium",
+      "t0": 7.902,
+      "t1": 8.41
+     }
+    ]
+   },
+   {
+    "t0": 8.41,
+    "t1": 10.041,
+    "words": [
+     {
+      "w": "voices,",
+      "t0": 8.41,
+      "t1": 9.087
+     },
+     {
+      "w": "fifty",
+      "t0": 9.087,
+      "t1": 9.483
+     },
+     {
+      "w": "cartoon",
+      "t0": 9.483,
+      "t1": 9.991
+     }
+    ]
+   },
+   {
+    "t0": 9.991,
+    "t1": 11.396,
+    "words": [
+     {
+      "w": "episodes",
+      "t0": 9.991,
+      "t1": 10.555
+     },
+     {
+      "w": "a",
+      "t0": 10.555,
+      "t1": 10.725
+     },
+     {
+      "w": "month,",
+      "t0": 10.725,
+      "t1": 11.346
+     }
+    ]
+   },
+   {
+    "t0": 11.346,
+    "t1": 12.807,
+    "words": [
+     {
+      "w": "brand",
+      "t0": 11.346,
+      "t1": 11.741
+     },
+     {
+      "w": "kits",
+      "t0": 11.741,
+      "t1": 12.08
+     },
+     {
+      "w": "and",
+      "t0": 12.08,
+      "t1": 12.362
+     },
+     {
+      "w": "every",
+      "t0": 12.362,
+      "t1": 12.757
+     }
+    ]
+   },
+   {
+    "t0": 12.757,
+    "t1": 13.428,
+    "words": [
+     {
+      "w": "style.",
+      "t0": 12.757,
+      "t1": 13.378
+     }
+    ]
+   },
+   {
+    "t0": 13.698,
+    "t1": 14.702,
+    "words": [
+     {
+      "w": "And",
+      "t0": 13.698,
+      "t1": 13.915
+     },
+     {
+      "w": "you",
+      "t0": 13.915,
+      "t1": 14.132
+     },
+     {
+      "w": "can",
+      "t0": 14.132,
+      "t1": 14.348
+     },
+     {
+      "w": "start",
+      "t0": 14.348,
+      "t1": 14.652
+     }
+    ]
+   },
+   {
+    "t0": 14.652,
+    "t1": 15.916,
+    "words": [
+     {
+      "w": "free,",
+      "t0": 14.652,
+      "t1": 15.085
+     },
+     {
+      "w": "with",
+      "t0": 15.085,
+      "t1": 15.345
+     },
+     {
+      "w": "a",
+      "t0": 15.345,
+      "t1": 15.475
+     },
+     {
+      "w": "hundred",
+      "t0": 15.475,
+      "t1": 15.866
+     }
+    ]
+   },
+   {
+    "t0": 15.866,
+    "t1": 16.999000000000002,
+    "words": [
+     {
+      "w": "and",
+      "t0": 15.866,
+      "t1": 16.082
+     },
+     {
+      "w": "fifty",
+      "t0": 16.082,
+      "t1": 16.386
+     },
+     {
+      "w": "credits.",
+      "t0": 16.386,
+      "t1": 16.949
+     }
+    ]
+   },
+   {
+    "t0": 17.269,
+    "t1": 18.652,
+    "words": [
+     {
+      "w": "Compare",
+      "t0": 17.269,
+      "t1": 17.713
+     },
+     {
+      "w": "it",
+      "t0": 17.713,
+      "t1": 17.911
+     },
+     {
+      "w": "yourself.",
+      "t0": 17.911,
+      "t1": 18.602
+     }
+    ]
+   },
+   {
+    "t0": 18.602,
+    "t1": 19.589000000000002,
+    "words": [
+     {
+      "w": "Link",
+      "t0": 18.602,
+      "t1": 18.898
+     },
+     {
+      "w": "in",
+      "t0": 18.898,
+      "t1": 19.095
+     },
+     {
+      "w": "bio.",
+      "t0": 19.095,
+      "t1": 19.539
+     }
+    ]
+   }
+  ]
+ },
+ "yt": {
+  "series": "Dynavids \u00b7 what's inside",
+  "lang": "en-us",
+  "speed": 1.1,
+  "cover": 0.5,
+  "pad": 0.22,
+  "real_footage_required": false,
+  "hook_frame0": true,
+  "id": "d4s2",
+  "date": "2026-12-13",
+  "slot": "S2",
+  "voice": "am_michael",
+  "topic": "Dynavids pricing vs HeyGen, Synthesia and Vyond",
+  "pillar": "Pricing",
+  "qc": {
+   "length": [
+    12,
+    34
+   ]
+  },
+  "scenes": [
+   {
+    "type": "compare",
+    "cols": [
+     {
+      "n": "Dynavids Pro",
+      "hot": true
+     },
+     {
+      "n": "HeyGen Pro"
+     },
+     {
+      "n": "Synthesia Pro"
+     },
+     {
+      "n": "Vyond Starter"
+     }
+    ],
+    "rows": [
+     [
+      "Price / month",
+      "$69",
+      "$49",
+      "$89",
+      "$99"
+     ],
+     [
+      "Free plan",
+      "\u2713",
+      "\u2713",
+      "\u2713",
+      "\u2717"
+     ]
+    ],
+    "note": "List prices, USD, billed monthly. Checked 10 Dec 2026. Promos excluded.",
+    "kick": "Price check \u00b7 Dec 2026",
+    "head": "What do you *pay*?",
+    "say": "Here's what the popular AI video tools cost each month.",
+    "min": 5.6,
+    "nocap": true,
+    "step": 0.6,
+    "t0": 0.0,
+    "t1": 5.6
+   },
+   {
+    "type": "checklist",
+    "title": "Dynavids Pro",
+    "price": "$69/mo",
+    "items": [
+     "3,000 credits a month",
+     "Up to 4K, Max quality tier",
+     "Premium ElevenLabs voices",
+     "50 cartoon episodes, 60 characters",
+     "3 Brand Kits \u00b7 priority queue",
+     "100+ styles \u00b7 AI Reels \u00b7 17 languages"
+    ],
+    "kick": "What $69 includes",
+    "head": "One plan. *A whole studio.*",
+    "say": "Dynavids Pro gets you four K, premium voices, fifty cartoon episodes a month, brand kits and every style.",
+    "min": 6.2,
+    "t0": 5.6,
+    "t1": 13.598
+   },
+   {
+    "type": "stat",
+    "value": 150,
+    "sub": "free credits to start",
+    "sub2": "No plan needed to try it",
+    "kick": "Try before you compare",
+    "head": "Start at *$0*",
+    "say": "And you can start free, with a hundred and fifty credits.",
+    "min": 3.2,
+    "t0": 13.598,
+    "t1": 17.169
+   },
+   {
+    "type": "outro",
+    "head": "",
+    "url": "dynavids.com",
+    "cta": "Start free. Upgrade when it works.",
+    "tag": "Start free \u00b7 150 credits",
+    "say": "Subscribe for honest AI video tool breakdowns.",
+    "min": 2.6,
+    "t0": 17.169,
+    "t1": 20.562
+   }
+  ],
+  "duration": 20.562,
+  "captions": [
+   {
+    "t0": 5.7,
+    "t1": 7.218,
+    "words": [
+     {
+      "w": "Dynavids",
+      "t0": 5.7,
+      "t1": 6.265
+     },
+     {
+      "w": "Pro",
+      "t0": 6.265,
+      "t1": 6.547
+     },
+     {
+      "w": "gets",
+      "t0": 6.547,
+      "t1": 6.886
+     },
+     {
+      "w": "you",
+      "t0": 6.886,
+      "t1": 7.168
+     }
+    ]
+   },
+   {
+    "t0": 7.168,
+    "t1": 8.46,
+    "words": [
+     {
+      "w": "four",
+      "t0": 7.168,
+      "t1": 7.507
+     },
+     {
+      "w": "K,",
+      "t0": 7.507,
+      "t1": 7.902
+     },
+     {
+      "w": "premium",
+      "t0": 7.902,
+      "t1": 8.41
+     }
+    ]
+   },
+   {
+    "t0": 8.41,
+    "t1": 10.041,
+    "words": [
+     {
+      "w": "voices,",
+      "t0": 8.41,
+      "t1": 9.087
+     },
+     {
+      "w": "fifty",
+      "t0": 9.087,
+      "t1": 9.483
+     },
+     {
+      "w": "cartoon",
+      "t0": 9.483,
+      "t1": 9.991
+     }
+    ]
+   },
+   {
+    "t0": 9.991,
+    "t1": 11.396,
+    "words": [
+     {
+      "w": "episodes",
+      "t0": 9.991,
+      "t1": 10.555
+     },
+     {
+      "w": "a",
+      "t0": 10.555,
+      "t1": 10.725
+     },
+     {
+      "w": "month,",
+      "t0": 10.725,
+      "t1": 11.346
+     }
+    ]
+   },
+   {
+    "t0": 11.346,
+    "t1": 12.807,
+    "words": [
+     {
+      "w": "brand",
+      "t0": 11.346,
+      "t1": 11.741
+     },
+     {
+      "w": "kits",
+      "t0": 11.741,
+      "t1": 12.08
+     },
+     {
+      "w": "and",
+      "t0": 12.08,
+      "t1": 12.362
+     },
+     {
+      "w": "every",
+      "t0": 12.362,
+      "t1": 12.757
+     }
+    ]
+   },
+   {
+    "t0": 12.757,
+    "t1": 13.428,
+    "words": [
+     {
+      "w": "style.",
+      "t0": 12.757,
+      "t1": 13.378
+     }
+    ]
+   },
+   {
+    "t0": 13.698,
+    "t1": 14.702,
+    "words": [
+     {
+      "w": "And",
+      "t0": 13.698,
+      "t1": 13.915
+     },
+     {
+      "w": "you",
+      "t0": 13.915,
+      "t1": 14.132
+     },
+     {
+      "w": "can",
+      "t0": 14.132,
+      "t1": 14.348
+     },
+     {
+      "w": "start",
+      "t0": 14.348,
+      "t1": 14.652
+     }
+    ]
+   },
+   {
+    "t0": 14.652,
+    "t1": 15.916,
+    "words": [
+     {
+      "w": "free,",
+      "t0": 14.652,
+      "t1": 15.085
+     },
+     {
+      "w": "with",
+      "t0": 15.085,
+      "t1": 15.345
+     },
+     {
+      "w": "a",
+      "t0": 15.345,
+      "t1": 15.475
+     },
+     {
+      "w": "hundred",
+      "t0": 15.475,
+      "t1": 15.866
+     }
+    ]
+   },
+   {
+    "t0": 15.866,
+    "t1": 16.999000000000002,
+    "words": [
+     {
+      "w": "and",
+      "t0": 15.866,
+      "t1": 16.082
+     },
+     {
+      "w": "fifty",
+      "t0": 16.082,
+      "t1": 16.386
+     },
+     {
+      "w": "credits.",
+      "t0": 16.386,
+      "t1": 16.949
+     }
+    ]
+   },
+   {
+    "t0": 17.269,
+    "t1": 18.613,
+    "words": [
+     {
+      "w": "Subscribe",
+      "t0": 17.269,
+      "t1": 17.862
+     },
+     {
+      "w": "for",
+      "t0": 17.862,
+      "t1": 18.132
+     },
+     {
+      "w": "honest",
+      "t0": 18.132,
+      "t1": 18.563
+     }
+    ]
+   },
+   {
+    "t0": 18.563,
+    "t1": 19.529,
+    "words": [
+     {
+      "w": "AI",
+      "t0": 18.563,
+      "t1": 18.779
+     },
+     {
+      "w": "video",
+      "t0": 18.779,
+      "t1": 19.156
+     },
+     {
+      "w": "tool",
+      "t0": 19.156,
+      "t1": 19.479
+     }
+    ]
+   },
+   {
+    "t0": 19.479,
+    "t1": 20.392,
+    "words": [
+     {
+      "w": "breakdowns.",
+      "t0": 19.479,
+      "t1": 20.342
+     }
+    ]
+   }
+  ]
+ },
+ "li": {
+  "series": "Dynavids \u00b7 what's inside",
+  "lang": "en-us",
+  "speed": 1.1,
+  "cover": 0.5,
+  "pad": 0.22,
+  "real_footage_required": false,
+  "hook_frame0": true,
+  "id": "d4s2",
+  "date": "2026-12-13",
+  "slot": "S2",
+  "voice": "am_michael",
+  "topic": "Dynavids pricing vs HeyGen, Synthesia and Vyond",
+  "pillar": "Pricing",
+  "qc": {
+   "length": [
+    12,
+    34
+   ]
+  },
+  "scenes": [
+   {
+    "type": "compare",
+    "cols": [
+     {
+      "n": "Dynavids Pro",
+      "hot": true
+     },
+     {
+      "n": "HeyGen Pro"
+     },
+     {
+      "n": "Synthesia Pro"
+     },
+     {
+      "n": "Vyond Starter"
+     }
+    ],
+    "rows": [
+     [
+      "Price / month",
+      "$69",
+      "$49",
+      "$89",
+      "$99"
+     ],
+     [
+      "Free plan",
+      "\u2713",
+      "\u2713",
+      "\u2713",
+      "\u2717"
+     ]
+    ],
+    "note": "List prices, USD, billed monthly. Checked 10 Dec 2026. Promos excluded.",
+    "kick": "Price check \u00b7 Dec 2026",
+    "head": "What do you *pay*?",
+    "say": "Here's what the popular AI video tools cost each month.",
+    "min": 5.6,
+    "nocap": true,
+    "step": 0.6,
+    "t0": 0.0,
+    "t1": 5.6
+   },
+   {
+    "type": "checklist",
+    "title": "Dynavids Pro",
+    "price": "$69/mo",
+    "items": [
+     "3,000 credits a month",
+     "Up to 4K, Max quality tier",
+     "Premium ElevenLabs voices",
+     "50 cartoon episodes, 60 characters",
+     "3 Brand Kits \u00b7 priority queue",
+     "100+ styles \u00b7 AI Reels \u00b7 17 languages"
+    ],
+    "kick": "What $69 includes",
+    "head": "One plan. *A whole studio.*",
+    "say": "Dynavids Pro gets you four K, premium voices, fifty cartoon episodes a month, brand kits and every style.",
+    "min": 6.2,
+    "t0": 5.6,
+    "t1": 13.598
+   },
+   {
+    "type": "stat",
+    "value": 150,
+    "sub": "free credits to start",
+    "sub2": "No plan needed to try it",
+    "kick": "Try before you compare",
+    "head": "Start at *$0*",
+    "say": "And you can start free, with a hundred and fifty credits.",
+    "min": 3.2,
+    "t0": 13.598,
+    "t1": 17.169
+   },
+   {
+    "type": "outro",
+    "head": "",
+    "url": "dynavids.com",
+    "cta": "Start free. Upgrade when it works.",
+    "tag": "Start free \u00b7 150 credits",
+    "say": "What does your team pay for video today?",
+    "min": 2.6,
+    "t0": 17.169,
+    "t1": 19.769
+   }
+  ],
+  "duration": 19.769,
+  "captions": [
+   {
+    "t0": 5.7,
+    "t1": 7.218,
+    "words": [
+     {
+      "w": "Dynavids",
+      "t0": 5.7,
+      "t1": 6.265
+     },
+     {
+      "w": "Pro",
+      "t0": 6.265,
+      "t1": 6.547
+     },
+     {
+      "w": "gets",
+      "t0": 6.547,
+      "t1": 6.886
+     },
+     {
+      "w": "you",
+      "t0": 6.886,
+      "t1": 7.168
+     }
+    ]
+   },
+   {
+    "t0": 7.168,
+    "t1": 8.46,
+    "words": [
+     {
+      "w": "four",
+      "t0": 7.168,
+      "t1": 7.507
+     },
+     {
+      "w": "K,",
+      "t0": 7.507,
+      "t1": 7.902
+     },
+     {
+      "w": "premium",
+      "t0": 7.902,
+      "t1": 8.41
+     }
+    ]
+   },
+   {
+    "t0": 8.41,
+    "t1": 10.041,
+    "words": [
+     {
+      "w": "voices,",
+      "t0": 8.41,
+      "t1": 9.087
+     },
+     {
+      "w": "fifty",
+      "t0": 9.087,
+      "t1": 9.483
+     },
+     {
+      "w": "cartoon",
+      "t0": 9.483,
+      "t1": 9.991
+     }
+    ]
+   },
+   {
+    "t0": 9.991,
+    "t1": 11.396,
+    "words": [
+     {
+      "w": "episodes",
+      "t0": 9.991,
+      "t1": 10.555
+     },
+     {
+      "w": "a",
+      "t0": 10.555,
+      "t1": 10.725
+     },
+     {
+      "w": "month,",
+      "t0": 10.725,
+      "t1": 11.346
+     }
+    ]
+   },
+   {
+    "t0": 11.346,
+    "t1": 12.807,
+    "words": [
+     {
+      "w": "brand",
+      "t0": 11.346,
+      "t1": 11.741
+     },
+     {
+      "w": "kits",
+      "t0": 11.741,
+      "t1": 12.08
+     },
+     {
+      "w": "and",
+      "t0": 12.08,
+      "t1": 12.362
+     },
+     {
+      "w": "every",
+      "t0": 12.362,
+      "t1": 12.757
+     }
+    ]
+   },
+   {
+    "t0": 12.757,
+    "t1": 13.428,
+    "words": [
+     {
+      "w": "style.",
+      "t0": 12.757,
+      "t1": 13.378
+     }
+    ]
+   },
+   {
+    "t0": 13.698,
+    "t1": 14.702,
+    "words": [
+     {
+      "w": "And",
+      "t0": 13.698,
+      "t1": 13.915
+     },
+     {
+      "w": "you",
+      "t0": 13.915,
+      "t1": 14.132
+     },
+     {
+      "w": "can",
+      "t0": 14.132,
+      "t1": 14.348
+     },
+     {
+      "w": "start",
+      "t0": 14.348,
+      "t1": 14.652
+     }
+    ]
+   },
+   {
+    "t0": 14.652,
+    "t1": 15.916,
+    "words": [
+     {
+      "w": "free,",
+      "t0": 14.652,
+      "t1": 15.085
+     },
+     {
+      "w": "with",
+      "t0": 15.085,
+      "t1": 15.345
+     },
+     {
+      "w": "a",
+      "t0": 15.345,
+      "t1": 15.475
+     },
+     {
+      "w": "hundred",
+      "t0": 15.475,
+      "t1": 15.866
+     }
+    ]
+   },
+   {
+    "t0": 15.866,
+    "t1": 16.999000000000002,
+    "words": [
+     {
+      "w": "and",
+      "t0": 15.866,
+      "t1": 16.082
+     },
+     {
+      "w": "fifty",
+      "t0": 16.082,
+      "t1": 16.386
+     },
+     {
+      "w": "credits.",
+      "t0": 16.386,
+      "t1": 16.949
+     }
+    ]
+   },
+   {
+    "t0": 17.269,
+    "t1": 18.242,
+    "words": [
+     {
+      "w": "What",
+      "t0": 17.269,
+      "t1": 17.5
+     },
+     {
+      "w": "does",
+      "t0": 17.5,
+      "t1": 17.731
+     },
+     {
+      "w": "your",
+      "t0": 17.731,
+      "t1": 17.961
+     },
+     {
+      "w": "team",
+      "t0": 17.961,
+      "t1": 18.192
+     }
+    ]
+   },
+   {
+    "t0": 18.192,
+    "t1": 19.319,
+    "words": [
+     {
+      "w": "pay",
+      "t0": 18.192,
+      "t1": 18.384
+     },
+     {
+      "w": "for",
+      "t0": 18.384,
+      "t1": 18.577
+     },
+     {
+      "w": "video",
+      "t0": 18.577,
+      "t1": 18.846
+     },
+     {
+      "w": "today?",
+      "t0": 18.846,
+      "t1": 19.269
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,813 @@
+{
+ "ig": {
+  "series": "Dynavids \u00b7 what's inside",
+  "lang": "en-us",
+  "speed": 1.1,
+  "cover": 0.5,
+  "pad": 0.22,
+  "real_footage_required": false,
+  "hook_frame0": true,
+  "id": "d7s3",
+  "date": "2026-12-16",
+  "slot": "S3",
+  "voice": "af_heart",
+  "topic": "Free to Business: every Dynavids plan",
+  "pillar": "Plans",
+  "qc": {
+   "length": [
+    12,
+    34
+   ]
+  },
+  "scenes": [
+   {
+    "type": "bars",
+    "items": [
+     [
+      "Free",
+      150,
+      "150 once"
+     ],
+     [
+      "Lite $12",
+      300,
+      "300"
+     ],
+     [
+      "Starter $29",
+      1000,
+      "1,000"
+     ],
+     [
+      "Pro $69",
+      3000,
+      "3,000"
+     ],
+     [
+      "Studio $149",
+      8000,
+      "8,000"
+     ],
+     [
+      "Business $349",
+      20000,
+      "20,000"
+     ]
+    ],
+    "kick": "Credits per month \u00b7 billed monthly",
+    "head": "A plan for *every size*",
+    "say": "From a free trial to twenty thousand credits a month.",
+    "min": 5.0,
+    "nocap": true,
+    "t0": 0.0,
+    "t1": 5.0
+   },
+   {
+    "type": "compare",
+    "cols": [
+     {
+      "n": "Free"
+     },
+     {
+      "n": "Starter"
+     },
+     {
+      "n": "Pro",
+      "hot": true
+     },
+     {
+      "n": "Business"
+     }
+    ],
+    "rows": [
+     [
+      "Max quality",
+      "480p",
+      "1080p",
+      "4K",
+      "4K"
+     ],
+     [
+      "Episodes / mo",
+      "1",
+      "15",
+      "50",
+      "500"
+     ],
+     [
+      "Brand Kits",
+      "0",
+      "1",
+      "3",
+      "25"
+     ],
+     [
+      "At once",
+      "1",
+      "1",
+      "2",
+      "8"
+     ]
+    ],
+    "kick": "Side by side",
+    "head": "Pick your *plan*",
+    "say": "Higher plans add four K, more episodes, more brand kits and faster parallel rendering.",
+    "min": 6.0,
+    "step": 0.5,
+    "t0": 5.0,
+    "t1": 11.0
+   },
+   {
+    "type": "outro",
+    "head": "",
+    "url": "dynavids.com",
+    "cta": "Type a topic. Get the video.",
+    "tag": "Start free \u00b7 150 credits",
+    "say": "Start free. Link in bio.",
+    "min": 2.6,
+    "t0": 11.0,
+    "t1": 13.6
+   }
+  ],
+  "duration": 13.6,
+  "captions": [
+   {
+    "t0": 5.1,
+    "t1": 6.406,
+    "words": [
+     {
+      "w": "Higher",
+      "t0": 5.1,
+      "t1": 5.486
+     },
+     {
+      "w": "plans",
+      "t0": 5.486,
+      "t1": 5.825
+     },
+     {
+      "w": "add",
+      "t0": 5.825,
+      "t1": 6.066
+     },
+     {
+      "w": "four",
+      "t0": 6.066,
+      "t1": 6.356
+     }
+    ]
+   },
+   {
+    "t0": 6.356,
+    "t1": 8.0,
+    "words": [
+     {
+      "w": "K,",
+      "t0": 6.356,
+      "t1": 6.694
+     },
+     {
+      "w": "more",
+      "t0": 6.694,
+      "t1": 6.984
+     },
+     {
+      "w": "episodes,",
+      "t0": 6.984,
+      "t1": 7.66
+     },
+     {
+      "w": "more",
+      "t0": 7.66,
+      "t1": 7.95
+     }
+    ]
+   },
+   {
+    "t0": 7.95,
+    "t1": 9.256,
+    "words": [
+     {
+      "w": "brand",
+      "t0": 7.95,
+      "t1": 8.288
+     },
+     {
+      "w": "kits",
+      "t0": 8.288,
+      "t1": 8.578
+     },
+     {
+      "w": "and",
+      "t0": 8.578,
+      "t1": 8.82
+     },
+     {
+      "w": "faster",
+      "t0": 8.82,
+      "t1": 9.206
+     }
+    ]
+   },
+   {
+    "t0": 9.206,
+    "t1": 10.464,
+    "words": [
+     {
+      "w": "parallel",
+      "t0": 9.206,
+      "t1": 9.689
+     },
+     {
+      "w": "rendering.",
+      "t0": 9.689,
+      "t1": 10.414
+     }
+    ]
+   },
+   {
+    "t0": 11.1,
+    "t1": 11.972000000000001,
+    "words": [
+     {
+      "w": "Start",
+      "t0": 11.1,
+      "t1": 11.439
+     },
+     {
+      "w": "free.",
+      "t0": 11.439,
+      "t1": 11.922
+     }
+    ]
+   },
+   {
+    "t0": 11.922,
+    "t1": 12.892000000000001,
+    "words": [
+     {
+      "w": "Link",
+      "t0": 11.922,
+      "t1": 12.213
+     },
+     {
+      "w": "in",
+      "t0": 12.213,
+      "t1": 12.406
+     },
+     {
+      "w": "bio.",
+      "t0": 12.406,
+      "t1": 12.842
+     }
+    ]
+   }
+  ]
+ },
+ "yt": {
+  "series": "Dynavids \u00b7 what's inside",
+  "lang": "en-us",
+  "speed": 1.1,
+  "cover": 0.5,
+  "pad": 0.22,
+  "real_footage_required": false,
+  "hook_frame0": true,
+  "id": "d7s3",
+  "date": "2026-12-16",
+  "slot": "S3",
+  "voice": "af_heart",
+  "topic": "Free to Business: every Dynavids plan",
+  "pillar": "Plans",
+  "qc": {
+   "length": [
+    12,
+    34
+   ]
+  },
+  "scenes": [
+   {
+    "type": "bars",
+    "items": [
+     [
+      "Free",
+      150,
+      "150 once"
+     ],
+     [
+      "Lite $12",
+      300,
+      "300"
+     ],
+     [
+      "Starter $29",
+      1000,
+      "1,000"
+     ],
+     [
+      "Pro $69",
+      3000,
+      "3,000"
+     ],
+     [
+      "Studio $149",
+      8000,
+      "8,000"
+     ],
+     [
+      "Business $349",
+      20000,
+      "20,000"
+     ]
+    ],
+    "kick": "Credits per month \u00b7 billed monthly",
+    "head": "A plan for *every size*",
+    "say": "From a free trial to twenty thousand credits a month.",
+    "min": 5.0,
+    "nocap": true,
+    "t0": 0.0,
+    "t1": 5.0
+   },
+   {
+    "type": "compare",
+    "cols": [
+     {
+      "n": "Free"
+     },
+     {
+      "n": "Starter"
+     },
+     {
+      "n": "Pro",
+      "hot": true
+     },
+     {
+      "n": "Business"
+     }
+    ],
+    "rows": [
+     [
+      "Max quality",
+      "480p",
+      "1080p",
+      "4K",
+      "4K"
+     ],
+     [
+      "Episodes / mo",
+      "1",
+      "15",
+      "50",
+      "500"
+     ],
+     [
+      "Brand Kits",
+      "0",
+      "1",
+      "3",
+      "25"
+     ],
+     [
+      "At once",
+      "1",
+      "1",
+      "2",
+      "8"
+     ]
+    ],
+    "kick": "Side by side",
+    "head": "Pick your *plan*",
+    "say": "Higher plans add four K, more episodes, more brand kits and faster parallel rendering.",
+    "min": 6.0,
+    "step": 0.5,
+    "t0": 5.0,
+    "t1": 11.0
+   },
+   {
+    "type": "outro",
+    "head": "",
+    "url": "dynavids.com",
+    "cta": "Type a topic. Get the video.",
+    "tag": "Start free \u00b7 150 credits",
+    "say": "Subscribe and start free.",
+    "min": 2.6,
+    "t0": 11.0,
+    "t1": 13.6
+   }
+  ],
+  "duration": 13.6,
+  "captions": [
+   {
+    "t0": 5.1,
+    "t1": 6.406,
+    "words": [
+     {
+      "w": "Higher",
+      "t0": 5.1,
+      "t1": 5.486
+     },
+     {
+      "w": "plans",
+      "t0": 5.486,
+      "t1": 5.825
+     },
+     {
+      "w": "add",
+      "t0": 5.825,
+      "t1": 6.066
+     },
+     {
+      "w": "four",
+      "t0": 6.066,
+      "t1": 6.356
+     }
+    ]
+   },
+   {
+    "t0": 6.356,
+    "t1": 8.0,
+    "words": [
+     {
+      "w": "K,",
+      "t0": 6.356,
+      "t1": 6.694
+     },
+     {
+      "w": "more",
+      "t0": 6.694,
+      "t1": 6.984
+     },
+     {
+      "w": "episodes,",
+      "t0": 6.984,
+      "t1": 7.66
+     },
+     {
+      "w": "more",
+      "t0": 7.66,
+      "t1": 7.95
+     }
+    ]
+   },
+   {
+    "t0": 7.95,
+    "t1": 9.256,
+    "words": [
+     {
+      "w": "brand",
+      "t0": 7.95,
+      "t1": 8.288
+     },
+     {
+      "w": "kits",
+      "t0": 8.288,
+      "t1": 8.578
+     },
+     {
+      "w": "and",
+      "t0": 8.578,
+      "t1": 8.82
+     },
+     {
+      "w": "faster",
+      "t0": 8.82,
+      "t1": 9.206
+     }
+    ]
+   },
+   {
+    "t0": 9.206,
+    "t1": 10.464,
+    "words": [
+     {
+      "w": "parallel",
+      "t0": 9.206,
+      "t1": 9.689
+     },
+     {
+      "w": "rendering.",
+      "t0": 9.689,
+      "t1": 10.414
+     }
+    ]
+   },
+   {
+    "t0": 11.1,
+    "t1": 12.13,
+    "words": [
+     {
+      "w": "Subscribe",
+      "t0": 11.1,
+      "t1": 11.569
+     },
+     {
+      "w": "and",
+      "t0": 11.569,
+      "t1": 11.782
+     },
+     {
+      "w": "start",
+      "t0": 11.782,
+      "t1": 12.08
+     }
+    ]
+   },
+   {
+    "t0": 12.08,
+    "t1": 12.556000000000001,
+    "words": [
+     {
+      "w": "free.",
+      "t0": 12.08,
+      "t1": 12.506
+     }
+    ]
+   }
+  ]
+ },
+ "li": {
+  "series": "Dynavids \u00b7 what's inside",
+  "lang": "en-us",
+  "speed": 1.1,
+  "cover": 0.5,
+  "pad": 0.22,
+  "real_footage_required": false,
+  "hook_frame0": true,
+  "id": "d7s3",
+  "date": "2026-12-16",
+  "slot": "S3",
+  "voice": "af_heart",
+  "topic": "Free to Business: every Dynavids plan",
+  "pillar": "Plans",
+  "qc": {
+   "length": [
+    12,
+    34
+   ]
+  },
+  "scenes": [
+   {
+    "type": "bars",
+    "items": [
+     [
+      "Free",
+      150,
+      "150 once"
+     ],
+     [
+      "Lite $12",
+      300,
+      "300"
+     ],
+     [
+      "Starter $29",
+      1000,
+      "1,000"
+     ],
+     [
+      "Pro $69",
+      3000,
+      "3,000"
+     ],
+     [
+      "Studio $149",
+      8000,
+      "8,000"
+     ],
+     [
+      "Business $349",
+      20000,
+      "20,000"
+     ]
+    ],
+    "kick": "Credits per month \u00b7 billed monthly",
+    "head": "A plan for *every size*",
+    "say": "From a free trial to twenty thousand credits a month.",
+    "min": 5.0,
+    "nocap": true,
+    "t0": 0.0,
+    "t1": 5.0
+   },
+   {
+    "type": "compare",
+    "cols": [
+     {
+      "n": "Free"
+     },
+     {
+      "n": "Starter"
+     },
+     {
+      "n": "Pro",
+      "hot": true
+     },
+     {
+      "n": "Business"
+     }
+    ],
+    "rows": [
+     [
+      "Max quality",
+      "480p",
+      "1080p",
+      "4K",
+      "4K"
+     ],
+     [
+      "Episodes / mo",
+      "1",
+      "15",
+      "50",
+      "500"
+     ],
+     [
+      "Brand Kits",
+      "0",
+      "1",
+      "3",
+      "25"
+     ],
+     [
+      "At once",
+      "1",
+      "1",
+      "2",
+      "8"
+     ]
+    ],
+    "kick": "Side by side",
+    "head": "Pick your *plan*",
+    "say": "Higher plans add four K, more episodes, more brand kits and faster parallel rendering.",
+    "min": 6.0,
+    "step": 0.5,
+    "t0": 5.0,
+    "t1": 11.0
+   },
+   {
+    "type": "outro",
+    "head": "",
+    "url": "dynavids.com",
+    "cta": "Type a topic. Get the video.",
+    "tag": "Start free \u00b7 150 credits",
+    "say": "Start free. Upgrade when it works for you.",
+    "min": 2.6,
+    "t0": 11.0,
+    "t1": 13.6
+   }
+  ],
+  "duration": 13.6,
+  "captions": [
+   {
+    "t0": 5.1,
+    "t1": 6.406,
+    "words": [
+     {
+      "w": "Higher",
+      "t0": 5.1,
+      "t1": 5.486
+     },
+     {
+      "w": "plans",
+      "t0": 5.486,
+      "t1": 5.825
+     },
+     {
+      "w": "add",
+      "t0": 5.825,
+      "t1": 6.066
+     },
+     {
+      "w": "four",
+      "t0": 6.066,
+      "t1": 6.356
+     }
+    ]
+   },
+   {
+    "t0": 6.356,
+    "t1": 8.0,
+    "words": [
+     {
+      "w": "K,",
+      "t0": 6.356,
+      "t1": 6.694
+     },
+     {
+      "w": "more",
+      "t0": 6.694,
+      "t1": 6.984
+     },
+     {
+      "w": "episodes,",
+      "t0": 6.984,
+      "t1": 7.66
+     },
+     {
+      "w": "more",
+      "t0": 7.66,
+      "t1": 7.95
+     }
+    ]
+   },
+   {
+    "t0": 7.95,
+    "t1": 9.256,
+    "words": [
+     {
+      "w": "brand",
+      "t0": 7.95,
+      "t1": 8.288
+     },
+     {
+      "w": "kits",
+      "t0": 8.288,
+      "t1": 8.578
+     },
+     {
+      "w": "and",
+      "t0": 8.578,
+      "t1": 8.82
+     },
+     {
+      "w": "faster",
+      "t0": 8.82,
+      "t1": 9.206
+     }
+    ]
+   },
+   {
+    "t0": 9.206,
+    "t1": 10.464,
+    "words": [
+     {
+      "w": "parallel",
+      "t0": 9.206,
+      "t1": 9.689
+     },
+     {
+      "w": "rendering.",
+      "t0": 9.689,
+      "t1": 10.414
+     }
+    ]
+   },
+   {
+    "t0": 11.1,
+    "t1": 11.819,
+    "words": [
+     {
+      "w": "Start",
+      "t0": 11.1,
+      "t1": 11.375
+     },
+     {
+      "w": "free.",
+      "t0": 11.375,
+      "t1": 11.769
+     }
+    ]
+   },
+   {
+    "t0": 11.769,
+    "t1": 12.842,
+    "words": [
+     {
+      "w": "Upgrade",
+      "t0": 11.769,
+      "t1": 12.123
+     },
+     {
+      "w": "when",
+      "t0": 12.123,
+      "t1": 12.359
+     },
+     {
+      "w": "it",
+      "t0": 12.359,
+      "t1": 12.516
+     },
+     {
+      "w": "works",
+      "t0": 12.516,
+      "t1": 12.792
+     }
+    ]
+   },
+   {
+    "t0": 12.792,
+    "t1": 13.392000000000001,
+    "words": [
+     {
+      "w": "for",
+      "t0": 12.792,
+      "t1": 12.988
+     },
+     {
+      "w": "you.",
+      "t0": 12.988,
+      "t1": 13.342
+     }
+    ]
+   }
+  ]
+ }
+}

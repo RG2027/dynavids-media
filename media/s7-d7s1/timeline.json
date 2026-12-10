@@ -1,0 +1,700 @@
+{
+ "ig": {
+  "series": "Dynavids \u00b7 what's inside",
+  "lang": "en-us",
+  "speed": 1.1,
+  "cover": 0.5,
+  "pad": 0.22,
+  "real_footage_required": true,
+  "hook_frame0": true,
+  "id": "d7s1",
+  "date": "2026-12-16",
+  "slot": "S1",
+  "voice": "bf_emma",
+  "topic": "Start free: what 150 credits get you",
+  "pillar": "Start",
+  "qc": {
+   "length": [
+    12,
+    34
+   ]
+  },
+  "scenes": [
+   {
+    "type": "stat",
+    "value": 150,
+    "sub": "free credits",
+    "sub2": "One-time, to try everything",
+    "kick": "Dynavids Free Trial",
+    "head": "Your first video: *$0*",
+    "say": "A hundred and fifty free credits.",
+    "nocap": true,
+    "min": 3.2,
+    "count": 0.4,
+    "t0": 0.0,
+    "t1": 3.2
+   },
+   {
+    "type": "checklist",
+    "items": [
+     "About 1 minute of video",
+     "1 Story Studio episode, 2 characters",
+     "Adaptive, Mixed and Custom looks",
+     "Auto Mode and Manual Mode",
+     "Up to 480p, with watermark"
+    ],
+    "kick": "Free Trial includes",
+    "head": "Try *everything*",
+    "say": "About a minute of video, a cartoon episode with two characters, Auto and Manual Mode.",
+    "min": 5.2,
+    "t0": 3.2,
+    "t1": 8.4
+   },
+   {
+    "type": "clip",
+    "kick": "Real output",
+    "head": "Then *make this*",
+    "clip": {
+     "src": "../../inputs/verified/r3d-story.mp4",
+     "start": 1.0,
+     "dur": 3.2
+    },
+    "say": "Then make videos like this.",
+    "nocap": true,
+    "min": 3.2,
+    "t0": 8.4,
+    "t1": 11.6
+   },
+   {
+    "type": "outro",
+    "head": "",
+    "url": "dynavids.com",
+    "cta": "Type a topic. Get the video.",
+    "tag": "Start free \u00b7 150 credits",
+    "say": "Start free today. Link in bio.",
+    "min": 2.6,
+    "t0": 11.6,
+    "t1": 14.2
+   }
+  ],
+  "duration": 14.2,
+  "captions": [
+   {
+    "t0": 3.3,
+    "t1": 4.2749999999999995,
+    "words": [
+     {
+      "w": "About",
+      "t0": 3.3,
+      "t1": 3.594
+     },
+     {
+      "w": "a",
+      "t0": 3.594,
+      "t1": 3.72
+     },
+     {
+      "w": "minute",
+      "t0": 3.72,
+      "t1": 4.057
+     },
+     {
+      "w": "of",
+      "t0": 4.057,
+      "t1": 4.225
+     }
+    ]
+   },
+   {
+    "t0": 4.225,
+    "t1": 5.241,
+    "words": [
+     {
+      "w": "video,",
+      "t0": 4.225,
+      "t1": 4.687
+     },
+     {
+      "w": "a",
+      "t0": 4.687,
+      "t1": 4.813
+     },
+     {
+      "w": "cartoon",
+      "t0": 4.813,
+      "t1": 5.191
+     }
+    ]
+   },
+   {
+    "t0": 5.191,
+    "t1": 6.082,
+    "words": [
+     {
+      "w": "episode",
+      "t0": 5.191,
+      "t1": 5.57
+     },
+     {
+      "w": "with",
+      "t0": 5.57,
+      "t1": 5.822
+     },
+     {
+      "w": "two",
+      "t0": 5.822,
+      "t1": 6.032
+     }
+    ]
+   },
+   {
+    "t0": 6.032,
+    "t1": 7.217,
+    "words": [
+     {
+      "w": "characters,",
+      "t0": 6.032,
+      "t1": 6.705
+     },
+     {
+      "w": "Auto",
+      "t0": 6.705,
+      "t1": 6.957
+     },
+     {
+      "w": "and",
+      "t0": 6.957,
+      "t1": 7.167
+     }
+    ]
+   },
+   {
+    "t0": 7.167,
+    "t1": 7.974,
+    "words": [
+     {
+      "w": "Manual",
+      "t0": 7.167,
+      "t1": 7.503
+     },
+     {
+      "w": "Mode.",
+      "t0": 7.503,
+      "t1": 7.924
+     }
+    ]
+   },
+   {
+    "t0": 11.7,
+    "t1": 12.908000000000001,
+    "words": [
+     {
+      "w": "Start",
+      "t0": 11.7,
+      "t1": 12.038
+     },
+     {
+      "w": "free",
+      "t0": 12.038,
+      "t1": 12.327
+     },
+     {
+      "w": "today.",
+      "t0": 12.327,
+      "t1": 12.858
+     }
+    ]
+   },
+   {
+    "t0": 12.858,
+    "t1": 13.824,
+    "words": [
+     {
+      "w": "Link",
+      "t0": 12.858,
+      "t1": 13.147
+     },
+     {
+      "w": "in",
+      "t0": 13.147,
+      "t1": 13.34
+     },
+     {
+      "w": "bio.",
+      "t0": 13.34,
+      "t1": 13.774
+     }
+    ]
+   }
+  ]
+ },
+ "yt": {
+  "series": "Dynavids \u00b7 what's inside",
+  "lang": "en-us",
+  "speed": 1.1,
+  "cover": 0.5,
+  "pad": 0.22,
+  "real_footage_required": true,
+  "hook_frame0": true,
+  "id": "d7s1",
+  "date": "2026-12-16",
+  "slot": "S1",
+  "voice": "bf_emma",
+  "topic": "Start free: what 150 credits get you",
+  "pillar": "Start",
+  "qc": {
+   "length": [
+    12,
+    34
+   ]
+  },
+  "scenes": [
+   {
+    "type": "stat",
+    "value": 150,
+    "sub": "free credits",
+    "sub2": "One-time, to try everything",
+    "kick": "Dynavids Free Trial",
+    "head": "Your first video: *$0*",
+    "say": "A hundred and fifty free credits.",
+    "nocap": true,
+    "min": 3.2,
+    "count": 0.4,
+    "t0": 0.0,
+    "t1": 3.2
+   },
+   {
+    "type": "checklist",
+    "items": [
+     "About 1 minute of video",
+     "1 Story Studio episode, 2 characters",
+     "Adaptive, Mixed and Custom looks",
+     "Auto Mode and Manual Mode",
+     "Up to 480p, with watermark"
+    ],
+    "kick": "Free Trial includes",
+    "head": "Try *everything*",
+    "say": "About a minute of video, a cartoon episode with two characters, Auto and Manual Mode.",
+    "min": 5.2,
+    "t0": 3.2,
+    "t1": 8.4
+   },
+   {
+    "type": "clip",
+    "kick": "Real output",
+    "head": "Then *make this*",
+    "clip": {
+     "src": "../../inputs/verified/r3d-story.mp4",
+     "start": 1.0,
+     "dur": 3.2
+    },
+    "say": "Then make videos like this.",
+    "nocap": true,
+    "min": 3.2,
+    "t0": 8.4,
+    "t1": 11.6
+   },
+   {
+    "type": "outro",
+    "head": "",
+    "url": "dynavids.com",
+    "cta": "Type a topic. Get the video.",
+    "tag": "Start free \u00b7 150 credits",
+    "say": "Subscribe and start free.",
+    "min": 2.6,
+    "t0": 11.6,
+    "t1": 14.2
+   }
+  ],
+  "duration": 14.2,
+  "captions": [
+   {
+    "t0": 3.3,
+    "t1": 4.2749999999999995,
+    "words": [
+     {
+      "w": "About",
+      "t0": 3.3,
+      "t1": 3.594
+     },
+     {
+      "w": "a",
+      "t0": 3.594,
+      "t1": 3.72
+     },
+     {
+      "w": "minute",
+      "t0": 3.72,
+      "t1": 4.057
+     },
+     {
+      "w": "of",
+      "t0": 4.057,
+      "t1": 4.225
+     }
+    ]
+   },
+   {
+    "t0": 4.225,
+    "t1": 5.241,
+    "words": [
+     {
+      "w": "video,",
+      "t0": 4.225,
+      "t1": 4.687
+     },
+     {
+      "w": "a",
+      "t0": 4.687,
+      "t1": 4.813
+     },
+     {
+      "w": "cartoon",
+      "t0": 4.813,
+      "t1": 5.191
+     }
+    ]
+   },
+   {
+    "t0": 5.191,
+    "t1": 6.082,
+    "words": [
+     {
+      "w": "episode",
+      "t0": 5.191,
+      "t1": 5.57
+     },
+     {
+      "w": "with",
+      "t0": 5.57,
+      "t1": 5.822
+     },
+     {
+      "w": "two",
+      "t0": 5.822,
+      "t1": 6.032
+     }
+    ]
+   },
+   {
+    "t0": 6.032,
+    "t1": 7.217,
+    "words": [
+     {
+      "w": "characters,",
+      "t0": 6.032,
+      "t1": 6.705
+     },
+     {
+      "w": "Auto",
+      "t0": 6.705,
+      "t1": 6.957
+     },
+     {
+      "w": "and",
+      "t0": 6.957,
+      "t1": 7.167
+     }
+    ]
+   },
+   {
+    "t0": 7.167,
+    "t1": 7.974,
+    "words": [
+     {
+      "w": "Manual",
+      "t0": 7.167,
+      "t1": 7.503
+     },
+     {
+      "w": "Mode.",
+      "t0": 7.503,
+      "t1": 7.924
+     }
+    ]
+   },
+   {
+    "t0": 11.7,
+    "t1": 12.822000000000001,
+    "words": [
+     {
+      "w": "Subscribe",
+      "t0": 11.7,
+      "t1": 12.213
+     },
+     {
+      "w": "and",
+      "t0": 12.213,
+      "t1": 12.446
+     },
+     {
+      "w": "start",
+      "t0": 12.446,
+      "t1": 12.772
+     }
+    ]
+   },
+   {
+    "t0": 12.772,
+    "t1": 13.288,
+    "words": [
+     {
+      "w": "free.",
+      "t0": 12.772,
+      "t1": 13.238
+     }
+    ]
+   }
+  ]
+ },
+ "li": {
+  "series": "Dynavids \u00b7 what's inside",
+  "lang": "en-us",
+  "speed": 1.1,
+  "cover": 0.5,
+  "pad": 0.22,
+  "real_footage_required": true,
+  "hook_frame0": true,
+  "id": "d7s1",
+  "date": "2026-12-16",
+  "slot": "S1",
+  "voice": "bf_emma",
+  "topic": "Start free: what 150 credits get you",
+  "pillar": "Start",
+  "qc": {
+   "length": [
+    12,
+    34
+   ]
+  },
+  "scenes": [
+   {
+    "type": "stat",
+    "value": 150,
+    "sub": "free credits",
+    "sub2": "One-time, to try everything",
+    "kick": "Dynavids Free Trial",
+    "head": "Your first video: *$0*",
+    "say": "A hundred and fifty free credits.",
+    "nocap": true,
+    "min": 3.2,
+    "count": 0.4,
+    "t0": 0.0,
+    "t1": 3.2
+   },
+   {
+    "type": "checklist",
+    "items": [
+     "About 1 minute of video",
+     "1 Story Studio episode, 2 characters",
+     "Adaptive, Mixed and Custom looks",
+     "Auto Mode and Manual Mode",
+     "Up to 480p, with watermark"
+    ],
+    "kick": "Free Trial includes",
+    "head": "Try *everything*",
+    "say": "About a minute of video, a cartoon episode with two characters, Auto and Manual Mode.",
+    "min": 5.2,
+    "t0": 3.2,
+    "t1": 8.4
+   },
+   {
+    "type": "clip",
+    "kick": "Real output",
+    "head": "Then *make this*",
+    "clip": {
+     "src": "../../inputs/verified/r3d-story.mp4",
+     "start": 1.0,
+     "dur": 3.2
+    },
+    "say": "Then make videos like this.",
+    "nocap": true,
+    "min": 3.2,
+    "t0": 8.4,
+    "t1": 11.6
+   },
+   {
+    "type": "outro",
+    "head": "",
+    "url": "dynavids.com",
+    "cta": "Type a topic. Get the video.",
+    "tag": "Start free \u00b7 150 credits",
+    "say": "What's the first topic you'd turn into a video?",
+    "min": 2.6,
+    "t0": 11.6,
+    "t1": 14.2
+   }
+  ],
+  "duration": 14.2,
+  "captions": [
+   {
+    "t0": 3.3,
+    "t1": 4.2749999999999995,
+    "words": [
+     {
+      "w": "About",
+      "t0": 3.3,
+      "t1": 3.594
+     },
+     {
+      "w": "a",
+      "t0": 3.594,
+      "t1": 3.72
+     },
+     {
+      "w": "minute",
+      "t0": 3.72,
+      "t1": 4.057
+     },
+     {
+      "w": "of",
+      "t0": 4.057,
+      "t1": 4.225
+     }
+    ]
+   },
+   {
+    "t0": 4.225,
+    "t1": 5.241,
+    "words": [
+     {
+      "w": "video,",
+      "t0": 4.225,
+      "t1": 4.687
+     },
+     {
+      "w": "a",
+      "t0": 4.687,
+      "t1": 4.813
+     },
+     {
+      "w": "cartoon",
+      "t0": 4.813,
+      "t1": 5.191
+     }
+    ]
+   },
+   {
+    "t0": 5.191,
+    "t1": 6.082,
+    "words": [
+     {
+      "w": "episode",
+      "t0": 5.191,
+      "t1": 5.57
+     },
+     {
+      "w": "with",
+      "t0": 5.57,
+      "t1": 5.822
+     },
+     {
+      "w": "two",
+      "t0": 5.822,
+      "t1": 6.032
+     }
+    ]
+   },
+   {
+    "t0": 6.032,
+    "t1": 7.217,
+    "words": [
+     {
+      "w": "characters,",
+      "t0": 6.032,
+      "t1": 6.705
+     },
+     {
+      "w": "Auto",
+      "t0": 6.705,
+      "t1": 6.957
+     },
+     {
+      "w": "and",
+      "t0": 6.957,
+      "t1": 7.167
+     }
+    ]
+   },
+   {
+    "t0": 7.167,
+    "t1": 7.974,
+    "words": [
+     {
+      "w": "Manual",
+      "t0": 7.167,
+      "t1": 7.503
+     },
+     {
+      "w": "Mode.",
+      "t0": 7.503,
+      "t1": 7.924
+     }
+    ]
+   },
+   {
+    "t0": 11.7,
+    "t1": 12.739,
+    "words": [
+     {
+      "w": "What's",
+      "t0": 11.7,
+      "t1": 11.966
+     },
+     {
+      "w": "the",
+      "t0": 11.966,
+      "t1": 12.156
+     },
+     {
+      "w": "first",
+      "t0": 12.156,
+      "t1": 12.423
+     },
+     {
+      "w": "topic",
+      "t0": 12.423,
+      "t1": 12.689
+     }
+    ]
+   },
+   {
+    "t0": 12.689,
+    "t1": 13.538,
+    "words": [
+     {
+      "w": "you'd",
+      "t0": 12.689,
+      "t1": 12.917
+     },
+     {
+      "w": "turn",
+      "t0": 12.917,
+      "t1": 13.145
+     },
+     {
+      "w": "into",
+      "t0": 13.145,
+      "t1": 13.373
+     },
+     {
+      "w": "a",
+      "t0": 13.373,
+      "t1": 13.488
+     }
+    ]
+   },
+   {
+    "t0": 13.488,
+    "t1": 13.956000000000001,
+    "words": [
+     {
+      "w": "video?",
+      "t0": 13.488,
+      "t1": 13.906
+     }
+    ]
+   }
+  ]
+ }
+}

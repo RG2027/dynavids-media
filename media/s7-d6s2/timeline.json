@@ -1,0 +1,789 @@
+{
+ "ig": {
+  "series": "Dynavids \u00b7 what's inside",
+  "lang": "en-us",
+  "speed": 1.1,
+  "cover": 0.5,
+  "pad": 0.22,
+  "real_footage_required": true,
+  "hook_frame0": true,
+  "id": "d6s2",
+  "date": "2026-12-15",
+  "slot": "S2",
+  "voice": "af_heart",
+  "topic": "Story Studio: make a cartoon web series",
+  "pillar": "Story Studio",
+  "qc": {
+   "length": [
+    12,
+    34
+   ]
+  },
+  "scenes": [
+   {
+    "type": "clip",
+    "kick": "Story Studio \u00b7 real engine render",
+    "head": "Your *web series*",
+    "clip": {
+     "src": "../../inputs/verified/story-engine.mp4",
+     "start": 0.0,
+     "dur": 8.57,
+     "audio": true
+    },
+    "say": "",
+    "nocap": true,
+    "min": 8.57,
+    "t0": 0.0,
+    "t1": 9.103
+   },
+   {
+    "type": "checklist",
+    "items": [
+     "2D cartoons or chubby 3D on real sets",
+     "Parks, forests, villages, classrooms",
+     "Every line in its own voice",
+     "Lip-sync, pauses, interruptions",
+     "Props, rain, snow, confetti, SFX"
+    ],
+    "kick": "What you get",
+    "head": "A studio *for stories*",
+    "say": "Two D or three D, real sets, every line in its own voice with lip sync, plus props, weather and sound effects.",
+    "min": 6.0,
+    "t0": 9.103,
+    "t1": 15.779
+   },
+   {
+    "type": "outro",
+    "head": "",
+    "url": "dynavids.com",
+    "cta": "Make your first episode free.",
+    "tag": "Free plan: 1 episode, 2 characters",
+    "say": "Comment your series idea. Link in bio.",
+    "min": 2.6,
+    "t0": 15.779,
+    "t1": 18.589
+   }
+  ],
+  "duration": 18.589,
+  "captions": [
+   {
+    "t0": 9.203,
+    "t1": 10.628,
+    "words": [
+     {
+      "w": "Two",
+      "t0": 9.203,
+      "t1": 9.418
+     },
+     {
+      "w": "D",
+      "t0": 9.418,
+      "t1": 9.547
+     },
+     {
+      "w": "or",
+      "t0": 9.547,
+      "t1": 9.719
+     },
+     {
+      "w": "three",
+      "t0": 9.719,
+      "t1": 10.019
+     },
+     {
+      "w": "D,",
+      "t0": 10.019,
+      "t1": 10.32
+     },
+     {
+      "w": "real",
+      "t0": 10.32,
+      "t1": 10.578
+     }
+    ]
+   },
+   {
+    "t0": 10.578,
+    "t1": 11.787,
+    "words": [
+     {
+      "w": "sets,",
+      "t0": 10.578,
+      "t1": 11.007
+     },
+     {
+      "w": "every",
+      "t0": 11.007,
+      "t1": 11.308
+     },
+     {
+      "w": "line",
+      "t0": 11.308,
+      "t1": 11.565
+     },
+     {
+      "w": "in",
+      "t0": 11.565,
+      "t1": 11.737
+     }
+    ]
+   },
+   {
+    "t0": 11.737,
+    "t1": 12.99,
+    "words": [
+     {
+      "w": "its",
+      "t0": 11.737,
+      "t1": 11.952
+     },
+     {
+      "w": "own",
+      "t0": 11.952,
+      "t1": 12.167
+     },
+     {
+      "w": "voice",
+      "t0": 12.167,
+      "t1": 12.467
+     },
+     {
+      "w": "with",
+      "t0": 12.467,
+      "t1": 12.725
+     },
+     {
+      "w": "lip",
+      "t0": 12.725,
+      "t1": 12.94
+     }
+    ]
+   },
+   {
+    "t0": 12.94,
+    "t1": 14.149000000000001,
+    "words": [
+     {
+      "w": "sync,",
+      "t0": 12.94,
+      "t1": 13.369
+     },
+     {
+      "w": "plus",
+      "t0": 13.369,
+      "t1": 13.627
+     },
+     {
+      "w": "props,",
+      "t0": 13.627,
+      "t1": 14.099
+     }
+    ]
+   },
+   {
+    "t0": 14.099,
+    "t1": 15.051,
+    "words": [
+     {
+      "w": "weather",
+      "t0": 14.099,
+      "t1": 14.486
+     },
+     {
+      "w": "and",
+      "t0": 14.486,
+      "t1": 14.7
+     },
+     {
+      "w": "sound",
+      "t0": 14.7,
+      "t1": 15.001
+     }
+    ]
+   },
+   {
+    "t0": 15.001,
+    "t1": 15.609,
+    "words": [
+     {
+      "w": "effects.",
+      "t0": 15.001,
+      "t1": 15.559
+     }
+    ]
+   },
+   {
+    "t0": 15.879,
+    "t1": 17.031000000000002,
+    "words": [
+     {
+      "w": "Comment",
+      "t0": 15.879,
+      "t1": 16.31
+     },
+     {
+      "w": "your",
+      "t0": 16.31,
+      "t1": 16.598
+     },
+     {
+      "w": "series",
+      "t0": 16.598,
+      "t1": 16.981
+     }
+    ]
+   },
+   {
+    "t0": 16.981,
+    "t1": 17.509,
+    "words": [
+     {
+      "w": "idea.",
+      "t0": 16.981,
+      "t1": 17.459
+     }
+    ]
+   },
+   {
+    "t0": 17.459,
+    "t1": 18.419,
+    "words": [
+     {
+      "w": "Link",
+      "t0": 17.459,
+      "t1": 17.747
+     },
+     {
+      "w": "in",
+      "t0": 17.747,
+      "t1": 17.938
+     },
+     {
+      "w": "bio.",
+      "t0": 17.938,
+      "t1": 18.369
+     }
+    ]
+   }
+  ]
+ },
+ "yt": {
+  "series": "Dynavids \u00b7 what's inside",
+  "lang": "en-us",
+  "speed": 1.1,
+  "cover": 0.5,
+  "pad": 0.22,
+  "real_footage_required": true,
+  "hook_frame0": true,
+  "id": "d6s2",
+  "date": "2026-12-15",
+  "slot": "S2",
+  "voice": "af_heart",
+  "topic": "Story Studio: make a cartoon web series",
+  "pillar": "Story Studio",
+  "qc": {
+   "length": [
+    12,
+    34
+   ]
+  },
+  "scenes": [
+   {
+    "type": "clip",
+    "kick": "Story Studio \u00b7 real engine render",
+    "head": "Your *web series*",
+    "clip": {
+     "src": "../../inputs/verified/story-engine.mp4",
+     "start": 0.0,
+     "dur": 8.57,
+     "audio": true
+    },
+    "say": "",
+    "nocap": true,
+    "min": 8.57,
+    "t0": 0.0,
+    "t1": 9.103
+   },
+   {
+    "type": "checklist",
+    "items": [
+     "2D cartoons or chubby 3D on real sets",
+     "Parks, forests, villages, classrooms",
+     "Every line in its own voice",
+     "Lip-sync, pauses, interruptions",
+     "Props, rain, snow, confetti, SFX"
+    ],
+    "kick": "What you get",
+    "head": "A studio *for stories*",
+    "say": "Two D or three D, real sets, every line in its own voice with lip sync, plus props, weather and sound effects.",
+    "min": 6.0,
+    "t0": 9.103,
+    "t1": 15.779
+   },
+   {
+    "type": "outro",
+    "head": "",
+    "url": "dynavids.com",
+    "cta": "Make your first episode free.",
+    "tag": "Free plan: 1 episode, 2 characters",
+    "say": "Subscribe and comment your series idea.",
+    "min": 2.6,
+    "t0": 15.779,
+    "t1": 18.379
+   }
+  ],
+  "duration": 18.379,
+  "captions": [
+   {
+    "t0": 9.203,
+    "t1": 10.628,
+    "words": [
+     {
+      "w": "Two",
+      "t0": 9.203,
+      "t1": 9.418
+     },
+     {
+      "w": "D",
+      "t0": 9.418,
+      "t1": 9.547
+     },
+     {
+      "w": "or",
+      "t0": 9.547,
+      "t1": 9.719
+     },
+     {
+      "w": "three",
+      "t0": 9.719,
+      "t1": 10.019
+     },
+     {
+      "w": "D,",
+      "t0": 10.019,
+      "t1": 10.32
+     },
+     {
+      "w": "real",
+      "t0": 10.32,
+      "t1": 10.578
+     }
+    ]
+   },
+   {
+    "t0": 10.578,
+    "t1": 11.787,
+    "words": [
+     {
+      "w": "sets,",
+      "t0": 10.578,
+      "t1": 11.007
+     },
+     {
+      "w": "every",
+      "t0": 11.007,
+      "t1": 11.308
+     },
+     {
+      "w": "line",
+      "t0": 11.308,
+      "t1": 11.565
+     },
+     {
+      "w": "in",
+      "t0": 11.565,
+      "t1": 11.737
+     }
+    ]
+   },
+   {
+    "t0": 11.737,
+    "t1": 12.99,
+    "words": [
+     {
+      "w": "its",
+      "t0": 11.737,
+      "t1": 11.952
+     },
+     {
+      "w": "own",
+      "t0": 11.952,
+      "t1": 12.167
+     },
+     {
+      "w": "voice",
+      "t0": 12.167,
+      "t1": 12.467
+     },
+     {
+      "w": "with",
+      "t0": 12.467,
+      "t1": 12.725
+     },
+     {
+      "w": "lip",
+      "t0": 12.725,
+      "t1": 12.94
+     }
+    ]
+   },
+   {
+    "t0": 12.94,
+    "t1": 14.149000000000001,
+    "words": [
+     {
+      "w": "sync,",
+      "t0": 12.94,
+      "t1": 13.369
+     },
+     {
+      "w": "plus",
+      "t0": 13.369,
+      "t1": 13.627
+     },
+     {
+      "w": "props,",
+      "t0": 13.627,
+      "t1": 14.099
+     }
+    ]
+   },
+   {
+    "t0": 14.099,
+    "t1": 15.051,
+    "words": [
+     {
+      "w": "weather",
+      "t0": 14.099,
+      "t1": 14.486
+     },
+     {
+      "w": "and",
+      "t0": 14.486,
+      "t1": 14.7
+     },
+     {
+      "w": "sound",
+      "t0": 14.7,
+      "t1": 15.001
+     }
+    ]
+   },
+   {
+    "t0": 15.001,
+    "t1": 15.609,
+    "words": [
+     {
+      "w": "effects.",
+      "t0": 15.001,
+      "t1": 15.559
+     }
+    ]
+   },
+   {
+    "t0": 15.879,
+    "t1": 17.04,
+    "words": [
+     {
+      "w": "Subscribe",
+      "t0": 15.879,
+      "t1": 16.368
+     },
+     {
+      "w": "and",
+      "t0": 16.368,
+      "t1": 16.59
+     },
+     {
+      "w": "comment",
+      "t0": 16.59,
+      "t1": 16.99
+     }
+    ]
+   },
+   {
+    "t0": 16.99,
+    "t1": 18.107,
+    "words": [
+     {
+      "w": "your",
+      "t0": 16.99,
+      "t1": 17.257
+     },
+     {
+      "w": "series",
+      "t0": 17.257,
+      "t1": 17.613
+     },
+     {
+      "w": "idea.",
+      "t0": 17.613,
+      "t1": 18.057
+     }
+    ]
+   }
+  ]
+ },
+ "li": {
+  "series": "Dynavids \u00b7 what's inside",
+  "lang": "en-us",
+  "speed": 1.1,
+  "cover": 0.5,
+  "pad": 0.22,
+  "real_footage_required": true,
+  "hook_frame0": true,
+  "id": "d6s2",
+  "date": "2026-12-15",
+  "slot": "S2",
+  "voice": "af_heart",
+  "topic": "Story Studio: make a cartoon web series",
+  "pillar": "Story Studio",
+  "qc": {
+   "length": [
+    12,
+    34
+   ]
+  },
+  "scenes": [
+   {
+    "type": "clip",
+    "kick": "Story Studio \u00b7 real engine render",
+    "head": "Your *web series*",
+    "clip": {
+     "src": "../../inputs/verified/story-engine.mp4",
+     "start": 0.0,
+     "dur": 8.57,
+     "audio": true
+    },
+    "say": "",
+    "nocap": true,
+    "min": 8.57,
+    "t0": 0.0,
+    "t1": 9.103
+   },
+   {
+    "type": "checklist",
+    "items": [
+     "2D cartoons or chubby 3D on real sets",
+     "Parks, forests, villages, classrooms",
+     "Every line in its own voice",
+     "Lip-sync, pauses, interruptions",
+     "Props, rain, snow, confetti, SFX"
+    ],
+    "kick": "What you get",
+    "head": "A studio *for stories*",
+    "say": "Two D or three D, real sets, every line in its own voice with lip sync, plus props, weather and sound effects.",
+    "min": 6.0,
+    "t0": 9.103,
+    "t1": 15.779
+   },
+   {
+    "type": "outro",
+    "head": "",
+    "url": "dynavids.com",
+    "cta": "Make your first episode free.",
+    "tag": "Free plan: 1 episode, 2 characters",
+    "say": "Could a cartoon series explain your product?",
+    "min": 2.6,
+    "t0": 15.779,
+    "t1": 18.379
+   }
+  ],
+  "duration": 18.379,
+  "captions": [
+   {
+    "t0": 9.203,
+    "t1": 10.628,
+    "words": [
+     {
+      "w": "Two",
+      "t0": 9.203,
+      "t1": 9.418
+     },
+     {
+      "w": "D",
+      "t0": 9.418,
+      "t1": 9.547
+     },
+     {
+      "w": "or",
+      "t0": 9.547,
+      "t1": 9.719
+     },
+     {
+      "w": "three",
+      "t0": 9.719,
+      "t1": 10.019
+     },
+     {
+      "w": "D,",
+      "t0": 10.019,
+      "t1": 10.32
+     },
+     {
+      "w": "real",
+      "t0": 10.32,
+      "t1": 10.578
+     }
+    ]
+   },
+   {
+    "t0": 10.578,
+    "t1": 11.787,
+    "words": [
+     {
+      "w": "sets,",
+      "t0": 10.578,
+      "t1": 11.007
+     },
+     {
+      "w": "every",
+      "t0": 11.007,
+      "t1": 11.308
+     },
+     {
+      "w": "line",
+      "t0": 11.308,
+      "t1": 11.565
+     },
+     {
+      "w": "in",
+      "t0": 11.565,
+      "t1": 11.737
+     }
+    ]
+   },
+   {
+    "t0": 11.737,
+    "t1": 12.99,
+    "words": [
+     {
+      "w": "its",
+      "t0": 11.737,
+      "t1": 11.952
+     },
+     {
+      "w": "own",
+      "t0": 11.952,
+      "t1": 12.167
+     },
+     {
+      "w": "voice",
+      "t0": 12.167,
+      "t1": 12.467
+     },
+     {
+      "w": "with",
+      "t0": 12.467,
+      "t1": 12.725
+     },
+     {
+      "w": "lip",
+      "t0": 12.725,
+      "t1": 12.94
+     }
+    ]
+   },
+   {
+    "t0": 12.94,
+    "t1": 14.149000000000001,
+    "words": [
+     {
+      "w": "sync,",
+      "t0": 12.94,
+      "t1": 13.369
+     },
+     {
+      "w": "plus",
+      "t0": 13.369,
+      "t1": 13.627
+     },
+     {
+      "w": "props,",
+      "t0": 13.627,
+      "t1": 14.099
+     }
+    ]
+   },
+   {
+    "t0": 14.099,
+    "t1": 15.051,
+    "words": [
+     {
+      "w": "weather",
+      "t0": 14.099,
+      "t1": 14.486
+     },
+     {
+      "w": "and",
+      "t0": 14.486,
+      "t1": 14.7
+     },
+     {
+      "w": "sound",
+      "t0": 14.7,
+      "t1": 15.001
+     }
+    ]
+   },
+   {
+    "t0": 15.001,
+    "t1": 15.609,
+    "words": [
+     {
+      "w": "effects.",
+      "t0": 15.001,
+      "t1": 15.559
+     }
+    ]
+   },
+   {
+    "t0": 15.879,
+    "t1": 16.981,
+    "words": [
+     {
+      "w": "Could",
+      "t0": 15.879,
+      "t1": 16.152
+     },
+     {
+      "w": "a",
+      "t0": 16.152,
+      "t1": 16.269
+     },
+     {
+      "w": "cartoon",
+      "t0": 16.269,
+      "t1": 16.62
+     },
+     {
+      "w": "series",
+      "t0": 16.62,
+      "t1": 16.931
+     }
+    ]
+   },
+   {
+    "t0": 16.931,
+    "t1": 18.073,
+    "words": [
+     {
+      "w": "explain",
+      "t0": 16.931,
+      "t1": 17.282
+     },
+     {
+      "w": "your",
+      "t0": 17.282,
+      "t1": 17.516
+     },
+     {
+      "w": "product?",
+      "t0": 17.516,
+      "t1": 18.023
+     }
+    ]
+   }
+  ]
+ }
+}
