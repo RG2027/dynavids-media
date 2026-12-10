@@ -1,0 +1,121 @@
+{
+ "series": "Dynavids · what's inside",
+ "lang": "en-us",
+ "speed": 1.1,
+ "cover": 0.5,
+ "pad": 0.22,
+ "real_footage_required": true,
+ "hook_frame0": true,
+ "id": "d3s3",
+ "date": "2026-12-12",
+ "slot": "S3",
+ "voice": "am_michael",
+ "topic": "Auto Mode or Manual Mode: you choose the control",
+ "pillar": "Modes",
+ "qc": {
+  "length": [
+   12,
+   34
+  ]
+ },
+ "scenes": [
+  {
+   "type": "modes",
+   "left": {
+    "title": "Auto",
+    "sub": "TOPIC → FINISHED VIDEO",
+    "auto": true,
+    "hot": true,
+    "steps": [
+     "Researching",
+     "Writing",
+     "Building visuals",
+     "Rendering"
+    ]
+   },
+   "right": {
+    "title": "Manual",
+    "sub": "EDIT EVERY STAGE",
+    "steps": [
+     "Research",
+     "Script",
+     "Scenes",
+     "Previews",
+     "Final render"
+    ]
+   },
+   "kick": "Every project, your call",
+   "head": "Fast *or* in control",
+   "say": "Auto Mode takes a topic and delivers the finished video.",
+   "min": 4.2
+  },
+  {
+   "type": "modes",
+   "left": {
+    "title": "Auto",
+    "sub": "ONE PROGRESS BAR",
+    "auto": true,
+    "steps": [
+     "Researching",
+     "Writing",
+     "Building visuals",
+     "Rendering"
+    ]
+   },
+   "right": {
+    "title": "Manual",
+    "sub": "REVIEW · EDIT · RE-RUN",
+    "hot": true,
+    "steps": [
+     "Research",
+     "Script",
+     "Scenes",
+     "Previews",
+     "Final render"
+    ]
+   },
+   "kick": "Manual Mode",
+   "head": "Change *anything*",
+   "say": "Manual Mode lets you review and edit the research, script, scenes and previews before the final render.",
+   "min": 5.4
+  },
+  {
+   "type": "clip",
+   "kick": "Either way: real output",
+   "head": "Same *quality*",
+   "clip": {
+    "src": "../../inputs/verified/charger_1080x1920.mp4",
+    "start": 7.5,
+    "dur": 3.6
+   },
+   "say": "Either way, you get a finished video.",
+   "nocap": true,
+   "min": 3.6
+  },
+  {
+   "type": "outro",
+   "head": "",
+   "url": "dynavids.com",
+   "cta": "Type a topic. Get the video.",
+   "tag": "Start free · 150 credits",
+   "say": "Which mode are you? Comment auto or manual.",
+   "min": 2.6
+  }
+ ],
+ "platforms": {
+  "ig": {
+   "scenes": {
+    "3": {
+     "say": "Auto or manual? Comment yours. Link in bio."
+    }
+   }
+  },
+  "yt": {
+   "scenes": {
+    "3": {
+     "say": "Auto or manual? Comment and subscribe."
+    }
+   }
+  }
+ }
+}

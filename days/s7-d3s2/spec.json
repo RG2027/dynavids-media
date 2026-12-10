@@ -1,0 +1,154 @@
+{
+ "series": "Dynavids · what's inside",
+ "lang": "en-us",
+ "speed": 1.1,
+ "cover": 0.5,
+ "pad": 0.22,
+ "real_footage_required": true,
+ "hook_frame0": true,
+ "id": "d3s2",
+ "date": "2026-12-12",
+ "slot": "S2",
+ "voice": "af_heart",
+ "topic": "100+ visual styles: pick the look of your video",
+ "pillar": "Styles",
+ "qc": {
+  "length": [
+   12,
+   34
+  ]
+ },
+ "scenes": [
+  {
+   "type": "tiles",
+   "tiles": [
+    {
+     "src": "../../inputs/verified/styles/cinematic.webp"
+    },
+    {
+     "src": "../../inputs/verified/styles/anime.webp"
+    },
+    {
+     "src": "../../inputs/verified/styles/cartoon.webp"
+    },
+    {
+     "src": "../../inputs/verified/styles/blueprint.webp"
+    },
+    {
+     "src": "../../inputs/verified/styles/dashboard.webp"
+    },
+    {
+     "src": "../../inputs/verified/styles/comic_halftone.webp"
+    },
+    {
+     "src": "../../inputs/verified/styles/chalkboard.webp"
+    },
+    {
+     "src": "../../inputs/verified/styles/circuit_board.webp"
+    },
+    {
+     "src": "../../inputs/verified/styles/art_deco.webp"
+    },
+    {
+     "src": "../../inputs/verified/styles/animation_2d.webp"
+    },
+    {
+     "src": "../../inputs/verified/styles/clay.webp"
+    },
+    {
+     "src": "../../inputs/verified/styles/dark_documentary.webp"
+    },
+    {
+     "src": "../../inputs/verified/styles/dataviz.webp"
+    },
+    {
+     "src": "../../inputs/verified/styles/corporate.webp"
+    },
+    {
+     "src": "../../inputs/verified/styles/colored_pencil.webp"
+    },
+    {
+     "src": "../../inputs/verified/styles/engraving.webp"
+    },
+    {
+     "src": "../../inputs/verified/styles/cel_anime_80s.webp"
+    },
+    {
+     "src": "../../inputs/verified/styles/city_symphony.webp"
+    },
+    {
+     "src": "../../inputs/verified/styles/crayon_book.webp"
+    },
+    {
+     "src": "../../inputs/verified/styles/double_exposure.webp"
+    }
+   ],
+   "cols": 4,
+   "ratio": 1.25,
+   "fit": "slice",
+   "scroll": 70,
+   "kick": "Real previews from the style gallery",
+   "head": "Pick your *look*",
+   "say": "Every video can look completely different.",
+   "nocap": true,
+   "min": 4.0
+  },
+  {
+   "type": "stat",
+   "value": 100,
+   "suf": "+",
+   "sub": "visual styles",
+   "sub2": "3D, anime, cartoon, blueprint, HUD and more",
+   "kick": "Real previews, real styles",
+   "head": "Not one template. *100+.*",
+   "say": "More than a hundred visual styles. Three D, anime, cartoon, blueprint and more.",
+   "min": 3.6
+  },
+  {
+   "type": "checklist",
+   "items": [
+    "Adaptive: AI picks per scene",
+    "Mixed: blend styles",
+    "Custom: describe your own",
+    "16:9, 9:16 or 1:1",
+    "Captions, fonts, colors: yours"
+   ],
+   "kick": "Customize everything",
+   "head": "Or make it *yours*",
+   "say": "Let Adaptive pick per scene, mix them, or describe your own custom look.",
+   "min": 4.8
+  },
+  {
+   "type": "outro",
+   "head": "",
+   "url": "dynavids.com",
+   "cta": "Pick a style. Type a topic.",
+   "tag": "Start free · 150 credits",
+   "say": "Comment the style you want to see next.",
+   "min": 2.6
+  }
+ ],
+ "platforms": {
+  "ig": {
+   "scenes": {
+    "3": {
+     "say": "Comment the style you want next. Link in bio."
+    }
+   }
+  },
+  "yt": {
+   "scenes": {
+    "3": {
+     "say": "Subscribe and comment a style."
+    }
+   }
+  },
+  "li": {
+   "scenes": {
+    "3": {
+     "say": "Which look fits your brand: blueprint, 3D or cartoon?"
+    }
+   }
+  }
+ }
+}

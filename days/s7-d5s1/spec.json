@@ -1,0 +1,130 @@
+{
+ "series": "Dynavids · what's inside",
+ "lang": "en-us",
+ "speed": 1.1,
+ "cover": 0.5,
+ "pad": 0.22,
+ "real_footage_required": true,
+ "hook_frame0": true,
+ "id": "d5s1",
+ "date": "2026-12-14",
+ "slot": "S1",
+ "voice": "bf_emma",
+ "topic": "Everything is visible and customizable",
+ "pillar": "Control",
+ "qc": {
+  "length": [
+   12,
+   34
+  ]
+ },
+ "scenes": [
+  {
+   "type": "formats",
+   "items": [
+    "Captions",
+    "Brand kit",
+    "17 languages"
+   ],
+   "kick": "One video, every platform",
+   "head": "Your video. *Your rules.*",
+   "say": "Pick sixteen by nine, nine by sixteen or square.",
+   "min": 4.0,
+   "nocap": true
+  },
+  {
+   "type": "tiles",
+   "tiles": [
+    {
+     "src": "../../inputs/verified/styles/cinematic.webp"
+    },
+    {
+     "src": "../../inputs/verified/styles/anime.webp"
+    },
+    {
+     "src": "../../inputs/verified/styles/cartoon.webp"
+    },
+    {
+     "src": "../../inputs/verified/styles/blueprint.webp"
+    },
+    {
+     "src": "../../inputs/verified/styles/dashboard.webp"
+    },
+    {
+     "src": "../../inputs/verified/styles/comic_halftone.webp"
+    },
+    {
+     "src": "../../inputs/verified/styles/chalkboard.webp"
+    },
+    {
+     "src": "../../inputs/verified/styles/circuit_board.webp"
+    },
+    {
+     "src": "../../inputs/verified/styles/art_deco.webp"
+    },
+    {
+     "src": "../../inputs/verified/styles/animation_2d.webp"
+    },
+    {
+     "src": "../../inputs/verified/styles/clay.webp"
+    },
+    {
+     "src": "../../inputs/verified/styles/dark_documentary.webp"
+    }
+   ],
+   "cols": 4,
+   "ratio": 1.25,
+   "fit": "slice",
+   "kick": "100+ styles · Adaptive · Custom",
+   "head": "Pick *the look*",
+   "say": "Choose from more than a hundred styles, or describe your own.",
+   "min": 3.6
+  },
+  {
+   "type": "checklist",
+   "items": [
+    "See every stage before render",
+    "Edit research, script, scenes",
+    "Preview scenes, redo just one",
+    "One-click reframe and translate",
+    "Up to 4K on paid plans"
+   ],
+   "kick": "Nothing hidden",
+   "head": "See it. *Change it.*",
+   "say": "See every stage, edit any scene, redo only what needs work, then reframe or translate in one click.",
+   "min": 5.6
+  },
+  {
+   "type": "outro",
+   "head": "",
+   "url": "dynavids.com",
+   "cta": "Type a topic. Get the video.",
+   "tag": "Start free · 150 credits",
+   "say": "Make one free and change everything.",
+   "min": 2.6
+  }
+ ],
+ "platforms": {
+  "ig": {
+   "scenes": {
+    "3": {
+     "say": "Make one free and change everything. Link in bio."
+    }
+   }
+  },
+  "yt": {
+   "scenes": {
+    "3": {
+     "say": "Subscribe for more."
+    }
+   }
+  },
+  "li": {
+   "scenes": {
+    "3": {
+     "say": "What do you always want to change in AI videos?"
+    }
+   }
+  }
+ }
+}

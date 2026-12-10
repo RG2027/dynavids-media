@@ -46,259 +46,325 @@
  },
  "d2s1": {
   "status": "awaiting_approval",
-  "inputs": [
-   "inputs/d2s1/*.mp4",
-   "inputs/d2s1/prompt.txt"
-  ],
   "due": "2026-12-11T11:00:00+05:30",
-  "deadline": "2026-12-10T21:00:00+05:30",
   "channels": [
    "instagram",
    "youtube",
    "linkedin"
   ],
   "prerendered": "media/s7-d2s1/",
-  "spec": "days/s7-d2s1-alt/spec.json",
-  "note": "Replacement: R1 not delivered. Real V2 footage + its own narration; QC pass 10 Dec 21:30 IST. Needs Rahul's approval to publish 11 Dec 11:00."
+  "spec": "days/s7-d2s1/spec.json",
+  "topic": "Auto Mode: one topic in, a finished motion-graphics video out",
+  "pillar": "Auto Mode",
+  "version": "v2-features",
+  "note": "v2 feature campaign (10 Dec): rebuilt from current app-dynavids/web-app code facts. Needs Rahul's approval.",
+  "facts_check": [
+   "dynavids.com/pricing"
+  ]
  },
  "d2s2": {
-  "status": "needs_input",
-  "inputs": [
-   "inputs/d2s2/*.mp4",
-   "inputs/d2s2/prompt.txt"
-  ],
+  "status": "awaiting_approval",
   "due": "2026-12-11T16:00:00+05:30",
-  "deadline": "2026-12-10T21:00:00+05:30",
   "channels": [
    "instagram",
    "youtube",
    "linkedin"
+  ],
+  "prerendered": "media/s7-d2s2/",
+  "spec": "days/s7-d2s2/spec.json",
+  "topic": "5,000+ ready-made cartoon characters",
+  "pillar": "Characters",
+  "version": "v2-features",
+  "note": "v2 feature campaign (10 Dec): rebuilt from current app-dynavids/web-app code facts. Needs Rahul's approval.",
+  "facts_check": [
+   "dynavids.com/pricing"
   ]
  },
  "d2s3": {
-  "status": "needs_input",
-  "inputs": [
-   "inputs/d2s3/*.mp4",
-   "inputs/d2s3/prompt.txt"
-  ],
+  "status": "awaiting_approval",
   "due": "2026-12-11T20:00:00+05:30",
-  "deadline": "2026-12-10T21:00:00+05:30",
   "channels": [
    "instagram",
    "youtube"
+  ],
+  "prerendered": "media/s7-d2s3/",
+  "spec": "days/s7-d2s3/spec.json",
+  "topic": "Story Studio: the same characters, episode after episode",
+  "pillar": "Story Studio",
+  "version": "v2-features",
+  "note": "v2 feature campaign (10 Dec): rebuilt from current app-dynavids/web-app code facts. Needs Rahul's approval.",
+  "facts_check": [
+   "dynavids.com/pricing"
   ]
  },
  "d3s1": {
-  "status": "needs_input",
-  "inputs": [
-   "inputs/d3s1/screen.mp4",
-   "inputs/d3s1/prompt.txt"
-  ],
+  "status": "awaiting_approval",
   "due": "2026-12-12T11:00:00+05:30",
-  "deadline": "2026-12-11T21:00:00+05:30",
   "channels": [
    "instagram",
    "youtube",
    "linkedin"
+  ],
+  "prerendered": "media/s7-d3s1/",
+  "spec": "days/s7-d3s1/spec.json",
+  "topic": "AI Reels: one long video in, captioned Shorts out",
+  "pillar": "AI Reels",
+  "version": "v2-features",
+  "note": "v2 feature campaign (10 Dec): rebuilt from current app-dynavids/web-app code facts. Needs Rahul's approval.",
+  "facts_check": [
+   "dynavids.com/pricing"
   ]
  },
  "d3s2": {
-  "status": "needs_input",
-  "inputs": [
-   "inputs/d3s2/*.mp4",
-   "inputs/d3s2/prompt.txt"
-  ],
+  "status": "awaiting_approval",
   "due": "2026-12-12T16:00:00+05:30",
-  "deadline": "2026-12-11T21:00:00+05:30",
   "channels": [
    "instagram",
    "youtube",
    "linkedin"
+  ],
+  "prerendered": "media/s7-d3s2/",
+  "spec": "days/s7-d3s2/spec.json",
+  "topic": "100+ visual styles: pick the look of your video",
+  "pillar": "Styles",
+  "version": "v2-features",
+  "note": "v2 feature campaign (10 Dec): rebuilt from current app-dynavids/web-app code facts. Needs Rahul's approval.",
+  "facts_check": [
+   "dynavids.com/pricing"
   ]
  },
  "d3s3": {
-  "status": "needs_input",
-  "inputs": [
-   "inputs/d3s3/*.mp4",
-   "inputs/d3s3/prompt.txt"
-  ],
+  "status": "awaiting_approval",
   "due": "2026-12-12T20:00:00+05:30",
-  "deadline": "2026-12-11T21:00:00+05:30",
   "channels": [
    "instagram",
    "youtube"
+  ],
+  "prerendered": "media/s7-d3s3/",
+  "spec": "days/s7-d3s3/spec.json",
+  "topic": "Auto Mode or Manual Mode: you choose the control",
+  "pillar": "Modes",
+  "version": "v2-features",
+  "note": "v2 feature campaign (10 Dec): rebuilt from current app-dynavids/web-app code facts. Needs Rahul's approval.",
+  "facts_check": [
+   "dynavids.com/pricing"
   ]
  },
  "d4s1": {
-  "status": "needs_input",
-  "inputs": [
-   "inputs/d4s1/*.mp4",
-   "inputs/d4s1/prompt.txt"
-  ],
+  "status": "awaiting_approval",
   "due": "2026-12-13T11:00:00+05:30",
-  "deadline": "2026-12-12T21:00:00+05:30",
   "channels": [
    "instagram",
    "youtube",
    "linkedin"
+  ],
+  "prerendered": "media/s7-d4s1/",
+  "spec": "days/s7-d4s1/spec.json",
+  "topic": "Brand Kits: your logo, colors and fonts on every video",
+  "pillar": "Brand Kit",
+  "version": "v2-features",
+  "note": "v2 feature campaign (10 Dec): rebuilt from current app-dynavids/web-app code facts. Needs Rahul's approval.",
+  "facts_check": [
+   "dynavids.com/pricing"
   ]
  },
  "d4s2": {
-  "status": "needs_input",
-  "inputs": [
-   "inputs/d4s2/*.mp4",
-   "inputs/d4s2/prompt.txt"
-  ],
+  "status": "awaiting_approval",
   "due": "2026-12-13T16:00:00+05:30",
-  "deadline": "2026-12-12T21:00:00+05:30",
   "channels": [
    "instagram",
    "youtube",
    "linkedin"
+  ],
+  "prerendered": "media/s7-d4s2/",
+  "spec": "days/s7-d4s2/spec.json",
+  "topic": "Dynavids pricing vs HeyGen, Synthesia and Vyond",
+  "pillar": "Pricing",
+  "version": "v2-features",
+  "note": "v2 feature campaign (10 Dec): rebuilt from current app-dynavids/web-app code facts. Needs Rahul's approval.",
+  "facts_check": [
+   "dynavids.com/pricing",
+   "heygen.com/pricing",
+   "synthesia.io/pricing",
+   "vyond.com/plans"
   ]
  },
  "d4s3": {
-  "status": "blocked",
+  "status": "awaiting_approval",
   "due": "2026-12-13T20:00:00+05:30",
-  "deadline": "2026-12-12T21:00:00+05:30",
   "channels": [
    "instagram",
    "youtube"
   ],
-  "reason": "V4 shows its topic title in the first frames, so it cannot be a guessing game.",
-  "inputs": [
-   "inputs/d4s3/*.mp4 (new Realistic 3D render whose title card can be trimmed)",
-   "inputs/d4s3/prompt.txt"
+  "prerendered": "media/s7-d4s3/",
+  "spec": "days/s7-d4s3/spec.json",
+  "topic": "Everything in the Dynavids Business plan",
+  "pillar": "Plans",
+  "version": "v2-features",
+  "note": "v2 feature campaign (10 Dec): rebuilt from current app-dynavids/web-app code facts. Needs Rahul's approval.",
+  "facts_check": [
+   "dynavids.com/pricing"
   ]
  },
  "d5s1": {
-  "status": "needs_input",
-  "inputs": [
-   "inputs/d5s1/*.mp4",
-   "inputs/d5s1/source.pdf",
-   "inputs/d5s1/prompt.txt"
-  ],
+  "status": "awaiting_approval",
   "due": "2026-12-14T11:00:00+05:30",
-  "deadline": "2026-12-13T21:00:00+05:30",
   "channels": [
    "instagram",
    "youtube",
    "linkedin"
+  ],
+  "prerendered": "media/s7-d5s1/",
+  "spec": "days/s7-d5s1/spec.json",
+  "topic": "Everything is visible and customizable",
+  "pillar": "Control",
+  "version": "v2-features",
+  "note": "v2 feature campaign (10 Dec): rebuilt from current app-dynavids/web-app code facts. Needs Rahul's approval.",
+  "facts_check": [
+   "dynavids.com/pricing"
   ]
  },
  "d5s2": {
-  "status": "needs_input",
-  "inputs": [
-   "inputs/d5s2/*.mp4",
-   "inputs/d5s2/prompt.txt"
-  ],
+  "status": "awaiting_approval",
   "due": "2026-12-14T16:00:00+05:30",
-  "deadline": "2026-12-13T21:00:00+05:30",
   "channels": [
    "instagram",
    "youtube",
    "linkedin"
+  ],
+  "prerendered": "media/s7-d5s2/",
+  "spec": "days/s7-d5s2/spec.json",
+  "topic": "Design your own cartoon character for free",
+  "pillar": "Characters",
+  "version": "v2-features",
+  "note": "v2 feature campaign (10 Dec): rebuilt from current app-dynavids/web-app code facts. Needs Rahul's approval.",
+  "facts_check": [
+   "dynavids.com/pricing"
   ]
  },
  "d5s3": {
-  "status": "needs_input",
-  "inputs": [
-   "inputs/d5s3/*.mp4",
-   "inputs/d5s3/prompt.txt"
-  ],
+  "status": "awaiting_approval",
   "due": "2026-12-14T20:00:00+05:30",
-  "deadline": "2026-12-13T21:00:00+05:30",
   "channels": [
    "instagram",
    "youtube"
+  ],
+  "prerendered": "media/s7-d5s3/",
+  "spec": "days/s7-d5s3/spec.json",
+  "topic": "Motion graphics made automatically: real outputs",
+  "pillar": "Auto Mode",
+  "version": "v2-features",
+  "note": "v2 feature campaign (10 Dec): rebuilt from current app-dynavids/web-app code facts. Needs Rahul's approval.",
+  "facts_check": [
+   "dynavids.com/pricing"
   ]
  },
  "d6s1": {
-  "status": "needs_input",
-  "inputs": [
-   "inputs/d6s1/*.mp4",
-   "inputs/d6s1/brandkits.mp4",
-   "inputs/d6s1/prompt.txt"
-  ],
+  "status": "awaiting_approval",
   "due": "2026-12-15T11:00:00+05:30",
-  "deadline": "2026-12-14T21:00:00+05:30",
   "channels": [
    "instagram",
    "youtube",
    "linkedin"
+  ],
+  "prerendered": "media/s7-d6s1/",
+  "spec": "days/s7-d6s1/spec.json",
+  "topic": "What you get on Dynavids Pro",
+  "pillar": "Plans",
+  "version": "v2-features",
+  "note": "v2 feature campaign (10 Dec): rebuilt from current app-dynavids/web-app code facts. Needs Rahul's approval.",
+  "facts_check": [
+   "dynavids.com/pricing"
   ]
  },
  "d6s2": {
-  "status": "needs_input",
-  "inputs": [
-   "inputs/d6s2/screen.mp4",
-   "inputs/d6s2/prompt.txt"
-  ],
+  "status": "awaiting_approval",
   "due": "2026-12-15T16:00:00+05:30",
-  "deadline": "2026-12-14T21:00:00+05:30",
   "channels": [
    "instagram",
    "youtube",
    "linkedin"
+  ],
+  "prerendered": "media/s7-d6s2/",
+  "spec": "days/s7-d6s2/spec.json",
+  "topic": "Story Studio: make a cartoon web series",
+  "pillar": "Story Studio",
+  "version": "v2-features",
+  "note": "v2 feature campaign (10 Dec): rebuilt from current app-dynavids/web-app code facts. Needs Rahul's approval.",
+  "facts_check": [
+   "dynavids.com/pricing"
   ]
  },
  "d6s3": {
-  "status": "needs_input",
-  "inputs": [
-   "inputs/d6s3/*.mp4",
-   "inputs/d6s3/prompt.txt"
-  ],
+  "status": "awaiting_approval",
   "due": "2026-12-15T20:00:00+05:30",
-  "deadline": "2026-12-14T21:00:00+05:30",
   "channels": [
    "instagram",
    "youtube"
+  ],
+  "prerendered": "media/s7-d6s3/",
+  "spec": "days/s7-d6s3/spec.json",
+  "topic": "AI Reels for sports: wickets, sixes, run-outs",
+  "pillar": "AI Reels",
+  "version": "v2-features",
+  "note": "v2 feature campaign (10 Dec): rebuilt from current app-dynavids/web-app code facts. Needs Rahul's approval.",
+  "facts_check": [
+   "dynavids.com/pricing"
   ]
  },
  "d7s1": {
-  "status": "needs_input",
-  "inputs": [
-   "inputs/d7s1/screen.mp4",
-   "inputs/d7s1/*.mp4",
-   "inputs/d7s1/prompt.txt"
-  ],
+  "status": "awaiting_approval",
   "due": "2026-12-16T11:00:00+05:30",
-  "deadline": "2026-12-15T21:00:00+05:30",
   "channels": [
    "instagram",
    "youtube",
    "linkedin"
+  ],
+  "prerendered": "media/s7-d7s1/",
+  "spec": "days/s7-d7s1/spec.json",
+  "topic": "Start free: what 150 credits get you",
+  "pillar": "Start",
+  "version": "v2-features",
+  "note": "v2 feature campaign (10 Dec): rebuilt from current app-dynavids/web-app code facts. Needs Rahul's approval.",
+  "facts_check": [
+   "dynavids.com/pricing"
   ]
  },
  "d7s2": {
-  "status": "needs_input",
-  "inputs": [
-   "inputs/d7s2/standard.mp4",
-   "inputs/d7s2/high.mp4",
-   "inputs/d7s2/max.mp4",
-   "inputs/d7s2/prompt.txt"
-  ],
+  "status": "awaiting_approval",
   "due": "2026-12-16T16:00:00+05:30",
-  "deadline": "2026-12-15T21:00:00+05:30",
   "channels": [
    "instagram",
    "youtube",
    "linkedin"
+  ],
+  "prerendered": "media/s7-d7s2/",
+  "spec": "days/s7-d7s2/spec.json",
+  "topic": "Dynavids in 25 seconds: everything inside",
+  "pillar": "Recap",
+  "version": "v2-features",
+  "note": "v2 feature campaign (10 Dec): rebuilt from current app-dynavids/web-app code facts. Needs Rahul's approval.",
+  "facts_check": [
+   "dynavids.com/pricing"
   ]
  },
  "d7s3": {
-  "status": "needs_input",
-  "inputs": [
-   "inputs/d7s3/*.mp4",
-   "inputs/d7s3/prompt.txt"
-  ],
+  "status": "awaiting_approval",
   "due": "2026-12-16T20:00:00+05:30",
-  "deadline": "2026-12-15T21:00:00+05:30",
   "channels": [
    "instagram",
    "youtube"
   ],
-  "note": "depends on D1-S2 votes; D1-S2 is blocked, so this slot needs a different payoff or is skipped"
+  "prerendered": "media/s7-d7s3/",
+  "spec": "days/s7-d7s3/spec.json",
+  "topic": "Free to Business: every Dynavids plan",
+  "pillar": "Plans",
+  "version": "v2-features",
+  "note": "v2 feature campaign (10 Dec): rebuilt from current app-dynavids/web-app code facts. Needs Rahul's approval.",
+  "facts_check": [
+   "dynavids.com/pricing"
+  ]
  },
- "_campaign_approval": "Full 7-day campaign approved by Rahul 2026-12-09 16:08 IST; slots needing inputs are produced only when real inputs pass preflight + QC."
+ "_campaign_approval": "Full 7-day campaign approved by Rahul 2026-12-09 16:08 IST; slots needing inputs are produced only when real inputs pass preflight + QC.",
+ "_v2": "10 Dec 2026 ~22:00 IST: Rahul asked to update all scheduled videos to promote current product (Auto Mode motion graphics, Story Studio, 5,000+ characters, AI Reels, customization, Auto/Manual, Brand Kits, pricing vs others, plan features). D2-D7 replaced; old inputs-based specs retired."
 }

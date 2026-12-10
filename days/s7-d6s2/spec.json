@@ -1,0 +1,83 @@
+{
+ "series": "Dynavids · what's inside",
+ "lang": "en-us",
+ "speed": 1.1,
+ "cover": 0.5,
+ "pad": 0.22,
+ "real_footage_required": true,
+ "hook_frame0": true,
+ "id": "d6s2",
+ "date": "2026-12-15",
+ "slot": "S2",
+ "voice": "af_heart",
+ "topic": "Story Studio: make a cartoon web series",
+ "pillar": "Story Studio",
+ "qc": {
+  "length": [
+   12,
+   34
+  ]
+ },
+ "scenes": [
+  {
+   "type": "clip",
+   "kick": "Story Studio · real engine render",
+   "head": "Your *web series*",
+   "clip": {
+    "src": "../../inputs/verified/story-engine.mp4",
+    "start": 0.0,
+    "dur": 8.57,
+    "audio": true
+   },
+   "say": "",
+   "nocap": true,
+   "min": 8.57
+  },
+  {
+   "type": "checklist",
+   "items": [
+    "2D cartoons or chubby 3D on real sets",
+    "Parks, forests, villages, classrooms",
+    "Every line in its own voice",
+    "Lip-sync, pauses, interruptions",
+    "Props, rain, snow, confetti, SFX"
+   ],
+   "kick": "What you get",
+   "head": "A studio *for stories*",
+   "say": "Two D or three D, real sets, every line in its own voice with lip sync, plus props, weather and sound effects.",
+   "min": 6.0
+  },
+  {
+   "type": "outro",
+   "head": "",
+   "url": "dynavids.com",
+   "cta": "Make your first episode free.",
+   "tag": "Free plan: 1 episode, 2 characters",
+   "say": "Comment your series idea.",
+   "min": 2.6
+  }
+ ],
+ "platforms": {
+  "ig": {
+   "scenes": {
+    "2": {
+     "say": "Comment your series idea. Link in bio."
+    }
+   }
+  },
+  "yt": {
+   "scenes": {
+    "2": {
+     "say": "Subscribe and comment your series idea."
+    }
+   }
+  },
+  "li": {
+   "scenes": {
+    "2": {
+     "say": "Could a cartoon series explain your product?"
+    }
+   }
+  }
+ }
+}

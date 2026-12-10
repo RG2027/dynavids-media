@@ -1,0 +1,94 @@
+{
+ "series": "Dynavids · what's inside",
+ "lang": "en-us",
+ "speed": 1.1,
+ "cover": 0.5,
+ "pad": 0.22,
+ "real_footage_required": true,
+ "hook_frame0": true,
+ "id": "d7s1",
+ "date": "2026-12-16",
+ "slot": "S1",
+ "voice": "bf_emma",
+ "topic": "Start free: what 150 credits get you",
+ "pillar": "Start",
+ "qc": {
+  "length": [
+   12,
+   34
+  ]
+ },
+ "scenes": [
+  {
+   "type": "stat",
+   "value": 150,
+   "sub": "free credits",
+   "sub2": "One-time, to try everything",
+   "kick": "Dynavids Free Trial",
+   "head": "Your first video: *$0*",
+   "say": "A hundred and fifty free credits.",
+   "nocap": true,
+   "min": 3.2,
+   "count": 0.4
+  },
+  {
+   "type": "checklist",
+   "items": [
+    "About 1 minute of video",
+    "1 Story Studio episode, 2 characters",
+    "Adaptive, Mixed and Custom looks",
+    "Auto Mode and Manual Mode",
+    "Up to 480p, with watermark"
+   ],
+   "kick": "Free Trial includes",
+   "head": "Try *everything*",
+   "say": "About a minute of video, a cartoon episode with two characters, Auto and Manual Mode.",
+   "min": 5.2
+  },
+  {
+   "type": "clip",
+   "kick": "Real output",
+   "head": "Then *make this*",
+   "clip": {
+    "src": "../../inputs/verified/r3d-story.mp4",
+    "start": 1.0,
+    "dur": 3.2
+   },
+   "say": "Then make videos like this.",
+   "nocap": true,
+   "min": 3.2
+  },
+  {
+   "type": "outro",
+   "head": "",
+   "url": "dynavids.com",
+   "cta": "Type a topic. Get the video.",
+   "tag": "Start free · 150 credits",
+   "say": "Start free today.",
+   "min": 2.6
+  }
+ ],
+ "platforms": {
+  "ig": {
+   "scenes": {
+    "3": {
+     "say": "Start free today. Link in bio."
+    }
+   }
+  },
+  "yt": {
+   "scenes": {
+    "3": {
+     "say": "Subscribe and start free."
+    }
+   }
+  },
+  "li": {
+   "scenes": {
+    "3": {
+     "say": "What's the first topic you'd turn into a video?"
+    }
+   }
+  }
+ }
+}

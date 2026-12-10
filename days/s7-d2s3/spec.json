@@ -1,0 +1,105 @@
+{
+ "series": "Dynavids · what's inside",
+ "lang": "en-us",
+ "speed": 1.1,
+ "cover": 0.5,
+ "pad": 0.22,
+ "real_footage_required": true,
+ "hook_frame0": true,
+ "id": "d2s3",
+ "date": "2026-12-11",
+ "slot": "S3",
+ "voice": "am_michael",
+ "topic": "Story Studio: the same characters, episode after episode",
+ "pillar": "Story Studio",
+ "qc": {
+  "length": [
+   12,
+   34
+  ]
+ },
+ "scenes": [
+  {
+   "type": "clip",
+   "kick": "Story Studio engine · real render",
+   "head": "Episode 2. *Same characters.*",
+   "clip": {
+    "src": "../../inputs/verified/story-engine.mp4",
+    "start": 0.0,
+    "dur": 8.57,
+    "audio": true
+   },
+   "say": "",
+   "nocap": true,
+   "min": 8.57
+  },
+  {
+   "type": "steps",
+   "items": [
+    "Story bible",
+    "Cast characters",
+    "Voice every line",
+    "Animate scenes",
+    "Next episode"
+   ],
+   "kick": "How continuity works",
+   "head": "It *remembers* the story",
+   "say": "It writes a story bible, casts your characters, voices every line and keeps the story going.",
+   "min": 4.8
+  },
+  {
+   "type": "bars",
+   "items": [
+    [
+     "Free",
+     1,
+     "1"
+    ],
+    [
+     "Starter",
+     15,
+     "15"
+    ],
+    [
+     "Pro",
+     50,
+     "50"
+    ],
+    [
+     "Business",
+     500,
+     "500"
+    ]
+   ],
+   "kick": "Cartoon episodes per month",
+   "head": "From 1 to *500* a month",
+   "say": "One free episode. Up to five hundred a month on Business.",
+   "min": 3.8
+  },
+  {
+   "type": "outro",
+   "head": "",
+   "url": "dynavids.com",
+   "cta": "Make your own cartoon series.",
+   "tag": "Free plan: 1 episode, 2 characters",
+   "say": "Comment the story you want as a series.",
+   "min": 2.6
+  }
+ ],
+ "platforms": {
+  "ig": {
+   "scenes": {
+    "3": {
+     "say": "Comment the story you want as a series. Link in bio."
+    }
+   }
+  },
+  "yt": {
+   "scenes": {
+    "3": {
+     "say": "Subscribe and comment the story you want next."
+    }
+   }
+  }
+ }
+}

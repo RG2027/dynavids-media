@@ -1,0 +1,155 @@
+{
+ "series": "Dynavids · what's inside",
+ "lang": "en-us",
+ "speed": 1.1,
+ "cover": 0.5,
+ "pad": 0.22,
+ "real_footage_required": true,
+ "hook_frame0": true,
+ "id": "d5s2",
+ "date": "2026-12-14",
+ "slot": "S2",
+ "voice": "af_heart",
+ "topic": "Design your own cartoon character for free",
+ "pillar": "Characters",
+ "qc": {
+  "length": [
+   12,
+   34
+  ]
+ },
+ "scenes": [
+  {
+   "type": "tiles",
+   "tiles": [
+    {
+     "src": "../../inputs/verified/chars/00.png"
+    },
+    {
+     "src": "../../inputs/verified/chars/01.png"
+    },
+    {
+     "src": "../../inputs/verified/chars/02.png"
+    },
+    {
+     "src": "../../inputs/verified/chars/03.png"
+    },
+    {
+     "src": "../../inputs/verified/chars/04.png"
+    },
+    {
+     "src": "../../inputs/verified/chars/05.png"
+    },
+    {
+     "src": "../../inputs/verified/chars/06.png"
+    },
+    {
+     "src": "../../inputs/verified/chars/07.png"
+    },
+    {
+     "src": "../../inputs/verified/chars/08.png"
+    },
+    {
+     "src": "../../inputs/verified/chars/09.png"
+    },
+    {
+     "src": "../../inputs/verified/chars/10.png"
+    },
+    {
+     "src": "../../inputs/verified/chars/11.png"
+    },
+    {
+     "src": "../../inputs/verified/chars/12.png"
+    },
+    {
+     "src": "../../inputs/verified/chars/13.png"
+    },
+    {
+     "src": "../../inputs/verified/chars/14.png"
+    },
+    {
+     "src": "../../inputs/verified/chars/15.png"
+    },
+    {
+     "src": "../../inputs/verified/chars/16.png"
+    },
+    {
+     "src": "../../inputs/verified/chars/17.png"
+    },
+    {
+     "src": "../../inputs/verified/chars/18.png"
+    },
+    {
+     "src": "../../inputs/verified/chars/19.png"
+    }
+   ],
+   "cols": 5,
+   "kick": "Character Studio",
+   "head": "Your character. *Free.*",
+   "say": "Make your own cartoon character. Free.",
+   "nocap": true,
+   "min": 3.2,
+   "bgc": "#d9ecf7"
+  },
+  {
+   "type": "steps",
+   "items": [
+    "Describe it",
+    "AI draws it",
+    "Tweak the look",
+    "Give it a voice",
+    "Cast it in stories"
+   ],
+   "kick": "Five steps",
+   "head": "Describe. *Done.*",
+   "say": "Describe it, AI draws it, tweak the look, give it a voice, and cast it in your stories.",
+   "min": 5.2
+  },
+  {
+   "type": "clip",
+   "kick": "Then it talks · lip-sync",
+   "head": "Now it *talks*",
+   "clip": {
+    "src": "../../inputs/verified/story-engine.mp4",
+    "start": 3.3,
+    "dur": 3.4,
+    "audio": true
+   },
+   "say": "",
+   "nocap": true,
+   "min": 3.4
+  },
+  {
+   "type": "outro",
+   "head": "",
+   "url": "dynavids.com",
+   "cta": "Make your first character free.",
+   "tag": "Free plan: 2 characters",
+   "say": "The free plan includes two characters.",
+   "min": 2.6
+  }
+ ],
+ "platforms": {
+  "ig": {
+   "scenes": {
+    "3": {
+     "say": "Free plan includes two characters. Link in bio."
+    }
+   }
+  },
+  "yt": {
+   "scenes": {
+    "3": {
+     "say": "Subscribe and make your first character free."
+    }
+   }
+  },
+  "li": {
+   "scenes": {
+    "3": {
+     "say": "Would a mascot make your training videos better?"
+    }
+   }
+  }
+ }
+}

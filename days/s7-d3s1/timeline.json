@@ -1,0 +1,1049 @@
+{
+ "ig": {
+  "series": "Dynavids \u00b7 what's inside",
+  "lang": "en-us",
+  "speed": 1.1,
+  "cover": 0.5,
+  "pad": 0.22,
+  "real_footage_required": false,
+  "hook_frame0": true,
+  "id": "d3s1",
+  "date": "2026-12-12",
+  "slot": "S1",
+  "voice": "bf_emma",
+  "topic": "AI Reels: one long video in, captioned Shorts out",
+  "pillar": "AI Reels",
+  "qc": {
+   "length": [
+    12,
+    34
+   ]
+  },
+  "scenes": [
+   {
+    "type": "reels",
+    "kick": "AI Reels",
+    "head": "Long video in. *Shorts out.*",
+    "say": "Paste a YouTube link or upload a long video.",
+    "min": 3.6,
+    "nocap": true,
+    "t0": 0.0,
+    "t1": 3.6
+   },
+   {
+    "type": "reels",
+    "src": "FINDING HOOKS AND PAYOFFS",
+    "labels": [
+     "Strong hook",
+     "Best moment",
+     "Payoff"
+    ],
+    "kick": "AI finds the moments",
+    "head": "The *best parts*, cut",
+    "say": "AI finds the moments with the strongest hooks and payoffs, then cuts them vertical.",
+    "min": 4.6,
+    "t0": 3.6,
+    "t1": 8.293
+   },
+   {
+    "type": "checklist",
+    "items": [
+     "Word-by-word captions",
+     "Bold pop, Clean or Karaoke",
+     "Optional hook title",
+     "Edited in the video's own style",
+     "Sports: wickets, sixes, run-outs"
+    ],
+    "kick": "Every reel gets",
+    "head": "Ready to *post*",
+    "say": "Every reel gets animated captions, an optional hook title, and an edit that fits the video.",
+    "min": 4.8,
+    "t0": 8.293,
+    "t1": 13.655
+   },
+   {
+    "type": "outro",
+    "head": "",
+    "url": "dynavids.com",
+    "cta": "Paste a link. Get Reels.",
+    "tag": "Start free \u00b7 150 credits",
+    "say": "Turn one long video into a week of Reels. Link in bio.",
+    "min": 2.6,
+    "t0": 13.655,
+    "t1": 17.451
+   }
+  ],
+  "duration": 17.451,
+  "captions": [
+   {
+    "t0": 3.7,
+    "t1": 4.801,
+    "words": [
+     {
+      "w": "AI",
+      "t0": 3.7,
+      "t1": 3.868
+     },
+     {
+      "w": "finds",
+      "t0": 3.868,
+      "t1": 4.162
+     },
+     {
+      "w": "the",
+      "t0": 4.162,
+      "t1": 4.373
+     },
+     {
+      "w": "moments",
+      "t0": 4.373,
+      "t1": 4.751
+     }
+    ]
+   },
+   {
+    "t0": 4.751,
+    "t1": 5.726,
+    "words": [
+     {
+      "w": "with",
+      "t0": 4.751,
+      "t1": 5.003
+     },
+     {
+      "w": "the",
+      "t0": 5.003,
+      "t1": 5.214
+     },
+     {
+      "w": "strongest",
+      "t0": 5.214,
+      "t1": 5.676
+     }
+    ]
+   },
+   {
+    "t0": 5.676,
+    "t1": 6.777,
+    "words": [
+     {
+      "w": "hooks",
+      "t0": 5.676,
+      "t1": 5.97
+     },
+     {
+      "w": "and",
+      "t0": 5.97,
+      "t1": 6.181
+     },
+     {
+      "w": "payoffs,",
+      "t0": 6.181,
+      "t1": 6.727
+     }
+    ]
+   },
+   {
+    "t0": 6.727,
+    "t1": 7.534,
+    "words": [
+     {
+      "w": "then",
+      "t0": 6.727,
+      "t1": 6.979
+     },
+     {
+      "w": "cuts",
+      "t0": 6.979,
+      "t1": 7.232
+     },
+     {
+      "w": "them",
+      "t0": 7.232,
+      "t1": 7.484
+     }
+    ]
+   },
+   {
+    "t0": 7.484,
+    "t1": 8.123000000000001,
+    "words": [
+     {
+      "w": "vertical.",
+      "t0": 7.484,
+      "t1": 8.073
+     }
+    ]
+   },
+   {
+    "t0": 8.393,
+    "t1": 9.261000000000001,
+    "words": [
+     {
+      "w": "Every",
+      "t0": 8.393,
+      "t1": 8.694
+     },
+     {
+      "w": "reel",
+      "t0": 8.694,
+      "t1": 8.953
+     },
+     {
+      "w": "gets",
+      "t0": 8.953,
+      "t1": 9.211
+     }
+    ]
+   },
+   {
+    "t0": 9.211,
+    "t1": 10.468,
+    "words": [
+     {
+      "w": "animated",
+      "t0": 9.211,
+      "t1": 9.642
+     },
+     {
+      "w": "captions,",
+      "t0": 9.642,
+      "t1": 10.246
+     },
+     {
+      "w": "an",
+      "t0": 10.246,
+      "t1": 10.418
+     }
+    ]
+   },
+   {
+    "t0": 10.418,
+    "t1": 11.632000000000001,
+    "words": [
+     {
+      "w": "optional",
+      "t0": 10.418,
+      "t1": 10.849
+     },
+     {
+      "w": "hook",
+      "t0": 10.849,
+      "t1": 11.108
+     },
+     {
+      "w": "title,",
+      "t0": 11.108,
+      "t1": 11.582
+     }
+    ]
+   },
+   {
+    "t0": 11.582,
+    "t1": 12.795,
+    "words": [
+     {
+      "w": "and",
+      "t0": 11.582,
+      "t1": 11.797
+     },
+     {
+      "w": "an",
+      "t0": 11.797,
+      "t1": 11.97
+     },
+     {
+      "w": "edit",
+      "t0": 11.97,
+      "t1": 12.228
+     },
+     {
+      "w": "that",
+      "t0": 12.228,
+      "t1": 12.487
+     },
+     {
+      "w": "fits",
+      "t0": 12.487,
+      "t1": 12.745
+     }
+    ]
+   },
+   {
+    "t0": 12.745,
+    "t1": 13.485000000000001,
+    "words": [
+     {
+      "w": "the",
+      "t0": 12.745,
+      "t1": 12.961
+     },
+     {
+      "w": "video.",
+      "t0": 12.961,
+      "t1": 13.435
+     }
+    ]
+   },
+   {
+    "t0": 13.755,
+    "t1": 14.948,
+    "words": [
+     {
+      "w": "Turn",
+      "t0": 13.755,
+      "t1": 14.041
+     },
+     {
+      "w": "one",
+      "t0": 14.041,
+      "t1": 14.279
+     },
+     {
+      "w": "long",
+      "t0": 14.279,
+      "t1": 14.564
+     },
+     {
+      "w": "video",
+      "t0": 14.564,
+      "t1": 14.898
+     }
+    ]
+   },
+   {
+    "t0": 14.898,
+    "t1": 16.376,
+    "words": [
+     {
+      "w": "into",
+      "t0": 14.898,
+      "t1": 15.184
+     },
+     {
+      "w": "a",
+      "t0": 15.184,
+      "t1": 15.326
+     },
+     {
+      "w": "week",
+      "t0": 15.326,
+      "t1": 15.612
+     },
+     {
+      "w": "of",
+      "t0": 15.612,
+      "t1": 15.803
+     },
+     {
+      "w": "Reels.",
+      "t0": 15.803,
+      "t1": 16.326
+     }
+    ]
+   },
+   {
+    "t0": 16.326,
+    "t1": 17.281000000000002,
+    "words": [
+     {
+      "w": "Link",
+      "t0": 16.326,
+      "t1": 16.612
+     },
+     {
+      "w": "in",
+      "t0": 16.612,
+      "t1": 16.803
+     },
+     {
+      "w": "bio.",
+      "t0": 16.803,
+      "t1": 17.231
+     }
+    ]
+   }
+  ]
+ },
+ "yt": {
+  "series": "Dynavids \u00b7 what's inside",
+  "lang": "en-us",
+  "speed": 1.1,
+  "cover": 0.5,
+  "pad": 0.22,
+  "real_footage_required": false,
+  "hook_frame0": true,
+  "id": "d3s1",
+  "date": "2026-12-12",
+  "slot": "S1",
+  "voice": "bf_emma",
+  "topic": "AI Reels: one long video in, captioned Shorts out",
+  "pillar": "AI Reels",
+  "qc": {
+   "length": [
+    12,
+    34
+   ]
+  },
+  "scenes": [
+   {
+    "type": "reels",
+    "kick": "AI Reels",
+    "head": "Long video in. *Shorts out.*",
+    "say": "Paste a YouTube link or upload a long video.",
+    "min": 3.6,
+    "nocap": true,
+    "t0": 0.0,
+    "t1": 3.6
+   },
+   {
+    "type": "reels",
+    "src": "FINDING HOOKS AND PAYOFFS",
+    "labels": [
+     "Strong hook",
+     "Best moment",
+     "Payoff"
+    ],
+    "kick": "AI finds the moments",
+    "head": "The *best parts*, cut",
+    "say": "AI finds the moments with the strongest hooks and payoffs, then cuts them vertical.",
+    "min": 4.6,
+    "t0": 3.6,
+    "t1": 8.293
+   },
+   {
+    "type": "checklist",
+    "items": [
+     "Word-by-word captions",
+     "Bold pop, Clean or Karaoke",
+     "Optional hook title",
+     "Edited in the video's own style",
+     "Sports: wickets, sixes, run-outs"
+    ],
+    "kick": "Every reel gets",
+    "head": "Ready to *post*",
+    "say": "Every reel gets animated captions, an optional hook title, and an edit that fits the video.",
+    "min": 4.8,
+    "t0": 8.293,
+    "t1": 13.655
+   },
+   {
+    "type": "outro",
+    "head": "",
+    "url": "dynavids.com",
+    "cta": "Paste a link. Get Reels.",
+    "tag": "Start free \u00b7 150 credits",
+    "say": "Subscribe, then paste your first link.",
+    "min": 2.6,
+    "t0": 13.655,
+    "t1": 16.255
+   }
+  ],
+  "duration": 16.255,
+  "captions": [
+   {
+    "t0": 3.7,
+    "t1": 4.801,
+    "words": [
+     {
+      "w": "AI",
+      "t0": 3.7,
+      "t1": 3.868
+     },
+     {
+      "w": "finds",
+      "t0": 3.868,
+      "t1": 4.162
+     },
+     {
+      "w": "the",
+      "t0": 4.162,
+      "t1": 4.373
+     },
+     {
+      "w": "moments",
+      "t0": 4.373,
+      "t1": 4.751
+     }
+    ]
+   },
+   {
+    "t0": 4.751,
+    "t1": 5.726,
+    "words": [
+     {
+      "w": "with",
+      "t0": 4.751,
+      "t1": 5.003
+     },
+     {
+      "w": "the",
+      "t0": 5.003,
+      "t1": 5.214
+     },
+     {
+      "w": "strongest",
+      "t0": 5.214,
+      "t1": 5.676
+     }
+    ]
+   },
+   {
+    "t0": 5.676,
+    "t1": 6.777,
+    "words": [
+     {
+      "w": "hooks",
+      "t0": 5.676,
+      "t1": 5.97
+     },
+     {
+      "w": "and",
+      "t0": 5.97,
+      "t1": 6.181
+     },
+     {
+      "w": "payoffs,",
+      "t0": 6.181,
+      "t1": 6.727
+     }
+    ]
+   },
+   {
+    "t0": 6.727,
+    "t1": 7.534,
+    "words": [
+     {
+      "w": "then",
+      "t0": 6.727,
+      "t1": 6.979
+     },
+     {
+      "w": "cuts",
+      "t0": 6.979,
+      "t1": 7.232
+     },
+     {
+      "w": "them",
+      "t0": 7.232,
+      "t1": 7.484
+     }
+    ]
+   },
+   {
+    "t0": 7.484,
+    "t1": 8.123000000000001,
+    "words": [
+     {
+      "w": "vertical.",
+      "t0": 7.484,
+      "t1": 8.073
+     }
+    ]
+   },
+   {
+    "t0": 8.393,
+    "t1": 9.261000000000001,
+    "words": [
+     {
+      "w": "Every",
+      "t0": 8.393,
+      "t1": 8.694
+     },
+     {
+      "w": "reel",
+      "t0": 8.694,
+      "t1": 8.953
+     },
+     {
+      "w": "gets",
+      "t0": 8.953,
+      "t1": 9.211
+     }
+    ]
+   },
+   {
+    "t0": 9.211,
+    "t1": 10.468,
+    "words": [
+     {
+      "w": "animated",
+      "t0": 9.211,
+      "t1": 9.642
+     },
+     {
+      "w": "captions,",
+      "t0": 9.642,
+      "t1": 10.246
+     },
+     {
+      "w": "an",
+      "t0": 10.246,
+      "t1": 10.418
+     }
+    ]
+   },
+   {
+    "t0": 10.418,
+    "t1": 11.632000000000001,
+    "words": [
+     {
+      "w": "optional",
+      "t0": 10.418,
+      "t1": 10.849
+     },
+     {
+      "w": "hook",
+      "t0": 10.849,
+      "t1": 11.108
+     },
+     {
+      "w": "title,",
+      "t0": 11.108,
+      "t1": 11.582
+     }
+    ]
+   },
+   {
+    "t0": 11.582,
+    "t1": 12.795,
+    "words": [
+     {
+      "w": "and",
+      "t0": 11.582,
+      "t1": 11.797
+     },
+     {
+      "w": "an",
+      "t0": 11.797,
+      "t1": 11.97
+     },
+     {
+      "w": "edit",
+      "t0": 11.97,
+      "t1": 12.228
+     },
+     {
+      "w": "that",
+      "t0": 12.228,
+      "t1": 12.487
+     },
+     {
+      "w": "fits",
+      "t0": 12.487,
+      "t1": 12.745
+     }
+    ]
+   },
+   {
+    "t0": 12.745,
+    "t1": 13.485000000000001,
+    "words": [
+     {
+      "w": "the",
+      "t0": 12.745,
+      "t1": 12.961
+     },
+     {
+      "w": "video.",
+      "t0": 12.961,
+      "t1": 13.435
+     }
+    ]
+   },
+   {
+    "t0": 13.755,
+    "t1": 14.898000000000001,
+    "words": [
+     {
+      "w": "Subscribe,",
+      "t0": 13.755,
+      "t1": 14.34
+     },
+     {
+      "w": "then",
+      "t0": 14.34,
+      "t1": 14.574
+     },
+     {
+      "w": "paste",
+      "t0": 14.574,
+      "t1": 14.848
+     }
+    ]
+   },
+   {
+    "t0": 14.848,
+    "t1": 15.795,
+    "words": [
+     {
+      "w": "your",
+      "t0": 14.848,
+      "t1": 15.082
+     },
+     {
+      "w": "first",
+      "t0": 15.082,
+      "t1": 15.355
+     },
+     {
+      "w": "link.",
+      "t0": 15.355,
+      "t1": 15.745
+     }
+    ]
+   }
+  ]
+ },
+ "li": {
+  "series": "Dynavids \u00b7 what's inside",
+  "lang": "en-us",
+  "speed": 1.1,
+  "cover": 0.5,
+  "pad": 0.22,
+  "real_footage_required": false,
+  "hook_frame0": true,
+  "id": "d3s1",
+  "date": "2026-12-12",
+  "slot": "S1",
+  "voice": "bf_emma",
+  "topic": "AI Reels: one long video in, captioned Shorts out",
+  "pillar": "AI Reels",
+  "qc": {
+   "length": [
+    12,
+    34
+   ]
+  },
+  "scenes": [
+   {
+    "type": "reels",
+    "kick": "AI Reels",
+    "head": "Long video in. *Shorts out.*",
+    "say": "Paste a YouTube link or upload a long video.",
+    "min": 3.6,
+    "nocap": true,
+    "t0": 0.0,
+    "t1": 3.6
+   },
+   {
+    "type": "reels",
+    "src": "FINDING HOOKS AND PAYOFFS",
+    "labels": [
+     "Strong hook",
+     "Best moment",
+     "Payoff"
+    ],
+    "kick": "AI finds the moments",
+    "head": "The *best parts*, cut",
+    "say": "AI finds the moments with the strongest hooks and payoffs, then cuts them vertical.",
+    "min": 4.6,
+    "t0": 3.6,
+    "t1": 8.293
+   },
+   {
+    "type": "checklist",
+    "items": [
+     "Word-by-word captions",
+     "Bold pop, Clean or Karaoke",
+     "Optional hook title",
+     "Edited in the video's own style",
+     "Sports: wickets, sixes, run-outs"
+    ],
+    "kick": "Every reel gets",
+    "head": "Ready to *post*",
+    "say": "Every reel gets animated captions, an optional hook title, and an edit that fits the video.",
+    "min": 4.8,
+    "t0": 8.293,
+    "t1": 13.655
+   },
+   {
+    "type": "outro",
+    "head": "",
+    "url": "dynavids.com",
+    "cta": "Paste a link. Get Reels.",
+    "tag": "Start free \u00b7 150 credits",
+    "say": "How many Shorts are hiding in your last webinar?",
+    "min": 2.6,
+    "t0": 13.655,
+    "t1": 16.284
+   }
+  ],
+  "duration": 16.284,
+  "captions": [
+   {
+    "t0": 3.7,
+    "t1": 4.801,
+    "words": [
+     {
+      "w": "AI",
+      "t0": 3.7,
+      "t1": 3.868
+     },
+     {
+      "w": "finds",
+      "t0": 3.868,
+      "t1": 4.162
+     },
+     {
+      "w": "the",
+      "t0": 4.162,
+      "t1": 4.373
+     },
+     {
+      "w": "moments",
+      "t0": 4.373,
+      "t1": 4.751
+     }
+    ]
+   },
+   {
+    "t0": 4.751,
+    "t1": 5.726,
+    "words": [
+     {
+      "w": "with",
+      "t0": 4.751,
+      "t1": 5.003
+     },
+     {
+      "w": "the",
+      "t0": 5.003,
+      "t1": 5.214
+     },
+     {
+      "w": "strongest",
+      "t0": 5.214,
+      "t1": 5.676
+     }
+    ]
+   },
+   {
+    "t0": 5.676,
+    "t1": 6.777,
+    "words": [
+     {
+      "w": "hooks",
+      "t0": 5.676,
+      "t1": 5.97
+     },
+     {
+      "w": "and",
+      "t0": 5.97,
+      "t1": 6.181
+     },
+     {
+      "w": "payoffs,",
+      "t0": 6.181,
+      "t1": 6.727
+     }
+    ]
+   },
+   {
+    "t0": 6.727,
+    "t1": 7.534,
+    "words": [
+     {
+      "w": "then",
+      "t0": 6.727,
+      "t1": 6.979
+     },
+     {
+      "w": "cuts",
+      "t0": 6.979,
+      "t1": 7.232
+     },
+     {
+      "w": "them",
+      "t0": 7.232,
+      "t1": 7.484
+     }
+    ]
+   },
+   {
+    "t0": 7.484,
+    "t1": 8.123000000000001,
+    "words": [
+     {
+      "w": "vertical.",
+      "t0": 7.484,
+      "t1": 8.073
+     }
+    ]
+   },
+   {
+    "t0": 8.393,
+    "t1": 9.261000000000001,
+    "words": [
+     {
+      "w": "Every",
+      "t0": 8.393,
+      "t1": 8.694
+     },
+     {
+      "w": "reel",
+      "t0": 8.694,
+      "t1": 8.953
+     },
+     {
+      "w": "gets",
+      "t0": 8.953,
+      "t1": 9.211
+     }
+    ]
+   },
+   {
+    "t0": 9.211,
+    "t1": 10.468,
+    "words": [
+     {
+      "w": "animated",
+      "t0": 9.211,
+      "t1": 9.642
+     },
+     {
+      "w": "captions,",
+      "t0": 9.642,
+      "t1": 10.246
+     },
+     {
+      "w": "an",
+      "t0": 10.246,
+      "t1": 10.418
+     }
+    ]
+   },
+   {
+    "t0": 10.418,
+    "t1": 11.632000000000001,
+    "words": [
+     {
+      "w": "optional",
+      "t0": 10.418,
+      "t1": 10.849
+     },
+     {
+      "w": "hook",
+      "t0": 10.849,
+      "t1": 11.108
+     },
+     {
+      "w": "title,",
+      "t0": 11.108,
+      "t1": 11.582
+     }
+    ]
+   },
+   {
+    "t0": 11.582,
+    "t1": 12.795,
+    "words": [
+     {
+      "w": "and",
+      "t0": 11.582,
+      "t1": 11.797
+     },
+     {
+      "w": "an",
+      "t0": 11.797,
+      "t1": 11.97
+     },
+     {
+      "w": "edit",
+      "t0": 11.97,
+      "t1": 12.228
+     },
+     {
+      "w": "that",
+      "t0": 12.228,
+      "t1": 12.487
+     },
+     {
+      "w": "fits",
+      "t0": 12.487,
+      "t1": 12.745
+     }
+    ]
+   },
+   {
+    "t0": 12.745,
+    "t1": 13.485000000000001,
+    "words": [
+     {
+      "w": "the",
+      "t0": 12.745,
+      "t1": 12.961
+     },
+     {
+      "w": "video.",
+      "t0": 12.961,
+      "t1": 13.435
+     }
+    ]
+   },
+   {
+    "t0": 13.755,
+    "t1": 14.713000000000001,
+    "words": [
+     {
+      "w": "How",
+      "t0": 13.755,
+      "t1": 13.944
+     },
+     {
+      "w": "many",
+      "t0": 13.944,
+      "t1": 14.171
+     },
+     {
+      "w": "Shorts",
+      "t0": 14.171,
+      "t1": 14.474
+     },
+     {
+      "w": "are",
+      "t0": 14.474,
+      "t1": 14.663
+     }
+    ]
+   },
+   {
+    "t0": 14.663,
+    "t1": 15.622,
+    "words": [
+     {
+      "w": "hiding",
+      "t0": 14.663,
+      "t1": 14.966
+     },
+     {
+      "w": "in",
+      "t0": 14.966,
+      "t1": 15.118
+     },
+     {
+      "w": "your",
+      "t0": 15.118,
+      "t1": 15.345
+     },
+     {
+      "w": "last",
+      "t0": 15.345,
+      "t1": 15.572
+     }
+    ]
+   },
+   {
+    "t0": 15.572,
+    "t1": 16.114,
+    "words": [
+     {
+      "w": "webinar?",
+      "t0": 15.572,
+      "t1": 16.064
+     }
+    ]
+   }
+  ]
+ }
+}

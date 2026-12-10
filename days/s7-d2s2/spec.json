@@ -1,0 +1,216 @@
+{
+ "series": "Dynavids · what's inside",
+ "lang": "en-us",
+ "speed": 1.1,
+ "cover": 0.5,
+ "pad": 0.22,
+ "real_footage_required": true,
+ "hook_frame0": true,
+ "id": "d2s2",
+ "date": "2026-12-11",
+ "slot": "S2",
+ "voice": "af_heart",
+ "topic": "5,000+ ready-made cartoon characters",
+ "pillar": "Characters",
+ "qc": {
+  "length": [
+   12,
+   34
+  ]
+ },
+ "scenes": [
+  {
+   "type": "stat",
+   "value": 5000,
+   "suf": "+",
+   "sub": "ready-made characters",
+   "sub2": "Pick one. Use it. Edit it.",
+   "tiles": [
+    {
+     "src": "../../inputs/verified/chars/00.png"
+    },
+    {
+     "src": "../../inputs/verified/chars/01.png"
+    },
+    {
+     "src": "../../inputs/verified/chars/02.png"
+    },
+    {
+     "src": "../../inputs/verified/chars/03.png"
+    },
+    {
+     "src": "../../inputs/verified/chars/04.png"
+    },
+    {
+     "src": "../../inputs/verified/chars/05.png"
+    },
+    {
+     "src": "../../inputs/verified/chars/06.png"
+    },
+    {
+     "src": "../../inputs/verified/chars/07.png"
+    }
+   ],
+   "kick": "Dynavids Character Library",
+   "head": "Need a cast? *Pick one.*",
+   "say": "Five thousand plus ready-made cartoon characters.",
+   "nocap": true,
+   "min": 3.6,
+   "count": 0.4
+  },
+  {
+   "type": "tiles",
+   "tiles": [
+    {
+     "src": "../../inputs/verified/chars/08.png"
+    },
+    {
+     "src": "../../inputs/verified/chars/09.png"
+    },
+    {
+     "src": "../../inputs/verified/chars/10.png"
+    },
+    {
+     "src": "../../inputs/verified/chars/11.png"
+    },
+    {
+     "src": "../../inputs/verified/chars/12.png"
+    },
+    {
+     "src": "../../inputs/verified/chars/13.png"
+    },
+    {
+     "src": "../../inputs/verified/chars/14.png"
+    },
+    {
+     "src": "../../inputs/verified/chars/15.png"
+    },
+    {
+     "src": "../../inputs/verified/chars/16.png"
+    },
+    {
+     "src": "../../inputs/verified/chars/17.png"
+    },
+    {
+     "src": "../../inputs/verified/chars/18.png"
+    },
+    {
+     "src": "../../inputs/verified/chars/19.png"
+    },
+    {
+     "src": "../../inputs/verified/chars/20.png"
+    },
+    {
+     "src": "../../inputs/verified/chars/21.png"
+    },
+    {
+     "src": "../../inputs/verified/chars/22.png"
+    },
+    {
+     "src": "../../inputs/verified/chars/23.png"
+    },
+    {
+     "src": "../../inputs/verified/chars/24.png"
+    },
+    {
+     "src": "../../inputs/verified/chars/25.png"
+    },
+    {
+     "src": "../../inputs/verified/chars/26.png"
+    },
+    {
+     "src": "../../inputs/verified/chars/27.png"
+    },
+    {
+     "src": "../../inputs/verified/chars/28.png"
+    },
+    {
+     "src": "../../inputs/verified/chars/29.png"
+    },
+    {
+     "src": "../../inputs/verified/chars/30.png"
+    },
+    {
+     "src": "../../inputs/verified/chars/31.png"
+    },
+    {
+     "src": "../../inputs/verified/chars/32.png"
+    },
+    {
+     "src": "../../inputs/verified/chars/33.png"
+    },
+    {
+     "src": "../../inputs/verified/chars/34.png"
+    },
+    {
+     "src": "../../inputs/verified/chars/35.png"
+    },
+    {
+     "src": "../../inputs/verified/chars/36.png"
+    },
+    {
+     "src": "../../inputs/verified/chars/37.png"
+    },
+    {
+     "src": "../../inputs/verified/chars/38.png"
+    },
+    {
+     "src": "../../inputs/verified/chars/39.png"
+    }
+   ],
+   "cols": 5,
+   "scroll": 60,
+   "kick": "Kids · work · sports · fantasy · animals",
+   "head": "Every one *edits*",
+   "say": "Kids, teachers, athletes, wizards, cats and robots. Every single one opens in the editor.",
+   "min": 4.6,
+   "bgc": "#d9ecf7"
+  },
+  {
+   "type": "checklist",
+   "items": [
+    "Pick from 5,000+ in 14 categories",
+    "Change hair, outfit, colors, glasses",
+    "Or describe one, AI draws it",
+    "2D or rigged 3D (95 models)",
+    "Own voice + lip-sync in stories"
+   ],
+   "kick": "Your own characters",
+   "head": "Make yours *in a minute*",
+   "say": "Or describe a new one and AI draws it. Two D or three D, with its own voice and lip sync.",
+   "min": 5.0
+  },
+  {
+   "type": "outro",
+   "head": "",
+   "url": "dynavids.com",
+   "cta": "Pick a character. Tell a story.",
+   "tag": "Free plan: 2 characters, 1 episode",
+   "say": "Free plan includes two characters. Start free.",
+   "min": 2.6
+  }
+ ],
+ "platforms": {
+  "ig": {
+   "scenes": {
+    "3": {
+     "say": "Free plan includes two characters. Start with the link in bio."
+    }
+   }
+  },
+  "yt": {
+   "scenes": {
+    "3": {
+     "say": "Subscribe. The free plan includes two characters."
+    }
+   }
+  },
+  "li": {
+   "scenes": {
+    "3": {
+     "say": "Which character would represent your brand?"
+    }
+   }
+  }
+ }
+}

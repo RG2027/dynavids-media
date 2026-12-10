@@ -1,0 +1,91 @@
+{
+ "series": "Dynavids · what's inside",
+ "lang": "en-us",
+ "speed": 1.1,
+ "cover": 0.5,
+ "pad": 0.22,
+ "real_footage_required": false,
+ "hook_frame0": true,
+ "id": "d4s1",
+ "date": "2026-12-13",
+ "slot": "S1",
+ "voice": "bf_emma",
+ "topic": "Brand Kits: your logo, colors and fonts on every video",
+ "pillar": "Brand Kit",
+ "qc": {
+  "length": [
+   12,
+   34
+  ]
+ },
+ "scenes": [
+  {
+   "type": "brand",
+   "mono": "B",
+   "kick": "Brand Kit",
+   "head": "On-brand. *Every video.*",
+   "say": "Save your logo, colors, fonts, tone, intro, outro and call to action once.",
+   "min": 5.2,
+   "nocap": true
+  },
+  {
+   "type": "brand",
+   "mono": "B",
+   "colors": [
+    "#6ea8ff",
+    "#101826",
+    "#ffd166",
+    "#ef476f"
+   ],
+   "kick": "Applied automatically",
+   "head": "Every *format*",
+   "say": "Dynavids applies them to every video, in every format.",
+   "min": 4.0
+  },
+  {
+   "type": "checklist",
+   "items": [
+    "Starter: 1 Brand Kit",
+    "Pro: 3 Brand Kits",
+    "Studio: 10 Brand Kits",
+    "Business: 25 Brand Kits"
+   ],
+   "kick": "One per client or product",
+   "head": "Agencies: *25 brands*",
+   "say": "One kit on Starter, up to twenty five on Business. One per client.",
+   "min": 4.2
+  },
+  {
+   "type": "outro",
+   "head": "",
+   "url": "dynavids.com",
+   "cta": "Your brand. Every video.",
+   "tag": "Start free · 150 credits",
+   "say": "Set your brand once. Start free.",
+   "min": 2.6
+  }
+ ],
+ "platforms": {
+  "ig": {
+   "scenes": {
+    "3": {
+     "say": "Set your brand once. Link in bio."
+    }
+   }
+  },
+  "yt": {
+   "scenes": {
+    "3": {
+     "say": "Subscribe for more Dynavids features."
+    }
+   }
+  },
+  "li": {
+   "scenes": {
+    "3": {
+     "say": "How many brands does your team manage?"
+    }
+   }
+  }
+ }
+}

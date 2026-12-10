@@ -1,0 +1,120 @@
+{
+ "series": "Dynavids · what's inside",
+ "lang": "en-us",
+ "speed": 1.1,
+ "cover": 0.5,
+ "pad": 0.22,
+ "real_footage_required": true,
+ "hook_frame0": true,
+ "id": "d2s1",
+ "date": "2026-12-11",
+ "slot": "S1",
+ "voice": "bf_emma",
+ "topic": "Auto Mode: one topic in, a finished motion-graphics video out",
+ "pillar": "Auto Mode",
+ "qc": {
+  "length": [
+   12,
+   34
+  ]
+ },
+ "scenes": [
+  {
+   "type": "clip",
+   "kick": "Real Dynavids output",
+   "head": "One topic typed. *This came out.*",
+   "clip": {
+    "src": "../../inputs/verified/fastest-route.mp4",
+    "start": 26.3,
+    "dur": 4.2
+   },
+   "say": "One topic typed. This came out.",
+   "nocap": true,
+   "min": 4.2
+  },
+  {
+   "type": "steps",
+   "items": [
+    "Research",
+    "Script",
+    "Voiceover",
+    "Motion graphics",
+    "Final render"
+   ],
+   "kick": "Auto Mode does every step",
+   "head": "You type. *It builds.*",
+   "say": "Auto Mode researches, writes, voices, animates and renders. In one run.",
+   "min": 4.6
+  },
+  {
+   "type": "clip",
+   "kick": "Realistic 3D · real output",
+   "head": "Inside a *web backend*",
+   "clip": {
+    "src": "../../inputs/verified/r3d-architecture.mp4",
+    "start": 1.0,
+    "dur": 3.4
+   },
+   "say": "Same one-line start.",
+   "nocap": true,
+   "min": 3.4
+  },
+  {
+   "type": "clip",
+   "kick": "Finance explainer",
+   "head": "Options, *explained*",
+   "clip": {
+    "src": "../../inputs/verified/r3d-finance.mp4",
+    "start": 1.0,
+    "dur": 3.2
+   },
+   "say": "",
+   "nocap": true,
+   "min": 3.2
+  },
+  {
+   "type": "kinetic",
+   "lines": [
+    "Explainers",
+    "Stories",
+    "Up to 10 minutes"
+   ],
+   "kick": "It picks the category and the look",
+   "head": "Motion graphics, *generated*",
+   "say": "It picks the right kind of video and the look. Up to ten minutes long.",
+   "min": 3.6
+  },
+  {
+   "type": "outro",
+   "head": "",
+   "url": "dynavids.com",
+   "cta": "Type a topic. Get the video.",
+   "tag": "Start free · 150 credits",
+   "say": "Type a topic. Your first video is free.",
+   "min": 2.6
+  }
+ ],
+ "platforms": {
+  "ig": {
+   "scenes": {
+    "5": {
+     "say": "Type a topic. Your first video is free. Link in bio."
+    }
+   }
+  },
+  "yt": {
+   "scenes": {
+    "5": {
+     "say": "Subscribe, then type your first topic free."
+    }
+   }
+  },
+  "li": {
+   "scenes": {
+    "5": {
+     "say": "Which topic would your team automate first?"
+    }
+   }
+  }
+ }
+}

@@ -274,7 +274,7 @@ def main():
         for t in sc.get("tiles", []):
             p = (day / t["src"]).resolve()
             if not p.exists(): sys.exit(f"QC FAIL: tile missing: {p}")
-            t["path"] = str(p); t["src"] = "data:image/webp;base64," + base64.b64encode(p.read_bytes()).decode()
+            t["path"] = str(p); t["src"] = "data:image/" + {".png": "png", ".jpg": "jpeg", ".jpeg": "jpeg"}.get(p.suffix.lower(), "webp") + ";base64," + base64.b64encode(p.read_bytes()).decode()
     report, timelines = {}, {}
     for tag, (fmt, name) in CUTS.items():
         sp = merged(base, base.get("platforms", {}).get(tag))

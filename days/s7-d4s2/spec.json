@@ -1,0 +1,123 @@
+{
+ "series": "Dynavids · what's inside",
+ "lang": "en-us",
+ "speed": 1.1,
+ "cover": 0.5,
+ "pad": 0.22,
+ "real_footage_required": false,
+ "hook_frame0": true,
+ "id": "d4s2",
+ "date": "2026-12-13",
+ "slot": "S2",
+ "voice": "am_michael",
+ "topic": "Dynavids pricing vs HeyGen, Synthesia and Vyond",
+ "pillar": "Pricing",
+ "qc": {
+  "length": [
+   12,
+   34
+  ]
+ },
+ "scenes": [
+  {
+   "type": "compare",
+   "cols": [
+    {
+     "n": "Dynavids Pro",
+     "hot": true
+    },
+    {
+     "n": "HeyGen Pro"
+    },
+    {
+     "n": "Synthesia Pro"
+    },
+    {
+     "n": "Vyond Starter"
+    }
+   ],
+   "rows": [
+    [
+     "Price / month",
+     "$69",
+     "$49",
+     "$89",
+     "$99"
+    ],
+    [
+     "Free plan",
+     "✓",
+     "✓",
+     "✓",
+     "✗"
+    ]
+   ],
+   "note": "List prices, USD, billed monthly. Checked 10 Dec 2026. Promos excluded.",
+   "kick": "Price check · Dec 2026",
+   "head": "What do you *pay*?",
+   "say": "Here's what the popular AI video tools cost each month.",
+   "min": 5.6,
+   "nocap": true,
+   "step": 0.6
+  },
+  {
+   "type": "checklist",
+   "title": "Dynavids Pro",
+   "price": "$69/mo",
+   "items": [
+    "3,000 credits a month",
+    "Up to 4K, Max quality tier",
+    "Premium ElevenLabs voices",
+    "50 cartoon episodes, 60 characters",
+    "3 Brand Kits · priority queue",
+    "100+ styles · AI Reels · 17 languages"
+   ],
+   "kick": "What $69 includes",
+   "head": "One plan. *A whole studio.*",
+   "say": "Dynavids Pro gets you four K, premium voices, fifty cartoon episodes a month, brand kits and every style.",
+   "min": 6.2
+  },
+  {
+   "type": "stat",
+   "value": 150,
+   "sub": "free credits to start",
+   "sub2": "No plan needed to try it",
+   "kick": "Try before you compare",
+   "head": "Start at *$0*",
+   "say": "And you can start free, with a hundred and fifty credits.",
+   "min": 3.2
+  },
+  {
+   "type": "outro",
+   "head": "",
+   "url": "dynavids.com",
+   "cta": "Start free. Upgrade when it works.",
+   "tag": "Start free · 150 credits",
+   "say": "Compare it yourself. Start free.",
+   "min": 2.6
+  }
+ ],
+ "platforms": {
+  "ig": {
+   "scenes": {
+    "3": {
+     "say": "Compare it yourself. Link in bio."
+    }
+   }
+  },
+  "yt": {
+   "scenes": {
+    "3": {
+     "say": "Subscribe for honest AI video tool breakdowns."
+    }
+   }
+  },
+  "li": {
+   "scenes": {
+    "3": {
+     "say": "What does your team pay for video today?"
+    }
+   }
+  }
+ }
+}

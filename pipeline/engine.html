@@ -229,6 +229,80 @@ T.outro=(lt,d,sc)=>{
  s+=`<g ${mv(ap(lt,1.5),20)}>${tx(450,650,sc.cta||'Follow for a new AI breakdown every day',32,C.ink,700,'middle','Bric')}</g>`;
  return s;
 };
+
+// ---------- feature-promo templates (Sprint 7 v2) ----------
+T.checklist=(lt,d,sc)=>{ // sc.items:[text], sc.title, sc.price
+ const it=sc.items||[],n=it.length,g=Math.min(92,(sc.price?640:740)/n),fs=Math.min(34,g*.5),st=sc.step||Math.min(.42,(d-1)/n);let s='';
+ if(sc.title)s+=`<g ${mv(ap(lt,0),20)}>${box(20,0,860,96,22,C.lime,C.lime)}${tx(60,62,sc.title,40,C.paper,800,'start','Bric')}${sc.price?tx(840,62,sc.price,40,C.paper,800,'end','Bric'):''}</g>`;
+ const y0=sc.title?150:40;
+ it.forEach((x,i)=>{const a=ap(lt,.2+i*st,.35),y=y0+i*g,pop=cl(1-Math.abs(lt-.2-i*st-.2)/.25);
+  s+=`<g ${mv(a,16)}><circle cx="58" cy="${y}" r="${g*.3+4*pop}" fill="${C.lime}"/><path d="M${58-g*.13} ${y} l${g*.09} ${g*.1} l${g*.17} ${-g*.2}" fill="none" stroke="${C.paper}" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>${tx(108,y+fs*.36,x,fs,C.ink,650)}</g>`});
+ return s;
+};
+T.compare=(lt,d,sc)=>{ // sc.cols:[{n,hot}], sc.rows:[[label,...vals]], sc.note
+ const cs=sc.cols||[],rs=sc.rows||[],lw=230,cw=(880-lw)/cs.length,rh=Math.min(120,560/(rs.length+1));let s='';
+ cs.forEach((c,j)=>{const a=ap(lt,.1+j*.15),x=lw+j*cw;if(c.hot)s+=`<rect x="${x+4}" y="0" width="${cw-8}" height="${rh*(rs.length+1)+20}" rx="20" fill="${C.lime}" opacity="${.14*a}" stroke="${C.lime}" stroke-width="3" stroke-opacity="${a}"/>`;
+  s+=`<g opacity="${a}">${wrap(c.n,11).slice(0,2).map((ln,k)=>tx(x+cw/2,rh*.45+k*30,ln,c.hot?30:26,c.hot?C.lime:C.soft,800,'middle','Bric')).join('')}</g>`});
+ rs.forEach((r,i)=>{const y=rh*(i+1)+10,a=ap(lt,.6+i*(sc.step||.45),.35);
+  s+=`<g opacity="${a}"><line x1="10" x2="890" y1="${y}" y2="${y}" stroke="${C.line}" stroke-width="2"/>${wrap(r[0],15).slice(0,2).map((ln,k)=>tx(14,y+rh*.42+k*28-(wrap(r[0],15).length>1?12:0),ln,25,C.ink,650)).join('')}`;
+  r.slice(1).forEach((v,j)=>{const x=lw+j*cw+cw/2,hot=cs[j]&&cs[j].hot,col=v==='✓'?C.lime:v==='✗'||v==='—'?'#ff6b5b':hot?C.ink:C.soft;
+   s+=tx(x,y+rh*.55,v,v.length>7?24:32,col,hot?800:600,'middle',hot?'Bric':'Geist')});s+='</g>'});
+ if(sc.note)s+=tx(450,790,sc.note,19,C.faint,500,'middle','GMono',ap(lt,.5));
+ return s;
+};
+T.stat=(lt,d,sc)=>{ // big count-up: sc.value, sc.pre, sc.suf, sc.sub, sc.tiles (optional image strip)
+ const v=sc.value||0,k=eo(cl((lt-.1)/(sc.count||1.4))),n=Math.round(v*k).toLocaleString('en-US');
+ let s=tx(450,sc.tiles?250:390,(sc.pre||'')+n+(sc.suf||''),sc.size||190,C.lime,800,'middle','Bric');
+ s+=`<g ${mv(ap(lt,.6),20)}>${tx(450,sc.tiles?330:480,sc.sub||'',40,C.ink,700,'middle','Bric')}</g>`;
+ if(sc.sub2)s+=`<g ${mv(ap(lt,.9),20)}>${tx(450,sc.tiles?380:540,sc.sub2,28,C.soft,500,'middle')}</g>`;
+ (sc.tiles||[]).forEach((t,i)=>{const n2=sc.tiles.length,w=880/n2,x=10+i*w,y=430+ (i%2)*30,a=ap(lt,.3+i*.06,.4),bob=6*Math.sin(lt*2.4+i);
+  s+=`<image href="${t.src}" x="${x}" y="${y+bob+(1-a)*60}" width="${w}" height="${w*1.13}" opacity="${a}" preserveAspectRatio="xMidYMax meet"/>`});
+ return s;
+};
+T.tiles=(lt,d,sc)=>{ // image wall: sc.tiles, sc.cols, scroll
+ const ts=sc.tiles||[],cols=sc.cols||5,tw=(900-(cols-1)*10)/cols,th=tw*(sc.ratio||1.13),off=sc.scroll?(lt*sc.scroll)%((th+10)*Math.ceil(ts.length/cols)/2):0;let s='';
+ ts.forEach((t,i)=>{const c=i%cols,r=Math.floor(i/cols),x=c*(tw+10),y=r*(th+10)-off+(c%2?th*.35:0),a=ap(lt,(r*cols+c)*.03,.4);
+  if(y<-th||y>800)return;s+=`<g opacity="${a}"><rect x="${x}" y="${y}" width="${tw}" height="${th}" rx="16" fill="${sc.bgc||'#16201c'}" stroke="${C.line}" stroke-width="2"/><image href="${t.src}" x="${x+4}" y="${y+4}" width="${tw-8}" height="${th-8}" preserveAspectRatio="xMidYMid ${sc.fit||'meet'}"/></g>`});
+ return s;
+};
+T.modes=(lt,d,sc)=>{ // Auto vs Manual
+ const L2=sc.left||{},R2=sc.right||{};let s='';
+ [[L2,20,0],[R2,460,.5]].forEach(([m,x,dl])=>{const a=ap(lt,dl,.45),hot=m.hot;
+  s+=`<g ${mv(a,30)}>${box(x,0,420,780,26,hot?'#16200f':'#0f1513',hot?C.lime:C.line,3)}${tx(x+210,70,m.title||'',44,hot?C.lime:C.ink,800,'middle','Bric')}${tx(x+210,112,m.sub||'',22,C.soft,500,'middle','GMono')}`;
+  (m.steps||[]).forEach((st,i)=>{const b=ap(lt,dl+.5+i*.28,.3),y=170+i*(560/(m.steps.length)),on=m.auto&&i===Math.floor((lt*1.6)%m.steps.length);
+   s+=`<g opacity="${b}">${box(x+30,y,360,72,18,on?C.lime:C.card,on?C.lime:C.line,2)}${tx(x+60,y+46,(m.auto?'●  ':(i+1)+'.  ')+st,27,on?C.paper:C.ink,650)}${!m.auto&&i<m.steps.length?tx(x+370,y+46,'✎',26,C.lime,700,'end'):''}</g>`});
+  s+='</g>'});
+ return s;
+};
+T.brand=(lt,d,sc)=>{ // Brand Kit: what it stores -> applied to every format
+ const cols=sc.colors||['#c8f25a','#0a0e0c','#ff7a59','#6ea8ff'];let s='';
+ const a=ap(lt,0,.5);s+=`<g ${mv(a,20)}>${box(20,0,860,300,26,'#0f1513',C.lime,3)}${tx(56,52,'BRAND KIT',22,C.lime,700,'start','GMono')}`;
+ s+=`<circle cx="120" cy="170" r="62" fill="${cols[0]}"/>${tx(120,186,sc.mono||'A',54,C.paper,800,'middle','Bric')}${tx(120,268,'Logo',22,C.soft,600,'middle')}`;
+ cols.forEach((c,i)=>{const b=ap(lt,.4+i*.12,.3);s+=`<rect x="${230+i*70}" y="${110+(1-b)*20}" width="56" height="110" rx="14" fill="${c}" opacity="${b}" stroke="#2a3530" stroke-width="2"/>`});
+ s+=tx(345,268,'Colors',22,C.soft,600,'middle');
+ s+=`<g opacity="${ap(lt,.9)}">${tx(600,200,'Aa',110,C.ink,800,'middle','Bric')}${tx(600,268,'Fonts',22,C.soft,600,'middle')}</g>`;
+ ['Intro','Outro','CTA','Tone'].forEach((x,i)=>{const b=ap(lt,1.1+i*.15,.3);s+=`<g opacity="${b}">${box(720,82+i*50,140,40,20,C.card,C.line,2)}${tx(790,109+i*50,x,20,C.ink,650,'middle')}</g>`});
+ s+='</g>';
+ const fr=[[40,420,320,180,'16:9'],[400,360,170,302,'9:16'],[610,400,250,250,'1:1']];
+ fr.forEach((f,i)=>{const b=ap(lt,1.8+i*.35,.45),pulse=.5+.5*Math.sin(lt*3+i);
+  s+=`<g ${mv(b,40)}>${box(f[0],f[1],f[2],f[3],16,'#141b18',cols[0],3)}<rect x="${f[0]}" y="${f[1]+f[3]-26}" width="${f[2]}" height="26" rx="0" fill="${cols[0]}" opacity=".9"/>
+  <circle cx="${f[0]+26}" cy="${f[1]+26}" r="14" fill="${cols[0]}"/>${tx(f[0]+f[2]/2,f[1]+f[3]/2+10,'Your video',f[2]>200?28:22,C.ink,700,'middle','Bric')}
+  <rect x="${f[0]+f[2]*.2}" y="${f[1]+f[3]/2+24}" width="${f[2]*.6*(.6+.4*pulse)}" height="8" rx="4" fill="${cols[2]||cols[0]}"/>${tx(f[0]+f[2]/2,f[1]+f[3]+42,f[4],24,C.lime,700,'middle','GMono')}</g>`});
+ return s;
+};
+T.reels=(lt,d,sc)=>{ // long video -> AI finds moments -> captioned vertical clips
+ let s='';const a=ap(lt,0,.4),scan=cl((lt-.4)/1.6);
+ s+=`<g opacity="${a}">${box(20,20,860,190,22,'#0f1513',C.line,3)}${tx(50,62,sc.src||'LONG VIDEO · 42:10',22,C.soft,700,'start','GMono')}`;
+ for(let i=0;i<60;i++){const h=20+80*nz(i,.3);s+=`<rect x="${50+i*13.3}" y="${160-h}" width="9" height="${h}" rx="3" fill="#2b3a33"/>`}
+ const hits=sc.hits||[.18,.47,.81];hits.forEach((h,i)=>{const on=scan>h;s+=`<rect x="${50+h*800-30}" y="70" width="60" height="100" rx="8" fill="${C.lime}" opacity="${on?.35:0}" stroke="${C.lime}" stroke-width="${on?3:0}"/>`});
+ s+=`<rect x="${50+scan*800}" y="66" width="4" height="110" fill="${C.lime}"/></g>`;
+ const labels=sc.labels||['Hook','Best moment','Payoff'];
+ labels.forEach((l,i)=>{const b=ap(lt,1+hits[i]*1.6+.3,.45),x=60+i*280,y=280;
+  s+=`<g ${mv(b,60)}>${box(x,y,220,390,22,'#141b18',C.lime,3)}<rect x="${x+16}" y="${y+16}" width="188" height="250" rx="12" fill="#22302a"/>
+  ${tx(x+110,y+150,'▶',60,C.lime,700,'middle')}<rect x="${x+20}" y="${y+290}" width="180" height="40" rx="10" fill="${C.paper}"/>${tx(x+110,y+318,(sc.caps||['BIG','WOW','YES'])[i],24,C.lime,800,'middle','Bric')}
+  ${tx(x+110,y+372,l,24,C.ink,700,'middle')}${tx(x+110,y+430,'9:16 · captions',20,C.soft,500,'middle','GMono')}</g>`});
+ return s;
+};
 function wrap(s,n){const w=s.split(' '),o=[];let c='';w.forEach(x=>{if((c+' '+x).trim().length>n&&c){o.push(c);c=x}else c=(c+' '+x).trim()});if(c)o.push(c);return o}
 // ---------- frame ----------
 function seek(t){

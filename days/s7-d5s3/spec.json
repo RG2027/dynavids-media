@@ -1,0 +1,112 @@
+{
+ "series": "Dynavids · what's inside",
+ "lang": "en-us",
+ "speed": 1.1,
+ "cover": 0.5,
+ "pad": 0.22,
+ "real_footage_required": true,
+ "hook_frame0": true,
+ "id": "d5s3",
+ "date": "2026-12-14",
+ "slot": "S3",
+ "voice": "am_michael",
+ "topic": "Motion graphics made automatically: real outputs",
+ "pillar": "Auto Mode",
+ "qc": {
+  "length": [
+   12,
+   34
+  ]
+ },
+ "scenes": [
+  {
+   "type": "clip",
+   "kick": "Real Dynavids output",
+   "head": "Money, *animated*",
+   "clip": {
+    "src": "../../inputs/verified/r3d-finance.mp4",
+    "start": 1.0,
+    "dur": 4.2
+   },
+   "say": "Money, animated.",
+   "nocap": true,
+   "min": 4.2
+  },
+  {
+   "type": "clip",
+   "kick": "Realistic 3D",
+   "head": "An x-ray *in 3D*",
+   "clip": {
+    "src": "../../inputs/verified/charger_1080x1920.mp4",
+    "start": 4.0,
+    "dur": 3.2
+   },
+   "say": "An X-ray in 3D.",
+   "nocap": true,
+   "min": 3.2
+  },
+  {
+   "type": "clip",
+   "kick": "Maps explainer",
+   "head": "Routes, *visualized*",
+   "clip": {
+    "src": "../../inputs/verified/fastest-route.mp4",
+    "start": 26.3,
+    "dur": 3.2
+   },
+   "say": "Routes, visualized.",
+   "nocap": true,
+   "min": 3.2
+  },
+  {
+   "type": "clip",
+   "kick": "History",
+   "head": "Rome, *rebuilt*",
+   "clip": {
+    "src": "../../inputs/verified/r3d-story.mp4",
+    "start": 1.0,
+    "dur": 3.2
+   },
+   "say": "Rome, rebuilt.",
+   "nocap": true,
+   "min": 3.2
+  },
+  {
+   "type": "kinetic",
+   "lines": [
+    "No editor.",
+    "No timeline.",
+    "One topic."
+   ],
+   "kick": "Every clip above",
+   "head": "All *automatic*",
+   "say": "No editor. No timeline. Just one topic.",
+   "min": 3.2
+  },
+  {
+   "type": "outro",
+   "head": "",
+   "url": "dynavids.com",
+   "cta": "Type a topic. Get the video.",
+   "tag": "Start free · 150 credits",
+   "say": "Comment a topic. We'll animate the best one.",
+   "min": 2.6
+  }
+ ],
+ "platforms": {
+  "ig": {
+   "scenes": {
+    "5": {
+     "say": "Comment a topic. Link in bio."
+    }
+   }
+  },
+  "yt": {
+   "scenes": {
+    "5": {
+     "say": "Comment a topic and subscribe."
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,235 @@
+{
+ "series": "Dynavids · what's inside",
+ "lang": "en-us",
+ "speed": 1.1,
+ "cover": 0.5,
+ "pad": 0.22,
+ "real_footage_required": true,
+ "hook_frame0": true,
+ "id": "d7s2",
+ "date": "2026-12-16",
+ "slot": "S2",
+ "voice": "am_michael",
+ "topic": "Dynavids in 25 seconds: everything inside",
+ "pillar": "Recap",
+ "qc": {
+  "length": [
+   12,
+   34
+  ]
+ },
+ "scenes": [
+  {
+   "type": "clip",
+   "kick": "Auto Mode",
+   "head": "Explainers",
+   "clip": {
+    "src": "../../inputs/verified/fastest-route.mp4",
+    "start": 26.3,
+    "dur": 2.6
+   },
+   "say": "Explainers.",
+   "nocap": true,
+   "min": 2.6
+  },
+  {
+   "type": "tiles",
+   "tiles": [
+    {
+     "src": "../../inputs/verified/chars/00.png"
+    },
+    {
+     "src": "../../inputs/verified/chars/01.png"
+    },
+    {
+     "src": "../../inputs/verified/chars/02.png"
+    },
+    {
+     "src": "../../inputs/verified/chars/03.png"
+    },
+    {
+     "src": "../../inputs/verified/chars/04.png"
+    },
+    {
+     "src": "../../inputs/verified/chars/05.png"
+    },
+    {
+     "src": "../../inputs/verified/chars/06.png"
+    },
+    {
+     "src": "../../inputs/verified/chars/07.png"
+    },
+    {
+     "src": "../../inputs/verified/chars/08.png"
+    },
+    {
+     "src": "../../inputs/verified/chars/09.png"
+    },
+    {
+     "src": "../../inputs/verified/chars/10.png"
+    },
+    {
+     "src": "../../inputs/verified/chars/11.png"
+    },
+    {
+     "src": "../../inputs/verified/chars/12.png"
+    },
+    {
+     "src": "../../inputs/verified/chars/13.png"
+    },
+    {
+     "src": "../../inputs/verified/chars/14.png"
+    }
+   ],
+   "cols": 5,
+   "kick": "5,000+ characters",
+   "head": "Characters",
+   "say": "Characters.",
+   "min": 1.8,
+   "bgc": "#d9ecf7",
+   "nocap": true
+  },
+  {
+   "type": "clip",
+   "kick": "Story Studio",
+   "head": "Stories",
+   "clip": {
+    "src": "../../inputs/verified/story-engine.mp4",
+    "start": 3.3,
+    "dur": 3.1,
+    "audio": true
+   },
+   "say": "",
+   "nocap": true,
+   "min": 3.1
+  },
+  {
+   "type": "reels",
+   "kick": "AI Reels",
+   "head": "Reels",
+   "say": "Reels.",
+   "min": 2.2,
+   "nocap": true
+  },
+  {
+   "type": "tiles",
+   "tiles": [
+    {
+     "src": "../../inputs/verified/styles/cinematic.webp"
+    },
+    {
+     "src": "../../inputs/verified/styles/anime.webp"
+    },
+    {
+     "src": "../../inputs/verified/styles/cartoon.webp"
+    },
+    {
+     "src": "../../inputs/verified/styles/blueprint.webp"
+    },
+    {
+     "src": "../../inputs/verified/styles/dashboard.webp"
+    },
+    {
+     "src": "../../inputs/verified/styles/comic_halftone.webp"
+    },
+    {
+     "src": "../../inputs/verified/styles/chalkboard.webp"
+    },
+    {
+     "src": "../../inputs/verified/styles/circuit_board.webp"
+    },
+    {
+     "src": "../../inputs/verified/styles/art_deco.webp"
+    },
+    {
+     "src": "../../inputs/verified/styles/animation_2d.webp"
+    },
+    {
+     "src": "../../inputs/verified/styles/clay.webp"
+    },
+    {
+     "src": "../../inputs/verified/styles/dark_documentary.webp"
+    }
+   ],
+   "cols": 4,
+   "ratio": 1.25,
+   "fit": "slice",
+   "kick": "100+ styles",
+   "head": "Styles",
+   "say": "A hundred plus styles.",
+   "min": 2.2,
+   "nocap": true
+  },
+  {
+   "type": "brand",
+   "kick": "Brand Kits",
+   "head": "Your brand",
+   "say": "Your brand.",
+   "min": 2.2,
+   "nocap": true
+  },
+  {
+   "type": "modes",
+   "left": {
+    "title": "Auto",
+    "sub": "FAST",
+    "auto": true,
+    "hot": true,
+    "steps": [
+     "Researching",
+     "Writing",
+     "Building visuals",
+     "Rendering"
+    ]
+   },
+   "right": {
+    "title": "Manual",
+    "sub": "CONTROL",
+    "steps": [
+     "Research",
+     "Script",
+     "Scenes",
+     "Previews",
+     "Final render"
+    ]
+   },
+   "kick": "Auto or Manual",
+   "head": "Your way",
+   "say": "Auto or manual.",
+   "min": 2.2,
+   "nocap": true
+  },
+  {
+   "type": "outro",
+   "head": "",
+   "url": "dynavids.com",
+   "cta": "Type a topic. Get the video.",
+   "tag": "Start free · 150 credits",
+   "say": "One studio. Start free.",
+   "min": 2.6
+  }
+ ],
+ "platforms": {
+  "ig": {
+   "scenes": {
+    "7": {
+     "say": "One studio. Start free. Link in bio."
+    }
+   }
+  },
+  "yt": {
+   "scenes": {
+    "7": {
+     "say": "Subscribe and start free."
+    }
+   }
+  },
+  "li": {
+   "scenes": {
+    "7": {
+     "say": "Which feature would your team use first?"
+    }
+   }
+  }
+ }
+}

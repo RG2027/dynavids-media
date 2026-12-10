@@ -1,0 +1,105 @@
+{
+ "series": "Dynavids · what's inside",
+ "lang": "en-us",
+ "speed": 1.1,
+ "cover": 0.5,
+ "pad": 0.22,
+ "real_footage_required": false,
+ "hook_frame0": true,
+ "id": "d4s3",
+ "date": "2026-12-13",
+ "slot": "S3",
+ "voice": "af_heart",
+ "topic": "Everything in the Dynavids Business plan",
+ "pillar": "Plans",
+ "qc": {
+  "length": [
+   12,
+   34
+  ]
+ },
+ "scenes": [
+  {
+   "type": "checklist",
+   "title": "Business",
+   "price": "$349/mo",
+   "items": [
+    "20,000 credits / month",
+    "500 cartoon episodes/mo, 500 characters",
+    "All visual styles: 3D, anime, cartoon, HUD",
+    "Up to 4K with the Max quality tier",
+    "Premium ElevenLabs voices",
+    "Priority rendering queue",
+    "8 videos in production at once",
+    "1,000 projects · 25 Brand Kits",
+    "1 TB storage · videos kept 2 years",
+    "Dedicated support"
+   ],
+   "kick": "For teams and agencies",
+   "head": "The *whole studio*",
+   "say": "Twenty thousand credits a month. Five hundred cartoon episodes. Four K. Premium voices. Eight videos rendering at once. A terabyte of storage. And dedicated support.",
+   "min": 9.5,
+   "step": 0.62,
+   "nocap": true
+  },
+  {
+   "type": "bars",
+   "items": [
+    [
+     "Lite",
+     300,
+     "300"
+    ],
+    [
+     "Starter",
+     1000,
+     "1,000"
+    ],
+    [
+     "Pro",
+     3000,
+     "3,000"
+    ],
+    [
+     "Studio",
+     8000,
+     "8,000"
+    ],
+    [
+     "Business",
+     20000,
+     "20,000"
+    ]
+   ],
+   "kick": "Monthly credits by plan",
+   "head": "Pick your *size*",
+   "say": "Plans from Lite to Business, and a free trial to start.",
+   "min": 4.0
+  },
+  {
+   "type": "outro",
+   "head": "",
+   "url": "dynavids.com",
+   "cta": "Type a topic. Get the video.",
+   "tag": "Start free · 150 credits",
+   "say": "Start free with a hundred and fifty credits.",
+   "min": 2.6
+  }
+ ],
+ "platforms": {
+  "ig": {
+   "scenes": {
+    "2": {
+     "say": "Start free. Link in bio."
+    }
+   }
+  },
+  "yt": {
+   "scenes": {
+    "2": {
+     "say": "Subscribe, then start free."
+    }
+   }
+  }
+ }
+}

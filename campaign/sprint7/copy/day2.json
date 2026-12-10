@@ -1,17 +1,41 @@
 {
  "d2s1": {
   "due": "2026-12-11T11:00:00+05:30",
-  "cover_ms": 600,
-  "note": "Replacement for planned R1 'self-demo' (render not delivered). Uses verified V2 fastest-route.mp4 with its own narration.",
+  "cover_ms": 500,
   "instagram": {
-   "text": "One topic in. This out. 🎧\n\nSound on: after the first 3 seconds, everything you hear is Dynavids' own narration. We gave it one topic, \"How Google Maps finds your fastest route\", and it researched, scripted, voiced and animated the whole thing.\n\nYour first video is free (150 credits) 👉 link in bio\n📩 Send this to the friend who always asks \"why this route?\"\n\n#explainervideo #howitworks #aivoice #aivideo #dynavids"
+   "text": "Type a topic. Get a finished motion-graphics video. ⚡\n\nAuto Mode researches, writes, voices, animates and renders, all in one run. Every clip in this video is real Dynavids output.\n\nYour first video is free 👉 link in bio\n\n#motiongraphics #aivideo #explainervideo #dynavids"
   },
   "youtube": {
-   "title": "One topic in. This video out. 🎧 #Shorts",
-   "text": "https://app.dynavids.com/auth/register?utm_source=yt&utm_medium=social&utm_campaign=sprint7&utm_content=d2s1\n\nThe narration and animation are Dynavids' own output for the topic \"How Google Maps finds your fastest route\". Start free with 150 credits.\n\n#aivideo #explainer #shorts"
+   "title": "One topic in, a finished motion-graphics video out ⚡ #Shorts",
+   "text": "https://app.dynavids.com/auth/register?utm_source=yt&utm_medium=social&utm_campaign=sprint7&utm_content=d2s1\n\nAuto Mode in Dynavids does the research, script, voiceover, motion graphics and render in one run. Clips shown are real outputs.\n\nStart free with 150 credits.\n\n#aivideo #dynavids #shorts"
   },
   "linkedin": {
-   "text": "An explainer video usually needs three people: someone to write the script, someone to record the voice, someone to animate it.\n\nThis excerpt is unedited Dynavids output for one topic, \"How Google Maps finds your fastest route\": the research, the script, the narration you hear and every animated scene. We only added the first and last few seconds.\n\nThe same works from a website URL, a PDF or a public GitHub repo, in 17 languages.\n\nTeams that explain things for a living (product, L&D, customer education): which topic would you hand over first?\n\nTry it free: https://app.dynavids.com/auth/register?utm_source=li&utm_medium=social&utm_campaign=sprint7&utm_content=d2s1\n\n#ProductMarketing #EdTech #AIVideo"
+   "text": "Most teams spend days on one explainer.\n\nIn Dynavids Auto Mode you type a topic, and it handles research, script, voiceover, motion graphics and the final render in one run, up to 10 minutes long. Every clip in this video is real output.\n\nWhich topic would your team automate first?\n\nStart free: https://app.dynavids.com/auth/register?utm_source=li&utm_medium=social&utm_campaign=sprint7&utm_content=d2s1\n\n#AIVideo #ContentMarketing #MotionGraphics"
+  }
+ },
+ "d2s2": {
+  "due": "2026-12-11T16:00:00+05:30",
+  "cover_ms": 500,
+  "instagram": {
+   "text": "5,000+ ready-made cartoon characters. Pick one. Edit it. 🎭\n\nKids, teachers, athletes, wizards, cats, robots… every character opens in the editor. Or describe your own and AI draws it.\n\nFree plan includes 2 characters 👉 link in bio\n\n#cartooncharacter #animation #storytelling #dynavids"
+  },
+  "youtube": {
+   "title": "5,000+ cartoon characters you can actually edit 🎭 #Shorts",
+   "text": "https://app.dynavids.com/auth/register?utm_source=yt&utm_medium=social&utm_campaign=sprint7&utm_content=d2s2\n\nPick from 5,000+ ready-made characters in 14 categories, edit any of them, or describe your own. 2D or rigged 3D, with lip-sync in Story Studio.\n\nStart free with 150 credits.\n\n#aivideo #dynavids #shorts"
+  },
+  "linkedin": {
+   "text": "Need a mascot or a cast for training videos?\n\nDynavids has 5,000+ ready-made cartoon characters across 14 categories. Every one is editable, and you can describe a new one and let AI draw it. They speak with their own voice and lip-sync in Story Studio.\n\nWhich character would represent your brand?\n\nStart free: https://app.dynavids.com/auth/register?utm_source=li&utm_medium=social&utm_campaign=sprint7&utm_content=d2s2\n\n#EdTech #Animation #Storytelling"
+  }
+ },
+ "d2s3": {
+  "due": "2026-12-11T20:00:00+05:30",
+  "cover_ms": 500,
+  "instagram": {
+   "text": "Episode 2. Same characters. Same world. 📺\n\nStory Studio writes a story bible, casts your characters, voices every line with lip-sync and keeps the story going, episode after episode. This scene was drawn by the Story Studio engine.\n\nComment the story you want as a series 👇\nFirst episode free 👉 link in bio\n\n#cartoon #webseries #animation #dynavids"
+  },
+  "youtube": {
+   "title": "Make a cartoon series that remembers its characters 📺 #Shorts",
+   "text": "https://app.dynavids.com/auth/register?utm_source=yt&utm_medium=social&utm_campaign=sprint7&utm_content=d2s3\n\nStory Studio keeps characters, voices and story consistent across episodes. 1 free episode, up to 500 a month on Business.\n\nStart free with 150 credits.\n\n#aivideo #dynavids #shorts"
   }
  }
 }

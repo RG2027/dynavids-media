@@ -1,0 +1,89 @@
+{
+ "series": "Dynavids · what's inside",
+ "lang": "en-us",
+ "speed": 1.1,
+ "cover": 0.5,
+ "pad": 0.22,
+ "real_footage_required": true,
+ "hook_frame0": true,
+ "id": "d6s1",
+ "date": "2026-12-15",
+ "slot": "S1",
+ "voice": "bf_emma",
+ "topic": "What you get on Dynavids Pro",
+ "pillar": "Plans",
+ "qc": {
+  "length": [
+   12,
+   34
+  ]
+ },
+ "scenes": [
+  {
+   "type": "checklist",
+   "title": "Pro",
+   "price": "$69/mo",
+   "items": [
+    "3,000 credits / month",
+    "Up to 4K with the Max quality tier",
+    "Premium ElevenLabs voices",
+    "Priority rendering queue",
+    "50 cartoon episodes/mo, 60 characters",
+    "2 videos in production at once",
+    "25 projects · 3 Brand Kits · 50 GB",
+    "Videos kept 1 year"
+   ],
+   "kick": "Most popular plan",
+   "head": "Pro, *unpacked*",
+   "say": "Three thousand credits, four K, premium ElevenLabs voices, a priority queue, fifty cartoon episodes and three brand kits.",
+   "min": 7.6,
+   "step": 0.6,
+   "nocap": true
+  },
+  {
+   "type": "clip",
+   "kick": "Real output",
+   "head": "Made *for this*",
+   "clip": {
+    "src": "../../inputs/verified/charger_1080x1920.mp4",
+    "start": 7.5,
+    "dur": 3.6
+   },
+   "say": "Made for videos like this.",
+   "nocap": true,
+   "min": 3.6
+  },
+  {
+   "type": "outro",
+   "head": "",
+   "url": "dynavids.com",
+   "cta": "Type a topic. Get the video.",
+   "tag": "Start free · 150 credits",
+   "say": "Start free, upgrade when you're ready.",
+   "min": 2.6
+  }
+ ],
+ "platforms": {
+  "ig": {
+   "scenes": {
+    "2": {
+     "say": "Start free. Link in bio."
+    }
+   }
+  },
+  "yt": {
+   "scenes": {
+    "2": {
+     "say": "Subscribe and start free."
+    }
+   }
+  },
+  "li": {
+   "scenes": {
+    "2": {
+     "say": "Is 4K worth it for your team's videos?"
+    }
+   }
+  }
+ }
+}

@@ -26,3 +26,8 @@ Plan: `campaign/sprint7/PLAN.md` (content, copy, QC, failure rules). Everything 
 11. **Report:** `reports/s7-<ID>.md` + log entry; commit + push; final message: slot, topic, per-platform status (scheduled time / published URL / failed), checkpoint metrics, sign-ups by UTM, next-slot adjustment.
 
 Never: publish a mock-up as product, invent prompts/comments/votes/numbers, claim anything outside PLAN §1.3, report "scheduled" as "published", buy engagement.
+
+## v2 (10 Dec 22:00 IST) — feature campaign, D2–D7
+- Every D2–D7 slot is prerendered in `media/s7-<ID>/` with copy in `campaign/sprint7/copy/day<N>.json`. Only slots Rahul marked `approved` in `slots.json` are scheduled; others SKIP.
+- **Price gate (every slot whose `facts_check` lists pages):** before scheduling, WebFetch each listed page. If any price, credit or limit shown in that slot's spec or copy differs from the live page → SKIP with the difference in the report (do not edit and publish).
+- Claims allowed in v2: `campaign/sprint7/PLAN.md` § "v2 verified facts". Nothing else.

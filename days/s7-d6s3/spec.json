@@ -1,0 +1,81 @@
+{
+ "series": "Dynavids · what's inside",
+ "lang": "en-us",
+ "speed": 1.1,
+ "cover": 0.5,
+ "pad": 0.22,
+ "real_footage_required": false,
+ "hook_frame0": true,
+ "id": "d6s3",
+ "date": "2026-12-15",
+ "slot": "S3",
+ "voice": "am_michael",
+ "topic": "AI Reels for sports: wickets, sixes, run-outs",
+ "pillar": "AI Reels",
+ "qc": {
+  "length": [
+   12,
+   34
+  ]
+ },
+ "scenes": [
+  {
+   "type": "reels",
+   "src": "MATCH HIGHLIGHTS · 3:12:40",
+   "labels": [
+    "Wicket",
+    "Six",
+    "Run-out"
+   ],
+   "caps": [
+    "OUT!",
+    "SIX!",
+    "GONE!"
+   ],
+   "kick": "AI Reels · cricket",
+   "head": "Full match in. *Moments out.*",
+   "say": "Drop in a full cricket match.",
+   "min": 4.0,
+   "nocap": true
+  },
+  {
+   "type": "checklist",
+   "items": [
+    "Finds wickets, catches, LBWs",
+    "Sixes, fours and run-outs",
+    "Cuts each one vertical",
+    "Bold captions on every clip",
+    "Ready for Shorts and Reels"
+   ],
+   "kick": "What it recognizes",
+   "head": "Every *big moment*",
+   "say": "It finds wickets, catches, run outs, sixes and fours, and cuts each one with captions.",
+   "min": 5.0
+  },
+  {
+   "type": "outro",
+   "head": "",
+   "url": "dynavids.com",
+   "cta": "Paste a link. Get Reels.",
+   "tag": "Start free · 150 credits",
+   "say": "Paste a match. Get the highlights.",
+   "min": 2.6
+  }
+ ],
+ "platforms": {
+  "ig": {
+   "scenes": {
+    "2": {
+     "say": "Paste a match. Get the highlights. Link in bio."
+    }
+   }
+  },
+  "yt": {
+   "scenes": {
+    "2": {
+     "say": "Subscribe for more."
+    }
+   }
+  }
+ }
+}

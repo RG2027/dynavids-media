@@ -1,0 +1,90 @@
+{
+ "series": "Dynavids · what's inside",
+ "lang": "en-us",
+ "speed": 1.1,
+ "cover": 0.5,
+ "pad": 0.22,
+ "real_footage_required": false,
+ "hook_frame0": true,
+ "id": "d3s1",
+ "date": "2026-12-12",
+ "slot": "S1",
+ "voice": "bf_emma",
+ "topic": "AI Reels: one long video in, captioned Shorts out",
+ "pillar": "AI Reels",
+ "qc": {
+  "length": [
+   12,
+   34
+  ]
+ },
+ "scenes": [
+  {
+   "type": "reels",
+   "kick": "AI Reels",
+   "head": "Long video in. *Shorts out.*",
+   "say": "Paste a YouTube link or upload a long video.",
+   "min": 3.6,
+   "nocap": true
+  },
+  {
+   "type": "reels",
+   "src": "FINDING HOOKS AND PAYOFFS",
+   "labels": [
+    "Strong hook",
+    "Best moment",
+    "Payoff"
+   ],
+   "kick": "AI finds the moments",
+   "head": "The *best parts*, cut",
+   "say": "AI finds the moments with the strongest hooks and payoffs, then cuts them vertical.",
+   "min": 4.6
+  },
+  {
+   "type": "checklist",
+   "items": [
+    "Word-by-word captions",
+    "Bold pop, Clean or Karaoke",
+    "Optional hook title",
+    "Edited in the video's own style",
+    "Sports: wickets, sixes, run-outs"
+   ],
+   "kick": "Every reel gets",
+   "head": "Ready to *post*",
+   "say": "Every reel gets animated captions, an optional hook title, and an edit that fits the video.",
+   "min": 4.8
+  },
+  {
+   "type": "outro",
+   "head": "",
+   "url": "dynavids.com",
+   "cta": "Paste a link. Get Reels.",
+   "tag": "Start free · 150 credits",
+   "say": "Turn one video into a week of Reels.",
+   "min": 2.6
+  }
+ ],
+ "platforms": {
+  "ig": {
+   "scenes": {
+    "3": {
+     "say": "Turn one long video into a week of Reels. Link in bio."
+    }
+   }
+  },
+  "yt": {
+   "scenes": {
+    "3": {
+     "say": "Subscribe, then paste your first link."
+    }
+   }
+  },
+  "li": {
+   "scenes": {
+    "3": {
+     "say": "How many Shorts are hiding in your last webinar?"
+    }
+   }
+  }
+ }
+}

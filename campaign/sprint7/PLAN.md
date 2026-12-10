@@ -10,6 +10,18 @@ v2 replaces v1 (9 Dec, 12:30). Every claim below was checked on 9 Dec 2026 again
 - Deterministic gate: `campaign/sprint7/slots.json` + `pipeline/preflight.py` (exit 0 go / 2 skip / 3 hold). Render gate rejects footage outside `inputs/` and segment-length drift.
 - Renderer defect found and fixed in preflight: clip scenes ran to the end of the source clip (scene 0 covered the whole video). Now trimmed per scene with a frame-count check.
 
+## v2 verified facts (10 Dec 2026, from code + live site) — supersedes §1.3 for D2–D7
+Sources: `app-dynavids/scripts/seed_pricing_plans.py`, `services/story_studio/presets.py`, `constants/visual_styles.py`, `dynavids/src/content.js`, dynavids.com/pricing.
+- Auto Mode: topic or link → research, script, voiceover, scenes, final render in one run; picks category and look; up to 10 minutes. Manual Mode: review/edit research, script, scenes, previews before final render.
+- Characters: 5,000+ ready-made (library = 5,535 incl. 95 rigged 3D models), 14 categories, every one editable; describe one and AI draws it; own voice + lip-sync in stories; 2D or 3D.
+- Story Studio: story bible, casting, every line voiced with lip-sync, episode after episode; 2D or 3D sets (parks, forests, villages, beaches, homes, classrooms); props, weather, SFX. Episodes/mo: Free 1, Lite 4, Starter 15, Pro 50, Studio 150, Business 500.
+- AI Reels: YouTube link or upload → strongest hooks/payoffs → vertical captioned clips; captions Bold pop / Clean / Karaoke; optional hook title; cricket moments (wickets, catches, run-outs, LBWs, sixes, fours).
+- Styles: say "100+" only (code 125 / site 118 / pricing copy 24 disagree). Adaptive, Mixed, Custom looks. 16:9, 9:16, 1:1; up to 4K on Pro+; translator 17 languages (Starter+); one-click reframe.
+- Brand Kit: logo, colors, fonts, tone, intro, outro, CTA applied to every video. Kits: Starter 1, Pro 3, Studio 10, Business 25.
+- Prices (USD, billed monthly): Free $0 (150 one-time credits), Lite $12, Starter $29, Pro $69, Studio $149, Business $349. Credits/mo 300 / 1,000 / 3,000 / 8,000 / 20,000. Pro: 4K Max tier, premium ElevenLabs voices, priority queue, 2 parallel, 25 projects, 50 GB, kept 1 yr. Business: user-supplied list (= seed `included_features`).
+- Competitors (list, USD, billed monthly, checked 10 Dec 2026, promos excluded): HeyGen Pro $49 (free plan yes), Synthesia Pro $89 (free plan yes), Vyond Starter $99 (no free plan). Never claim a competitor lacks a feature.
+- Story Studio scenes in D2-S3/D5-S2/D6-S2/D7-S2 are drawn by the product's own runtime (`story_runtime.js`) with library presets; label them "Story Studio engine render", never "made in one click". Character tiles are `DynaStory.puppetSvg` renders of real library presets.
+
 ---
 
 ## 0. What changed from v1
