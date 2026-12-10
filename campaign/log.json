@@ -283,7 +283,7 @@
   "id": "s7-d1s1",
   "date": "2026-12-10",
   "run": "07:52 IST",
-  "status": "HOLD",
+  "status": "HOLD lifted by Rahul 2026-12-10 ~21:10 IST; d1s1 + d1s3 all sent",
   "stage": "facts_check",
   "buffer": {
    "instagram": "6b19373c8518de05f27dd151",
@@ -293,6 +293,17 @@
   "buffer_status": "scheduled 11:00 IST (pre-approved 9 Dec; not touched by this run)",
   "error": "dynavids.com /pricing, /changelog and app.dynavids.com unreachable (proxy 403); WebFetch permission unanswered",
   "posts_created": [],
-  "task_disabled": true
+  "task_disabled": false,
+  "urls": {
+   "d1s1": {
+    "instagram": "https://www.instagram.com/reel/DgwaE82NKiU/",
+    "youtube": "https://www.youtube.com/shorts/CZujE0MEL0I",
+    "linkedin": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7536663674715906048"
+   },
+   "d1s3": {
+    "instagram": "https://www.instagram.com/reel/DgxX_0NzSB5/",
+    "youtube": "https://www.youtube.com/shorts/lwrW2z6dhCE"
+   }
+  }
  }
 ]
