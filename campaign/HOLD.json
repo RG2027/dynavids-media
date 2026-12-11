@@ -1,0 +1,10 @@
+{
+  "id": "d2s1",
+  "stage": "price_gate",
+  "error": "Could not verify dynavids.com/pricing (slot facts_check). WebFetch was refused with PROVENANCE_REQUIRED: the permission request for the URL was not answered in time. The UTM register link could not be checked for the same reason. Price gate and UTM check unverified, so nothing was uploaded or scheduled.",
+  "time": "2026-12-11T07:58:22+05:30",
+  "files": ["media/s7-d2s1/", "days/s7-d2s1/spec.json", "campaign/sprint7/copy/day2.json", "reports/s7-d2s1.md"],
+  "posts_created_this_run": [],
+  "previous_slot_d1s3": "Buffer: IG 6b19373df3695070411c33da sent 2026-12-10 20:02:40 IST; YT 6b19373d9ed241940f4e83cd sent 20:01:16 IST; no errors",
+  "resume": "Allow WebFetch for dynavids.com and app.dynavids.com for this task (or confirm prices manually), delete campaign/HOLD.json, switch the scheduled task back on."
+}
