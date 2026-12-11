@@ -305,5 +305,12 @@
     "youtube": "https://www.youtube.com/shorts/lwrW2z6dhCE"
    }
   }
+ },
+ {
+  "id": "d2s2",
+  "event": "HOLD",
+  "stage": "price_gate",
+  "time": "2026-12-11T12:58:40+05:30",
+  "prev_slot_d2s1": "IG/YT/LI sent"
  }
 ]
