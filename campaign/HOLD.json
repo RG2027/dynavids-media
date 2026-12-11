@@ -1,0 +1,8 @@
+{
+  "id": "d2s3",
+  "stage": "verify_previous_slot + price_gate",
+  "error": "1) Previous slot d2s2 YouTube post 6b1bb31b4e88544f859338eb is status 'error' in Buffer: 'The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.' (sentAt null; IG 6b1bb31ac1057e0cdfe8b3e3 and LI 6b1bb31b4e88544f85933a9a sent). 2) Price gate not verifiable: WebFetch of dynavids.com/pricing and the UTM register link refused (PROVENANCE_REQUIRED, permission request not answered in time).",
+  "time": "2026-12-11T16:59:00+05:30",
+  "files": ["reports/s7-d2s3.md", "media/s7-d2s3/", "days/s7-d2s3/spec.json", "campaign/sprint7/copy/day2.json"],
+  "posts_created_this_run": []
+}

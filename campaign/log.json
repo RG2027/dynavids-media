@@ -312,5 +312,12 @@
   "stage": "price_gate",
   "time": "2026-12-11T12:58:40+05:30",
   "prev_slot_d2s1": "IG/YT/LI sent"
+ },
+ {
+  "id": "d2s3",
+  "event": "HOLD",
+  "stage": "verify_previous_slot + price_gate",
+  "detail": "d2s2 YT error: daily posting limit reached; /pricing fetch refused",
+  "posts_created": []
  }
 ]
