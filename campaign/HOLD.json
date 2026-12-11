@@ -1,7 +1,0 @@
-{
-  "id": "d2s2",
-  "stage": "price_gate",
-  "error": "WebFetch of dynavids.com/pricing (facts_check) and the UTM register link refused: PROVENANCE_REQUIRED (permission request not answered in time). Prices/credits/limits in the slot could not be verified against the live page.",
-  "time": "2026-12-11T12:58:40+05:30",
-  "files": ["media/s7-d2s2/", "campaign/sprint7/copy/day2.json", "reports/s7-d2s2.md"]
-}
