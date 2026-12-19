@@ -1,0 +1,10 @@
+{
+ "proposed_due": "2026-12-19T19:00:00+05:30",
+ "source": "dynavids public/media/showcase/r3d-architecture.mp4 (real Dynavids Realistic 3D render) + hook/outro cards + Kokoro af_heart narration",
+ "instagram": {
+  "text": "What happens when you open a website? 🌐\n\nYour request hits a load balancer first, which hands it to one of many servers. That server reads the data from the database, often through a Redis cache so the page loads fast.\n\nThis 3D explainer came from one typed topic in Dynavids. What should we explain next? 👇\n\n#howitworks #webdevelopment #backend #aivideo #dynavids"
+ },
+ "linkedin": {
+  "text": "What actually happens when you open a website?\n\nYour request first hits a load balancer. It sends the request to one of several servers, so no single machine gets overloaded. That server then reads the data from the database, often through a Redis cache that keeps frequent answers in memory.\n\nThe 3D explainer in this post was made with Dynavids from one typed topic: research, script, narration and animation.\n\nWhich part of your stack should we explain next?\n\n#HowItWorks #Backend #AIVideo"
+ }
+}
