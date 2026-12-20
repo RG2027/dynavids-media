@@ -1,0 +1,14 @@
+{
+ "proposed_due": "2026-12-20 (time on RG27's yes)",
+ "source": "code-rendered explainer (synthetic song spectrogram, peaks, peak-pair fingerprint) + Kokoro af_heart narration; scripts/2026-12-20",
+ "instagram": {
+  "text": "How does Shazam know a song in seconds? 🎵\n\nIt turns the sound into a spectrogram, a map of frequencies over time. Then it keeps only the loudest peaks, like stars in the sky. Pairs of those peaks become a fingerprint, and that fingerprint is matched against millions of songs.\n\nWant explainers like this for your own topic? Dynavids turns one typed topic into a video. 👇\n\n#howitworks #shazam #techexplained #aivideo #dynavids"
+ },
+ "linkedin": {
+  "text": "How does Shazam recognise a song in a few seconds?\n\n1. It turns the audio into a spectrogram, a map of frequencies over time.\n2. It keeps only the loudest peaks, a \"constellation\" of points that survives background noise.\n3. It links pairs of peaks into hashes. Those hashes are the song's fingerprint, looked up against a database of millions of tracks.\n\nSmall idea, huge scale: no need to compare whole songs, just tiny fingerprints.\n\nWe make short explainers like this at Dynavids, where one typed topic becomes a narrated video.\n\nWhat should we explain next?\n\n#HowItWorks #SignalProcessing #AIVideo"
+ },
+ "youtube": {
+  "title": "How does Shazam know a song in seconds? #shorts",
+  "text": "Spectrogram → loudest peaks → peak-pair fingerprint → match against millions of songs. Make explainers like this from one typed topic at app.dynavids.com\n\n#shorts #howitworks #shazam #techexplained"
+ }
+}
