@@ -262,7 +262,7 @@ def s2(c, t, T):
     a = out((t - .15) / .3); logo(c, cx, 360 if V else 150, 74 if V else 58, a); k = back((t - .3) / .45)
     if t > .3: text(c, 'Holiday Sale', cx, 520 if V else 268, fit('Holiday Sale', 900 if V else 760, 'Black'), 'Black', sh='gold', sc=k, gl=26, glc=0xFFFFB02E)
 def s3(c, t, T):
-    cx = W / 2; topic = 'How your charger works'; bw, bh, by = (880, 118, 400) if V else (800, 92, 190); a = out(t / .3)
+    cx = W / 2; topic = 'How ChatGPT actually works'; bw, bh, by = (880, 118, 400) if V else (800, 92, 190); a = out(t / .3)
     rr(c, cx - bw / 2, by - bh / 2 + 24 * (1 - a), bw, bh, bh / 2, P(WHITE, a)); n = int(cl((t - .2) / 1.0) * len(topic)); sz = bh * .42; f = font(sz, 'Bold'); x0 = cx - bw / 2 + bh * .5
     y = by + 24 * (1 - a); text_plain(c, topic[:n], x0, y, sz, 0xFF0B1F18, 'Bold', a, 0)
     if t < 1.5 and int(t * 4) % 2 == 0: rr(c, x0 + f.measureText(topic[:n]) + 5, y - sz * .55, 5, sz * 1.1, 2, P(0xFF1FA96B, a))
